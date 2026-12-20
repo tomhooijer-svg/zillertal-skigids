@@ -47,7 +47,7 @@ Onderzoeksnotities, tegenstrijdigheden en open punten staan in [RESEARCH.md](RES
 
 ## Deploy
 
-De output is statisch: `dist/` kan op elke https-host. Het pad is relatief (`base: "./"`), dus het werkt ook in een submap, bijvoorbeeld bij GitHub Pages.
+Elke push naar `main` bouwt en publiceert de app automatisch via GitHub Actions op GitHub Pages: https://tomhooijer-svg.github.io/zillertal-skigids/ (workflow in `.github/workflows/deploy.yml`). De output is statisch en het pad relatief (`base: "./"`), dus `dist/` werkt ook op elke andere https-host.
 
 ## Bronnen en licenties
 
