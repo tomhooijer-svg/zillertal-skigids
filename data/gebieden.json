@@ -223,7 +223,8 @@
    "pisteKm": "meerdere bronnen",
    "hoogte": "meerdere bronnen"
   },
-  "opmerking": "Hochfügen bouwt voor winter 2027/28 de nieuwe 10er-gondel 'Kalte Kuchl'. Die vervangt de Pfaffenbühel-stoeltjeslift en sleeplift Pfaffenbühel II, die al zijn afgebroken. In de OpenSkiMap-data staat de oude 2er Pfaffenbühel mogelijk nog. Er is geen officiële pistekaart-PDF gevonden, alleen het interactieve panorama. Het seizoen van Hochzillertal loopt van 05-12-2026 t/m 11-04-2027, dat van Hochfügen van 04-12-2026 t/m 11-04-2027."
+  "opmerking": "Hochfügen bouwt voor winter 2027/28 de nieuwe 10er-gondel 'Kalte Kuchl'. Die vervangt de Pfaffenbühel-stoeltjeslift en sleeplift Pfaffenbühel II, die al zijn afgebroken. In de OpenSkiMap-data staat de oude 2er Pfaffenbühel mogelijk nog. Er is geen officiële pistekaart-PDF gevonden, alleen het interactieve panorama. Het seizoen van Hochzillertal loopt van 05-12-2026 t/m 11-04-2027, dat van Hochfügen van 04-12-2026 t/m 11-04-2027.",
+  "openSkiMapNaam": "Hochzillertal-Hochfügen"
  },
  {
   "id": "penken",
@@ -490,7 +491,8 @@
    "hoogte": "één bron",
    "pisteKm": "meerdere bronnen"
   },
-  "opmerking": "De kleurverdeling komt alleen van skiresort.info en geldt voor heel Mountopolis incl. Ahorn. De officiële Mountopolis-pistekaart is een JPG: https://images.contenthub.dev/390osprlshgj/7f0af684ee3810d89b24ccda517e7da0/2026-27_MBB_Pano_MBB_LEGENDE_DE_NEU_kleiner.jpg"
+  "opmerking": "De kleurverdeling komt alleen van skiresort.info en geldt voor heel Mountopolis incl. Ahorn. De officiële Mountopolis-pistekaart is een JPG: https://images.contenthub.dev/390osprlshgj/7f0af684ee3810d89b24ccda517e7da0/2026-27_MBB_Pano_MBB_LEGENDE_DE_NEU_kleiner.jpg",
+  "openSkiMapNaam": "Mayrhofen Hippach"
  },
  {
   "id": "ahorn",
@@ -545,7 +547,8 @@
   "zekerheidPerVeld": {
    "verbindingen": "onzeker"
   },
-  "opmerking": "Ahorn opent op 12-12; de Ahornbahn rijdt volgens de openingstijden tot 04-04-2027. Aparte pistekilometers voor Ahorn zijn niet gevonden: die zitten in het Mountopolis-totaal (142 km). Dat Ahorn alleen via het dal bereikbaar is, staat niet letterlijk op de officiële site."
+  "opmerking": "Ahorn opent op 12-12; de Ahornbahn rijdt volgens de openingstijden tot 04-04-2027. Aparte pistekilometers voor Ahorn zijn niet gevonden: die zitten in het Mountopolis-totaal (142 km). Dat Ahorn alleen via het dal bereikbaar is, staat niet letterlijk op de officiële site.",
+  "openSkiMapNaam": "Mayrhofen Hippach"
  },
  {
   "id": "hintertux",
@@ -678,7 +681,8 @@
    "pisteKm": "meerdere bronnen",
    "liften": "één bron"
   },
-  "opmerking": "Nieuw sinds oktober 2026: de 10er-gondel Tuxer Ferner vervangt de 4er van Sommerberg naar het Tuxer Fernerhaus. Officiële regels voor sluiting bij storm niet gevonden."
+  "opmerking": "Nieuw sinds oktober 2026: de 10er-gondel Tuxer Ferner vervangt de 4er van Sommerberg naar het Tuxer Fernerhaus. Officiële regels voor sluiting bij storm niet gevonden.",
+  "openSkiMapNaam": "Hintertuxer Gletscher"
  },
  {
   "id": "zillertal-arena",
@@ -923,7 +927,8 @@
    "hoogte": "één bron",
    "kinderen": "onzeker"
   },
-  "opmerking": "Veel pagina's van zillertalarena.com laden hun inhoud via JavaScript en konden niet volledig gelezen worden: liften en pistes per kleur, de Arena-Tour, kinderopvang en snowparks. Gratis skibussen rijden alleen met wintersportuitrusting en binnen de lifttijden; de bus Königsleiten–Gerlos–Zell heeft beperkte capaciteit. Geen officiële pistekaart-PDF gevonden."
+  "opmerking": "Veel pagina's van zillertalarena.com laden hun inhoud via JavaScript en konden niet volledig gelezen worden: liften en pistes per kleur, de Arena-Tour, kinderopvang en snowparks. Gratis skibussen rijden alleen met wintersportuitrusting en binnen de lifttijden; de bus Königsleiten–Gerlos–Zell heeft beperkte capaciteit. Geen officiële pistekaart-PDF gevonden.",
+  "openSkiMapNaam": "Zillertal Arena"
  },
  {
   "id": "gerlosstein",
@@ -968,7 +973,8 @@
   "zekerheid": "officieel",
   "zekerheidPerVeld": {
    "verbindingen": "één bron"
-  }
+  },
+  "openSkiMapNaam": "Gerlosstein / Hainzenberg"
  },
  {
   "id": "spieljoch",
@@ -1050,7 +1056,8 @@
    "boz-skibus"
   ],
   "zekerheid": "officieel",
-  "opmerking": "Geen pistekaart-PDF gevonden, alleen de interactieve kaart."
+  "opmerking": "Geen pistekaart-PDF gevonden, alleen de interactieve kaart.",
+  "openSkiMapNaam": "Spieljoch - Fügen"
  },
  {
   "id": "wildkogel",
@@ -1160,6 +1167,7 @@
    "wk-anreise"
   ],
   "zekerheid": "officieel",
-  "opmerking": "Met een meerdaagse pas mag je gratis door de automatische rijstrook van de Gerlos Alpenstraße (tolweg). Een gratis skibus vanuit Krimml/Königsleiten noemt alleen de Zillertal Arena-site; op de Wildkogel-site niet gevonden. Parkeren niet gevonden."
+  "opmerking": "Met een meerdaagse pas mag je gratis door de automatische rijstrook van de Gerlos Alpenstraße (tolweg). Een gratis skibus vanuit Krimml/Königsleiten noemt alleen de Zillertal Arena-site; op de Wildkogel-site niet gevonden. Parkeren niet gevonden.",
+  "openSkiMapNaam": "Wildkogel"
  }
 ]

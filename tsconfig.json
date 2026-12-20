@@ -7,7 +7,9 @@
     "strict": true,
     "resolveJsonModule": true,
     "noEmit": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "types": ["node"]
   },
   "include": ["src", "scripts"]
 }

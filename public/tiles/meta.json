@@ -1,0 +1,14 @@
+{
+ "build": "20261219",
+ "bbox": [
+  11.68,
+  47.03,
+  12.36,
+  47.37
+ ],
+ "minzoom": 8,
+ "maxzoom": 14,
+ "tegels": 1087,
+ "bytes": 15111497,
+ "attributie": "© OpenStreetMap-bijdragers (ODbL) · Protomaps"
+}

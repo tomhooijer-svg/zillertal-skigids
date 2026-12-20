@@ -72,6 +72,8 @@ export const Gebied = z.object({
   openingstijden: z.string().optional(),
   instappunten: z.array(Instappunt),
   verbindingen: z.string().optional(),
+  /** naam van het skigebied in OpenSkiMap, om pistes/liften aan dit gebied te koppelen */
+  openSkiMapNaam: z.string().optional(),
   dalafdaling: z.string().optional(),
   pistekaartPdf: z.string().url().optional(),
   interactieveKaart: z.string().url().optional(),

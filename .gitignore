@@ -6,3 +6,4 @@ dist/
 # grote gegenereerde bestanden
 data/geo/raw/
 public/*.pmtiles
+.claude/
