@@ -869,5 +869,123 @@
    "stappen": "onzeker"
   },
   "opmerking": "De precieze liftvolgorde staat niet als tekst op de officiële site (alleen als afbeelding). De stappen hier zijn de volgorde van de deelgebieden volgens tux.at."
+ },
+ {
+  "id": "za-hoehenfresser",
+  "naam": "Höhenfresser – Übergangsjoch tot Zell",
+  "gebiedIds": [
+   "zillertal-arena"
+  ],
+  "soort": "afdaling",
+  "niveau": "zwart",
+  "start": "Übergangsjoch (2.500 m)",
+  "eind": "Zell am Ziller",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 11,
+     "bronId": "sr-za-pistes"
+    }
+   ]
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 1920,
+     "bronId": "sr-za-pistes"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Piste 22",
+    "nummer": "22"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 19",
+    "nummer": "19"
+   },
+   {
+    "soort": "piste",
+    "naam": "Sportabfahrt",
+    "nummer": "18"
+   },
+   {
+    "soort": "piste",
+    "naam": "Dalafdaling Zell",
+    "nummer": "10"
+   }
+  ],
+  "besteTijd": "Als afsluiter van de dag; het onderste stuk is zwart.",
+  "laatsteTerug": "Laatste bergrit Rosenalmbahn 16:00. Kornerhof ligt 11 min rijden van Zell.",
+  "tips": "De langste afdaling van de Arena in één keer, van de hoogste top naar het dal. Vanaf het middenstation zwart.",
+  "bronIds": [
+   "sr-za-pistes",
+   "za-betriebszeiten"
+  ],
+  "zekerheid": "één bron"
+ },
+ {
+  "id": "za-dal-zell",
+  "naam": "Dalafdaling Zell (piste 10)",
+  "gebiedIds": [
+   "zillertal-arena"
+  ],
+  "soort": "dalafdaling",
+  "niveau": "zwart",
+  "start": "Middenstation Karspitzbahn",
+  "eind": "Zell am Ziller",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 2.5,
+     "bronId": "sr-za-pistes"
+    }
+   ]
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 728,
+     "bronId": "sr-za-pistes"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Talabfahrt Zell",
+    "nummer": "10"
+   }
+  ],
+  "tips": "Volgens skiresort.info de zwaarste piste van de Arena.",
+  "bronIds": [
+   "sr-za-pistes"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "De bouwprompt noemt ~10 km en bijna 2.000 hm: dat past bij de hele Höhenfresser (11 km, 1.920 hm), niet bij alleen piste 10."
+ },
+ {
+  "id": "za-arenatour",
+  "naam": "ArenaTour (Zell – Gerlos – Königsleiten – Hochkrimml en terug)",
+  "gebiedIds": [
+   "zillertal-arena"
+  ],
+  "soort": "tour",
+  "niveau": "rood",
+  "start": "Zell am Ziller",
+  "eind": "Zell am Ziller",
+  "stappen": [],
+  "besteTijd": "Vroeg starten: volgens skiresort.info ca. 5 uur zonder pauzes.",
+  "laatsteTerug": "Een officiële tijd voor de laatste aansluiting terug naar Zell is niet gevonden. De liften in Königsleiten en Hochkrimml sluiten om 16:00, de laatste bergrit van de Rosenalmbahn is om 16:00.",
+  "tips": "De klassieke tocht door het hele gebied. De officiële Arena-Tour 1 en 2 konden niet gelezen worden (de site laadt ze via JavaScript).",
+  "bronIds": [
+   "sr-za-pistes",
+   "za-betriebszeiten"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Liftvolgorde niet gecontroleerd; zie de interactieve pistekaart."
  }
 ]

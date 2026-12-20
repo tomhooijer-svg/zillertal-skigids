@@ -908,5 +908,285 @@
   "titel": "OpenStreetMap – 8er Alm",
   "gecontroleerd_op": "2026-12-20",
   "soort": "kaartdata"
+ },
+ {
+  "id": "za-home",
+  "url": "https://www.zillertalarena.com/",
+  "titel": "Zillertal Arena – officiële site",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-betriebszeiten",
+  "url": "https://www.zillertalarena.com/winter/skigebiet/betriebszeiten/",
+  "titel": "Zillertal Arena – openingstijden 2026/27",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-huetten",
+  "url": "https://www.zillertalarena.com/winter/skigebiet/huetten/",
+  "titel": "Zillertal Arena – hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-skibus",
+  "url": "https://www.zillertalarena.com/winter/skigebiet/skibus/",
+  "titel": "Zillertal Arena – skibus",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-tickets",
+  "url": "https://www.zillertalarena.com/winter/skigebiet/tickets-tarife/",
+  "titel": "Zillertal Arena – tickets en tarieven (Superskipass, Wildkogel)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-interaktiv",
+  "url": "https://www.zillertalarena.com/info-service/livecams-wetter/interaktiver-pistenplan/",
+  "titel": "Zillertal Arena – interactieve pistekaart",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-livecams",
+  "url": "https://www.zillertalarena.com/info-service/livecams-wetter/livecams/",
+  "titel": "Zillertal Arena – livecams",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sr-za",
+  "url": "https://www.skiresort.com/en/ski-resort/zillertal-arena-zell-am-ziller-gerlos-koenigsleiten-hochkrimml/",
+  "titel": "skiresort.info – Zillertal Arena",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-za-pistes",
+  "url": "https://www.skiresort.com/en/ski-resort/zillertal-arena-zell-am-ziller-gerlos-koenigsleiten-hochkrimml/test-result/slope-offering/",
+  "titel": "skiresort.info – Zillertal Arena: pisteaanbod",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-za-gastro",
+  "url": "https://www.skiresort.com/en/ski-resort/zillertal-arena-zell-am-ziller-gerlos-koenigsleiten-hochkrimml/test-result/gastronomy/",
+  "titel": "skiresort.info – Zillertal Arena: hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "osm-node-514525897",
+  "url": "https://www.openstreetmap.org/node/514525897",
+  "titel": "OpenStreetMap – Bergrestaurant Wiesenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-29149718",
+  "url": "https://www.openstreetmap.org/way/29149718",
+  "titel": "OpenStreetMap – Kreuzjochalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-143777227",
+  "url": "https://www.openstreetmap.org/way/143777227",
+  "titel": "OpenStreetMap – Simons Skistadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-3337645684",
+  "url": "https://www.openstreetmap.org/node/3337645684",
+  "titel": "OpenStreetMap – Arena Center",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-990188334",
+  "url": "https://www.openstreetmap.org/way/990188334",
+  "titel": "OpenStreetMap – Almbar",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-119456734",
+  "url": "https://www.openstreetmap.org/way/119456734",
+  "titel": "OpenStreetMap – Latschenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-9377481613",
+  "url": "https://www.openstreetmap.org/node/9377481613",
+  "titel": "OpenStreetMap – Duxer Stadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-8047642849",
+  "url": "https://www.openstreetmap.org/node/8047642849",
+  "titel": "OpenStreetMap – Gipfeltreffen",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-115831146",
+  "url": "https://www.openstreetmap.org/way/115831146",
+  "titel": "OpenStreetMap – Larmach-Alm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-135508575",
+  "url": "https://www.openstreetmap.org/way/135508575",
+  "titel": "OpenStreetMap – Rösslalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-868796678",
+  "url": "https://www.openstreetmap.org/node/868796678",
+  "titel": "OpenStreetMap – PröllerAlm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-490525620",
+  "url": "https://www.openstreetmap.org/node/490525620",
+  "titel": "OpenStreetMap – Kreuzwiesenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-659541228",
+  "url": "https://www.openstreetmap.org/node/659541228",
+  "titel": "OpenStreetMap – Rosi's Schnitzelhütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-293653239",
+  "url": "https://www.openstreetmap.org/node/293653239",
+  "titel": "OpenStreetMap – Seppis am Isskogel",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-1363264355",
+  "url": "https://www.openstreetmap.org/node/1363264355",
+  "titel": "OpenStreetMap – Restaurant Plattenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-158581941",
+  "url": "https://www.openstreetmap.org/way/158581941",
+  "titel": "OpenStreetMap – Arena Stadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-158582020",
+  "url": "https://www.openstreetmap.org/way/158582020",
+  "titel": "OpenStreetMap – Rosenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-158582017",
+  "url": "https://www.openstreetmap.org/way/158582017",
+  "titel": "OpenStreetMap – Kreithütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-1317143261",
+  "url": "https://www.openstreetmap.org/node/1317143261",
+  "titel": "OpenStreetMap – Bergrestaurant Panoramaalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-1327596386",
+  "url": "https://www.openstreetmap.org/node/1327596386",
+  "titel": "OpenStreetMap – Sterngucker",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-13398278493",
+  "url": "https://www.openstreetmap.org/node/13398278493",
+  "titel": "OpenStreetMap – Jan Senn Hütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-5698531370",
+  "url": "https://www.openstreetmap.org/node/5698531370",
+  "titel": "OpenStreetMap – Berg Geist Alm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-923799146",
+  "url": "https://www.openstreetmap.org/way/923799146",
+  "titel": "OpenStreetMap – Fussalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-295093339",
+  "url": "https://www.openstreetmap.org/way/295093339",
+  "titel": "OpenStreetMap – Neue Kotahornalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-123233627",
+  "url": "https://www.openstreetmap.org/way/123233627",
+  "titel": "OpenStreetMap – Berghotel Gerlosstein",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-178314526",
+  "url": "https://www.openstreetmap.org/way/178314526",
+  "titel": "OpenStreetMap – Schlittenstadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-369599848",
+  "url": "https://www.openstreetmap.org/way/369599848",
+  "titel": "OpenStreetMap – Sonnenstüberl Arbiskogel",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-106673124",
+  "url": "https://www.openstreetmap.org/way/106673124",
+  "titel": "OpenStreetMap – Krocha Alm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-106673094",
+  "url": "https://www.openstreetmap.org/way/106673094",
+  "titel": "OpenStreetMap – Saustadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-228792486",
+  "url": "https://www.openstreetmap.org/way/228792486",
+  "titel": "OpenStreetMap – Jogg'l Kessl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
  }
 ]

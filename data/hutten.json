@@ -1326,5 +1326,572 @@
    "osm-node-3846260929"
   ],
   "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-wiesenalm",
+  "naam": "Bergrestaurant Wiesenalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.92257,
+   47.23914
+  ],
+  "hoogte": 1309,
+  "bij": "Middenstation Rosenalmbahn (Wiesenalm)",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "omschrijving": "Rustiek en tegelijk chic, met zonneterras en fine dining. De toptip van skiresort.info.",
+  "bronIds": [
+   "za-huetten",
+   "sr-za-gastro",
+   "osm-node-514525897"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-kreuzjochalm",
+  "naam": "Kreuzjoch Alm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.95564,
+   47.24956
+  ],
+  "hoogte": 2100,
+  "bij": "Piste 19, tussen Hanser en Kreuzjoch X-Press",
+  "omschrijving": "Huisgemaakte gerechten en een terras voor de late zon.",
+  "bronIds": [
+   "za-huetten",
+   "sr-za-gastro",
+   "osm-way-29149718"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-simons",
+  "naam": "Simon's Berg- und Skistadl",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.9418,
+   47.24906
+  ],
+  "hoogte": 1744,
+  "bij": "Piste 12",
+  "omschrijving": "Skistadl aan piste 12 boven Zell.",
+  "bronIds": [
+   "za-huetten",
+   "osm-way-143777227"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-arenacenter",
+  "naam": "Arena Center",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.03505,
+   47.24453
+  ],
+  "hoogte": 1900,
+  "omschrijving": "Groot bergrestaurant boven Gerlos.",
+  "bronIds": [
+   "za-huetten",
+   "osm-node-3337645684"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-almbar",
+  "naam": "Almbar",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.07639,
+   47.25007
+  ],
+  "hoogte": 1741,
+  "soort": "bar",
+  "omschrijving": "Bar boven Gerlos, aan piste 38.",
+  "bronIds": [
+   "za-huetten",
+   "osm-way-990188334"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-latschenalm",
+  "naam": "Latschenalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.0314,
+   47.24469
+  ],
+  "hoogte": 1950,
+  "website": "http://www.latschenalm.com",
+  "omschrijving": "Hut boven Gerlos, aan piste 32.",
+  "bronIds": [
+   "za-huetten",
+   "osm-way-119456734"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-duxerstadl",
+  "naam": "Duxer Stadl",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.14055,
+   47.22841
+  ],
+  "website": "http://www.duxerstadl.at/",
+  "omschrijving": "Hut in Hochkrimml.",
+  "bronIds": [
+   "za-huetten",
+   "osm-node-9377481613"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-gipfeltreffen",
+  "naam": "Bergrestaurant Gipfeltreffen",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.09237,
+   47.26298
+  ],
+  "hoogte": 2300,
+  "bij": "Bergstation Dorfbahn Königsleiten II",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "omschrijving": "Hooggelegen restaurant met wijnlounge en een kaasfondue-gondel, bij het bergstation van de Dorfbahn Königsleiten 2.",
+  "bronIds": [
+   "za-huetten",
+   "sr-za-gastro",
+   "osm-node-8047642849"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-larmachalm",
+  "naam": "Larmachalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.09904,
+   47.25249
+  ],
+  "hoogte": 1980,
+  "bij": "Dalstation Larmachbahn (Königsleiten)",
+  "omschrijving": "Gerenoveerde hut met grillterras en lounge.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-way-115831146"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-roesslalm",
+  "naam": "Rössl Alm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.03935,
+   47.23632
+  ],
+  "hoogte": 1600,
+  "bij": "Middenstation Dorfbahn Gerlos",
+  "website": "https://www.roesslalm.at/",
+  "omschrijving": "Rustieke hut met après-ski en een DJ vanaf 15:00.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-way-135508575"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-proelleralm",
+  "naam": "Prölleralm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.04888,
+   47.24807
+  ],
+  "hoogte": 1475,
+  "bij": "Krummbach-afdaling (piste 36), Gerlos",
+  "website": "http://www.proelleralm.at",
+  "omschrijving": "Gezellige stube met bediening; bekend om de Schlutzkrapfen.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-node-868796678"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-kreuzwiesenalm",
+  "naam": "Schmankerlhütte Kreuzwiesenalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.9601,
+   47.22958
+  ],
+  "hoogte": 1880,
+  "bij": "Piste 16/17 (Zell)",
+  "website": "https://www.kreuzwiesenalm.at",
+  "omschrijving": "Regionale specialiteiten, ook ontbijt.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-node-490525620"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-rosis",
+  "naam": "Rosi's Schnitzelhütte",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.93978,
+   47.23344
+  ],
+  "hoogte": 1780,
+  "bij": "Sportabfahrt 18",
+  "omschrijving": "Grote schnitzels en huiselijke kost.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-node-659541228"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-seppis",
+  "naam": "Seppi's Mountain Club",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.03764,
+   47.24143
+  ],
+  "hoogte": 1850,
+  "bij": "Isskogel (Gerlos)",
+  "website": "https://www.seppis.cc/",
+  "omschrijving": "Restaurant sinds 1967 op de Isskogel, met terras en pizzeria.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-node-293653239"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-plattenalm",
+  "naam": "Plattenalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.1243,
+   47.236
+  ],
+  "hoogte": 1700,
+  "bij": "Dalstation Plattenkogel X-Press II (Gerlosplatte)",
+  "website": "https://www.plattenalm.at/",
+  "omschrijving": "Rustieke herberg met een groot zonneterras en pizza.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-node-1363264355"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "za-arenastadl",
+  "naam": "Arena Stadl",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.97009,
+   47.25129
+  ],
+  "opmerking": "De bouwprompt noemt hem op ca. 2.400 m bij de overgang naar de Wilde Krimml. OpenStreetMap plaatst hem bij piste 19; in de officiële en skiresort-lijsten niet teruggevonden.",
+  "hoogte": 2400,
+  "omschrijving": "Hut bij piste 19.",
+  "bronIds": [
+   "osm-way-158581941"
+  ],
+  "zekerheid": "één bron"
+ },
+ {
+  "id": "za-rosenalm",
+  "naam": "Rosenalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.94133,
+   47.24696
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Hut bij het bergstation van de Rosenalmbahn (piste 13).",
+  "bronIds": [
+   "osm-way-158582020"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-kreithuette",
+  "naam": "Kreithütte",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   11.93889,
+   47.24697
+  ],
+  "opmerking": "Alleen als naam genoemd op skiresort.info; positie volgens OpenStreetMap.",
+  "omschrijving": "Hut aan de skiweg boven Zell.",
+  "bronIds": [
+   "sr-za-gastro",
+   "osm-way-158582017"
+  ],
+  "zekerheid": "één bron"
+ },
+ {
+  "id": "za-panoramaalm",
+  "naam": "Bergrestaurant Panoramaalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.10047,
+   47.25835
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Bergrestaurant boven Königsleiten (piste 51).",
+  "bronIds": [
+   "osm-node-1317143261"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-sterngucker",
+  "naam": "Sterngucker",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.11538,
+   47.24796
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Hut aan piste 55a.",
+  "bronIds": [
+   "osm-node-1327596386"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-jansenn",
+  "naam": "Jan Senn Hütte",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.11653,
+   47.24986
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Hut aan piste 55a.",
+  "bronIds": [
+   "osm-node-13398278493"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-berggeistalm",
+  "naam": "Berg Geist Alm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.13764,
+   47.22589
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "website": "https://www.facebook.com/people/Berg-Geist-Alm/",
+  "omschrijving": "Hut aan piste 83 (Hochkrimml-kant).",
+  "bronIds": [
+   "osm-node-5698531370"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-fussalm",
+  "naam": "Fussalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "coord": [
+   12.07773,
+   47.25179
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Hut in de Arena.",
+  "bronIds": [
+   "osm-way-923799146"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-kotahorn",
+  "naam": "Neue Kotahornalm",
+  "gebiedId": "gerlosstein",
+  "ligging": "berg",
+  "coord": [
+   11.90456,
+   47.19974
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap; ligt ca. 90 m van de piste.",
+  "hoogte": 1660,
+  "omschrijving": "Hut op de Gerlosstein.",
+  "bronIds": [
+   "osm-way-295093339"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-berghotel-gerlosstein",
+  "naam": "Berghotel Gerlosstein",
+  "gebiedId": "gerlosstein",
+  "ligging": "berg",
+  "coord": [
+   11.91343,
+   47.20234
+  ],
+  "hoogte": 1620,
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "omschrijving": "Berghotel met restaurant bij het bergstation van de Gerlossteinbahn.",
+  "bronIds": [
+   "za-huetten",
+   "osm-way-123233627"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-schlittenstadl",
+  "naam": "Schlittenstadl – Sonnalm",
+  "gebiedId": "gerlosstein",
+  "ligging": "berg",
+  "coord": [
+   11.89816,
+   47.20813
+  ],
+  "hoogte": 1350,
+  "omschrijving": "Hut bij de Sonnalm-lift; de naam wijst op de rodelbaan.",
+  "bronIds": [
+   "za-huetten",
+   "osm-way-178314526"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "za-arbiskogel",
+  "naam": "Sonnenstüberl Arbiskogel",
+  "gebiedId": "gerlosstein",
+  "ligging": "berg",
+  "coord": [
+   11.91111,
+   47.19891
+  ],
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Hut bij de Arbiskogel-lift.",
+  "bronIds": [
+   "osm-way-369599848"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-krochaalm",
+  "naam": "Krocha Alm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "dal-piste",
+  "coord": [
+   11.89914,
+   47.2376
+  ],
+  "zonderSki": "wandelpad",
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "website": "https://www.krocha-alm.at/",
+  "omschrijving": "Après-ski bij het dalstation in Zell, aan het einde van de dalafdaling.",
+  "bronIds": [
+   "osm-way-106673124"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-saustadl",
+  "naam": "Saustadl",
+  "gebiedId": "zillertal-arena",
+  "ligging": "dal-piste",
+  "coord": [
+   11.89955,
+   47.23763
+  ],
+  "zonderSki": "wandelpad",
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "website": "https://www.saustadl.at/",
+  "omschrijving": "Après-ski bij het dalstation in Zell.",
+  "bronIds": [
+   "osm-way-106673094"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-jogglkessl",
+  "naam": "Jogg'l Kessl",
+  "gebiedId": "zillertal-arena",
+  "ligging": "dal-piste",
+  "coord": [
+   11.90012,
+   47.2401
+  ],
+  "zonderSki": "wandelpad",
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Bar bij het dalstation van de Karspitzbahn in Zell.",
+  "bronIds": [
+   "osm-way-228792486"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "za-filzsteinalm",
+  "naam": "Filzsteinalm",
+  "gebiedId": "zillertal-arena",
+  "ligging": "berg",
+  "hoogte": 1640,
+  "bij": "Filzstein-liften (Hochkrimml)",
+  "kindvriendelijk": "Speelkamer (volgens skiresort.info).",
+  "opmerking": "Niet in OpenStreetMap gevonden.",
+  "omschrijving": "Goed geprijsd en gezinsvriendelijk, met een speelkamer.",
+  "bronIds": [
+   "sr-za-gastro"
+  ],
+  "zekerheid": "één bron"
+ },
+ {
+  "id": "za-skistueberl",
+  "naam": "Königsleitner Skistüberl",
+  "gebiedId": "zillertal-arena",
+  "ligging": "dal-piste",
+  "hoogte": 1580,
+  "opmerking": "Grensgeval: hotelrestaurant aan de piste.",
+  "omschrijving": "Tiroler specialiteiten de hele dag, aan de Sonnenkopf-afdaling (bij Hotel Der Königsleitner).",
+  "bronIds": [
+   "sr-za-gastro"
+  ],
+  "zekerheid": "één bron"
  }
 ]

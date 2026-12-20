@@ -324,13 +324,21 @@
     ],
     "lift": "Penkenbahn (gondel)",
     "parkeren": "Geen parkeerplaats; voor de Penken wordt de Horbergbahn aangeraden.",
-    "skibushalte": "Skibussen in Mayrhofen; Zillertalbahn-station Mayrhofen op loopafstand (gratis met Superskipass).",
+    "skibushalte": "Skibussen in Mayrhofen; Zillertalbahn-station Mayrhofen op loopafstand (gratis met Superskipass). Vanaf Kaltenbach: Zillertalbahn naar Mayrhofen; reistijd niet gecontroleerd.",
     "bronIds": [
      "mh-parken",
      "zt-superskipass",
-     "openskimap"
+     "openskimap",
+     "boz-zvb-2027"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 21,
+      "toelichting": "18.1 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    },
    {
     "id": "horbergbahn",
@@ -346,7 +354,14 @@
      "mh-parken",
      "openskimap"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 18,
+      "toelichting": "15.4 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    },
    {
     "id": "moeslbahn",
@@ -363,7 +378,14 @@
      "mh-preise",
      "openskimap"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 31,
+      "toelichting": "22.2 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    },
    {
     "id": "finkenberg",
@@ -381,7 +403,14 @@
      "ht-skibus",
      "openskimap"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 24,
+      "toelichting": "21.8 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    },
    {
     "id": "rastkogelbahn",
@@ -398,7 +427,14 @@
      "ht-skibus",
      "openskimap"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 31,
+      "toelichting": "28.8 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    },
    {
     "id": "eggalmbahn",
@@ -415,7 +451,14 @@
      "ht-skibus",
      "openskimap"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 33,
+      "toelichting": "30.0 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    }
   ],
   "verbindingen": "Penken, Finkenberg, Rastkogel en Eggalm zijn op ski's verbonden. De 150er Tux verbindt de Penken met de Rastkogel-kant. Ahorn ligt apart, aan de andere kant van Mayrhofen. Van de Eggalm naar de Hintertuxer Gletscher ga je met de skibus.",
@@ -475,7 +518,14 @@
      "mh-parken",
      "openskimap"
     ],
-    "zekerheid": "officieel"
+    "zekerheid": "officieel",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 23,
+      "toelichting": "18.6 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    }
   ],
   "verbindingen": "Alleen via het dal met de Penken verbonden (Ahornbahn ↔ Penkenbahn liggen in Mayrhofen dicht bij elkaar).",
@@ -595,7 +645,14 @@
      "zt-superskipass"
     ],
     "zekerheid": "officieel",
-    "opmerking": "Coördinaat via OpenStreetMap/Nominatim ('Gletscherbus 1 Talstation')."
+    "opmerking": "Coördinaat via OpenStreetMap/Nominatim ('Gletscherbus 1 Talstation').",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 41,
+      "toelichting": "37.2 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    }
    }
   ],
   "verbindingen": "Niet per lift met de Eggalm verbonden: daarvoor neem je de skibus.",
@@ -622,5 +679,295 @@
    "liften": "één bron"
   },
   "opmerking": "Nieuw sinds oktober 2026: de 10er-gondel Tuxer Ferner vervangt de 4er van Sommerberg naar het Tuxer Fernerhaus. Officiële regels voor sluiting bij storm niet gevonden."
+ },
+ {
+  "id": "zillertal-arena",
+  "naam": "Zillertal Arena (Zell – Gerlos – Königsleiten – Hochkrimml)",
+  "regioId": "arena",
+  "kort": "Het grootste gebied van het dal, met een lange tocht van Zell via Gerlos en Königsleiten naar Hochkrimml (deels in Salzburg). Dichtbij: het dalstation in Zell ligt ongeveer 11 minuten rijden van de Kornerhof.",
+  "hoogte": {
+   "min": {
+    "opgaven": [
+     {
+      "waarde": 580,
+      "bronId": "sr-za"
+     }
+    ]
+   },
+   "max": {
+    "opgaven": [
+     {
+      "waarde": 2500,
+      "bronId": "sr-za"
+     }
+    ]
+   }
+  },
+  "pisteKm": {
+   "totaal": {
+    "opgaven": [
+     {
+      "waarde": 150,
+      "bronId": "za-home"
+     },
+     {
+      "waarde": 150.1,
+      "bronId": "sr-za"
+     }
+    ]
+   },
+   "blauw": {
+    "opgaven": [
+     {
+      "waarde": 50,
+      "bronId": "sr-za"
+     }
+    ]
+   },
+   "rood": {
+    "opgaven": [
+     {
+      "waarde": 88.1,
+      "bronId": "sr-za"
+     }
+    ]
+   },
+   "zwart": {
+    "opgaven": [
+     {
+      "waarde": 12,
+      "bronId": "sr-za"
+     }
+    ]
+   },
+   "skiroute": {
+    "opgaven": [
+     {
+      "waarde": 3,
+      "bronId": "sr-za"
+     }
+    ]
+   }
+  },
+  "liften": {
+   "opgaven": [
+    {
+     "waarde": 52,
+     "bronId": "za-home"
+    },
+    {
+     "waarde": 52,
+     "bronId": "sr-za"
+    }
+   ]
+  },
+  "seizoen": {
+   "van": "2026-12-04",
+   "tot": "2027-04-11"
+  },
+  "openingstijden": "Rosenalmbahn Zell vanaf 25-12 08:00–16:30 (laatste bergrit 16:00). Karspitzbahn 08:00–16:00, alleen voor wintersporters (laatste bergrit 1e sectie 15:30). Isskogelbahn Gerlos 08:30–16:30 (laatste bergrit 16:00). Dorfbahn Gerlos 08:30–16:00. Dorfbahn Königsleiten en Hochkrimml 09:00–16:00. Tijden kunnen per weersituatie veranderen.",
+  "instappunten": [
+   {
+    "id": "rosenalmbahn",
+    "naam": "Rosenalmbahn (Zell am Ziller)",
+    "plaats": "Zell am Ziller",
+    "coord": [
+     11.89944,
+     47.23719
+    ],
+    "lift": "Rosenalmbahn 1 + 2",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 11,
+      "toelichting": "9.1 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "karspitzbahn",
+    "naam": "Karspitzbahn (Zell am Ziller)",
+    "plaats": "Zell am Ziller",
+    "coord": [
+     11.90031,
+     47.24048
+    ],
+    "lift": "Karspitzbahn I + II",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 12,
+      "toelichting": "9.7 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel",
+    "opmerking": "Geen vervoer van voetgangers. Rijdt in de eerste sectie van 18-12-2026 t/m 29-03-2027."
+   },
+   {
+    "id": "isskogelbahn",
+    "naam": "Isskogelbahn (Gerlos)",
+    "plaats": "Gerlos",
+    "coord": [
+     12.04903,
+     47.22962
+    ],
+    "lift": "Isskogelbahn",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 30,
+      "toelichting": "27.9 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "dorfbahn-gerlos",
+    "naam": "Dorfbahn Gerlos",
+    "plaats": "Gerlos",
+    "coord": [
+     12.03446,
+     47.2261
+    ],
+    "lift": "Dorfbahn Gerlos I + II",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 27,
+      "toelichting": "26.6 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "dorfbahn-koenigsleiten",
+    "naam": "Dorfbahn Königsleiten",
+    "plaats": "Wald-Königsleiten",
+    "coord": [
+     12.12219,
+     47.25081
+    ],
+    "lift": "Dorfbahn Königsleiten I + II",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 39,
+      "toelichting": "36.6 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "filzstein",
+    "naam": "Filzstein (Hochkrimml)",
+    "plaats": "Krimml-Hochkrimml",
+    "coord": [
+     12.15535,
+     47.23179
+    ],
+    "lift": "Filzstein I / Speedy Filzsteinbahn",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 42,
+      "toelichting": "39.8 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   }
+  ],
+  "verbindingen": "Zell, Gerlos, Königsleiten en Hochkrimml zijn op ski's met elkaar verbonden. Gerlosstein (Hainzenberg) ligt apart.",
+  "dalafdaling": "Dalafdaling Zell (piste 10): volgens skiresort.info 2,5 km en 728 hm vanaf het middenstation van de Karspitzbahn, de zwaarste piste van het gebied. De hele 'Höhenfresser' van het Übergangsjoch tot Zell is 11 km en 1.920 hm.",
+  "interactieveKaart": "https://www.zillertalarena.com/info-service/livecams-wetter/interaktiver-pistenplan/",
+  "webcams": [
+   "https://www.zillertalarena.com/info-service/livecams-wetter/livecams/"
+  ],
+  "kinderen": "Er zijn pagina's over een kinderskischool en een gastenkinderopvang, maar de inhoud kon niet gelezen worden.",
+  "bronIds": [
+   "za-home",
+   "za-betriebszeiten",
+   "za-skibus",
+   "za-interaktiv",
+   "za-livecams",
+   "sr-za",
+   "sr-za-pistes"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "pisteKm": "meerdere bronnen",
+   "hoogte": "één bron",
+   "kinderen": "onzeker"
+  },
+  "opmerking": "Veel pagina's van zillertalarena.com laden hun inhoud via JavaScript en konden niet volledig gelezen worden: liften en pistes per kleur, de Arena-Tour, kinderopvang en snowparks. Gratis skibussen rijden alleen met wintersportuitrusting en binnen de lifttijden; de bus Königsleiten–Gerlos–Zell heeft beperkte capaciteit. Geen officiële pistekaart-PDF gevonden."
+ },
+ {
+  "id": "gerlosstein",
+  "naam": "Gerlosstein (Hainzenberg)",
+  "regioId": "arena",
+  "kort": "Klein apart gebied boven Hainzenberg/Zell met een rodelbaan. Rustig en dichtbij.",
+  "seizoen": {
+   "van": "2026-12-18",
+   "tot": "2027-03-29"
+  },
+  "openingstijden": "Gerlossteinbahn 08:30–16:30, elk kwartier (bij drukte continu).",
+  "instappunten": [
+   {
+    "id": "gerlossteinbahn",
+    "naam": "Gerlossteinbahn (Hainzenberg)",
+    "plaats": "Hainzenberg",
+    "coord": [
+     11.90011,
+     47.21767
+    ],
+    "lift": "Gerlossteinbahn",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 17,
+      "toelichting": "14.7 km; zonder sneeuw, verkeer of parkeren",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "za-betriebszeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   }
+  ],
+  "verbindingen": "Volgens OpenSkiMap een apart skigebied, niet verbonden met de rest van de Arena.",
+  "bronIds": [
+   "za-betriebszeiten",
+   "za-huetten",
+   "openskimap"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "verbindingen": "één bron"
+  }
  }
 ]
