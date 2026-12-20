@@ -1893,5 +1893,191 @@
    "sr-za-gastro"
   ],
   "zekerheid": "één bron"
+ },
+ {
+  "id": "sj-mountainloft",
+  "naam": "Mountain Loft",
+  "gebiedId": "spieljoch",
+  "ligging": "berg",
+  "coord": [
+   11.7952,
+   47.332
+  ],
+  "hoogte": 1865,
+  "bij": "Bergstation Spieljochbahn",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "coord": "onzeker",
+   "zonderSki": "onzeker"
+  },
+  "opmerking": "Coördinaat = bergstation Spieljochbahn II (benadering).",
+  "omschrijving": "Bij het bergstation: bistro, pizzaterras en het Gault&Millau-restaurant 'Il Ristorante'.",
+  "bronIds": [
+   "sj-loft",
+   "sj-huetten"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "sj-kohleralmhof",
+  "naam": "Kohleralmhof",
+  "gebiedId": "spieljoch",
+  "ligging": "berg",
+  "coord": [
+   11.81592,
+   47.33513
+  ],
+  "website": "https://www.kohleralmhof.at/",
+  "bij": "Middenstation Spieljochbahn",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "omschrijving": "Gasthof bij het middenstation, zomer en winter.",
+  "bronIds": [
+   "sj-huetten",
+   "osm-way-159853228"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "sj-sonnberg",
+  "naam": "Gasthof Sonnberg",
+  "gebiedId": "spieljoch",
+  "ligging": "berg",
+  "coord": [
+   11.82777,
+   47.33532
+  ],
+  "website": "https://www.sonnberg-zillertal.at/",
+  "omschrijving": "Gasthof aan piste 5, zomer en winter.",
+  "bronIds": [
+   "sj-huetten",
+   "osm-node-2419762551"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "sj-wespnest",
+  "naam": "Wesp'n Nest",
+  "gebiedId": "spieljoch",
+  "ligging": "berg",
+  "coord": [
+   11.82304,
+   47.33699
+  ],
+  "omschrijving": "Hut aan de dalafdaling, alleen in de winter.",
+  "bronIds": [
+   "sj-huetten",
+   "osm-way-178646464"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "sj-skihuette",
+  "naam": "Skihütte (Kohleralmhof)",
+  "gebiedId": "spieljoch",
+  "ligging": "berg",
+  "website": "https://www.kohleralmhof.at/schihuette/",
+  "opmerking": "Positie niet gevonden.",
+  "omschrijving": "Hut halverwege de piste, alleen in de winter.",
+  "bronIds": [
+   "sj-huetten"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "sj-schirmbar",
+  "naam": "Schirmbar",
+  "gebiedId": "spieljoch",
+  "ligging": "dal-piste",
+  "coord": [
+   11.84311,
+   47.33894
+  ],
+  "zonderSki": "wandelpad",
+  "zekerheidPerVeld": {
+   "coord": "onzeker"
+  },
+  "omschrijving": "Bar naast het dalstation, alleen in de winter.",
+  "bronIds": [
+   "sj-huetten"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "wk-bergrestaurant",
+  "naam": "Aussichts-Bergrestaurant Wildkogel",
+  "gebiedId": "wildkogel",
+  "ligging": "berg",
+  "coord": [
+   12.28076,
+   47.27978
+  ],
+  "hoogte": 2091,
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "website": "https://www.wildkogel-arena.at/bergbahnen/aussichts-bergrestaurant/",
+  "omschrijving": "Panoramarestaurant bij het bergstation van de Wildkogelbahn.",
+  "bronIds": [
+   "wk-huetten",
+   "osm-node-4716060000"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "wk-geislhochalm",
+  "naam": "Geisl-Hochalm",
+  "gebiedId": "wildkogel",
+  "ligging": "berg",
+  "coord": [
+   12.29317,
+   47.29594
+  ],
+  "hoogte": 1904,
+  "omschrijving": "Alm op de Wildkogel aan de Bramberg-kant.",
+  "bronIds": [
+   "wk-huetten",
+   "osm-node-483332838"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "wk-bergeralm",
+  "naam": "Bergeralm",
+  "gebiedId": "wildkogel",
+  "ligging": "berg",
+  "coord": [
+   12.27776,
+   47.27181
+  ],
+  "hoogte": 1742,
+  "omschrijving": "Alm op de Wildkogel aan de Neukirchen-kant.",
+  "bronIds": [
+   "wk-huetten",
+   "osm-way-39312798"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "wk-wolkenstein",
+  "naam": "Gasthof Wolkenstein",
+  "gebiedId": "wildkogel",
+  "ligging": "berg",
+  "coord": [
+   12.27261,
+   47.28342
+  ],
+  "opmerking": "De officiële lijst plaatst hem bij Bramberg, OpenStreetMap ten westen van het bergstation. Positie onzeker.",
+  "website": "https://www.mountaingastrowolkenstein.at/",
+  "hoogte": 2022,
+  "omschrijving": "Gasthof op de Wildkogel.",
+  "bronIds": [
+   "wk-huetten",
+   "osm-way-39208860"
+  ],
+  "zekerheid": "meerdere bronnen"
  }
 ]

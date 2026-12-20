@@ -3,7 +3,8 @@
   "id": "hz-hf-spieljoch",
   "naam": "Hochzillertal – Hochfügen – Spieljoch",
   "gebiedIds": [
-   "hochzillertal-hochfuegen"
+   "hochzillertal-hochfuegen",
+   "spieljoch"
   ],
   "website": "https://www.hochzillertal.com/de/",
   "bronIds": [
@@ -92,5 +93,20 @@
    "za-home"
   ],
   "zekerheid": "officieel"
+ },
+ {
+  "id": "wildkogel",
+  "naam": "Bonus: Ski Arena Wildkogel",
+  "gebiedIds": [
+   "wildkogel"
+  ],
+  "website": "https://www.wildkogel-arena.at/",
+  "bronIds": [
+   "za-tickets",
+   "wk-zeiten",
+   "zt-superskipass"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "De Zillertal Arena zegt dat de Superskipass vanaf 2 dagen ook in de Wildkogel-Arena geldt. Wildkogel verkoopt zelf een 'Wildkogel-Arena & Zillertaler Superskipass' (2–14 dagen). zillertal.at noemt Wildkogel niet bij de vier Superskipass-gebieden. Vraag aan de kassa of jullie pas er geldig is."
  }
 ]

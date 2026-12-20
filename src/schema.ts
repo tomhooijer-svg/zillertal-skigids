@@ -57,7 +57,7 @@ export const Gebied = z.object({
   naam: z.string(),
   regioId: z.string(),
   kort: z.string(),
-  hoogte: z.object({ min: Getal, max: Getal }).optional(),
+  hoogte: z.object({ min: Getal.optional(), max: Getal.optional() }).optional(),
   pisteKm: z
     .object({
       totaal: Getal.optional(),

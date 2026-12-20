@@ -969,5 +969,197 @@
   "zekerheidPerVeld": {
    "verbindingen": "één bron"
   }
+ },
+ {
+  "id": "spieljoch",
+  "naam": "Spieljoch (Fügen)",
+  "regioId": "hz-hf-spieljoch",
+  "kort": "Klein, apart gebied boven Fügen, 10 minuten rijden. De zwarte 'Heiße Kante' en een besneeuwde rodelbaan van 5,5 km. Fijn voor een korte dag of met de peuter (kinderopvang, rodelen).",
+  "hoogte": {
+   "max": {
+    "opgaven": [
+     {
+      "waarde": 1858,
+      "bronId": "sj-ski"
+     }
+    ]
+   }
+  },
+  "pisteKm": {
+   "totaal": {
+    "opgaven": [
+     {
+      "waarde": 21.1,
+      "bronId": "sj-ski"
+     }
+    ]
+   }
+  },
+  "liften": {
+   "opgaven": [
+    {
+     "waarde": 10,
+     "bronId": "sj-ski"
+    }
+   ]
+  },
+  "seizoen": {
+   "van": "2026-12-11",
+   "tot": "2027-03-29"
+  },
+  "openingstijden": "Dagelijks 08:30–16:30, laatste bergrit 16:00.",
+  "instappunten": [
+   {
+    "id": "spieljochbahn",
+    "naam": "Spieljochbahn (Fügen)",
+    "plaats": "Fügen",
+    "coord": [
+     11.84311,
+     47.33894
+    ],
+    "lift": "Spieljochbahn I + II (gondel)",
+    "parkeren": "Gratis met een gebruikte liftkaart; anders € 5 per dag.",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 10,
+      "toelichting": "6,7 km",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "sj-home",
+     "openskimap"
+    ],
+    "zekerheid": "officieel",
+    "opmerking": "Skibussen vanuit Fügen, Hart en Uderns (zie skibuspagina TVB). Geen directe skibus vanaf Kaltenbach gevonden."
+   }
+  ],
+  "verbindingen": "Niet verbonden met Hochzillertal–Hochfügen.",
+  "interactieveKaart": "https://www.spieljochbahn.at/winter/interaktive-skikarte/",
+  "webcams": [
+   "https://www.spieljochbahn.at/service/webcam/"
+  ],
+  "kinderen": "Loopband, oefenlift, Funslope en Funpark. Gastenkinderopvang 'Zwergerl Club'. Rodelbaan van 5,5 km (besneeuwd) van het bergstation naar het middenstation, inbegrepen in de Superskipass; verhuur bij het bergstation.",
+  "snowpark": "Funpark en Funslope.",
+  "bronIds": [
+   "sj-ski",
+   "sj-zeiten",
+   "sj-home",
+   "sj-rodeln",
+   "sj-karte",
+   "boz-skibus"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Geen pistekaart-PDF gevonden, alleen de interactieve kaart."
+ },
+ {
+  "id": "wildkogel",
+  "naam": "Ski Arena Wildkogel (Neukirchen/Bramberg)",
+  "regioId": "wildkogel",
+  "kort": "Bonusgebied in de Pinzgau, ruim een uur rijden. Zonnig en rustig, met een verlichte rodelbaan van 14 km.",
+  "hoogte": {
+   "max": {
+    "opgaven": [
+     {
+      "waarde": 2150,
+      "bronId": "wk-anlagen"
+     }
+    ]
+   }
+  },
+  "pisteKm": {
+   "totaal": {
+    "opgaven": [
+     {
+      "waarde": 75,
+      "bronId": "wk-anlagen"
+     }
+    ]
+   },
+   "blauw": {
+    "opgaven": [
+     {
+      "waarde": 35,
+      "bronId": "wk-anlagen"
+     }
+    ]
+   },
+   "rood": {
+    "opgaven": [
+     {
+      "waarde": 30,
+      "bronId": "wk-anlagen"
+     }
+    ]
+   },
+   "zwart": {
+    "opgaven": [
+     {
+      "waarde": 10,
+      "bronId": "wk-anlagen"
+     }
+    ]
+   }
+  },
+  "seizoen": {
+   "van": "2026-12-05",
+   "tot": "2027-04-04"
+  },
+  "openingstijden": "Vanaf 08:30 (vanaf 01-02 08:15); laatste dalrit 16:30. Van 09-12 en 10-12 dicht.",
+  "instappunten": [
+   {
+    "id": "wildkogelbahn",
+    "naam": "Wildkogelbahn (Neukirchen)",
+    "plaats": "Neukirchen am Großvenediger",
+    "coord": [
+     12.28077,
+     47.25439
+    ],
+    "lift": "Wildkogelbahn I + II",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 61,
+      "toelichting": "57 km via de Gerlos Alpenstraße",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "wk-zeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "smaragdbahn",
+    "naam": "Smaragdbahn (Bramberg)",
+    "plaats": "Bramberg am Wildkogel",
+    "coord": [
+     12.34061,
+     47.27255
+    ],
+    "lift": "Smaragdbahn I + II",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 65,
+      "toelichting": "62 km",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "wk-zeiten",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   }
+  ],
+  "kinderen": "Oefenliften Eggerfeld en Preimislift (Neukirchen) en de familieskilift Wennsergletscher (Bramberg). Verlichte rodelbaan van 14 km (ca. 1.300 hm) naar Bramberg, tot 22:00 verlicht (maandag tot 18:00).",
+  "bronIds": [
+   "wk-zeiten",
+   "wk-anlagen",
+   "wk-rodeln",
+   "wk-anreise"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Met een meerdaagse pas mag je gratis door de automatische rijstrook van de Gerlos Alpenstraße (tolweg). Een gratis skibus vanuit Krimml/Königsleiten noemt alleen de Zillertal Arena-site; op de Wildkogel-site niet gevonden. Parkeren niet gevonden."
  }
 ]

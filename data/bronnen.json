@@ -1188,5 +1188,138 @@
   "titel": "OpenStreetMap – Jogg'l Kessl",
   "gecontroleerd_op": "2026-12-20",
   "soort": "kaartdata"
+ },
+ {
+  "id": "sj-ski",
+  "url": "https://www.spieljochbahn.at/winter/skifahren/",
+  "titel": "Spieljochbahn – skiën",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sj-zeiten",
+  "url": "https://www.spieljochbahn.at/service/betriebszeiten/",
+  "titel": "Spieljochbahn – openingstijden",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sj-home",
+  "url": "https://www.spieljochbahn.at/",
+  "titel": "Spieljochbahn – officiële site (parkeren)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sj-huetten",
+  "url": "https://www.spieljochbahn.at/kulinarik/huetten/",
+  "titel": "Spieljochbahn – hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sj-loft",
+  "url": "https://www.spieljochbahn.at/kulinarik/mountain-loft/",
+  "titel": "Spieljochbahn – Mountain Loft",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sj-rodeln",
+  "url": "https://www.spieljochbahn.at/winter/rodeln/",
+  "titel": "Spieljochbahn – rodelen",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sj-karte",
+  "url": "https://www.spieljochbahn.at/winter/interaktive-skikarte/",
+  "titel": "Spieljochbahn – interactieve skikaart",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "wk-zeiten",
+  "url": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/oeffnungszeiten-tarife-winter.html",
+  "titel": "Wildkogel-Arena – openingstijden en tarieven winter",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "wk-anlagen",
+  "url": "https://www.wildkogel-arena.at/de/bergbahnen-wildkogel/anlagen-pisten.html",
+  "titel": "Wildkogel-Arena – liften en pistes",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "wk-rodeln",
+  "url": "https://www.wildkogel-arena.at/de/aktivitaeten-erleben/rodeln.html",
+  "titel": "Wildkogel-Arena – rodelen",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "wk-huetten",
+  "url": "https://www.wildkogel-arena.at/de/wildkogel-arena/huetten-almen-winter.html",
+  "titel": "Wildkogel-Arena – hutten en almen (winter)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "wk-anreise",
+  "url": "https://www.wildkogel-arena.at/de/service/anreise.html",
+  "titel": "Wildkogel-Arena – aanreis",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "osm-way-159853228",
+  "url": "https://www.openstreetmap.org/way/159853228",
+  "titel": "OpenStreetMap – Kohleralm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-2419762551",
+  "url": "https://www.openstreetmap.org/node/2419762551",
+  "titel": "OpenStreetMap – Sonnberg",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-178646464",
+  "url": "https://www.openstreetmap.org/way/178646464",
+  "titel": "OpenStreetMap – Wespennest",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-4716060000",
+  "url": "https://www.openstreetmap.org/node/4716060000",
+  "titel": "OpenStreetMap – Bergrestaurant Skiarena Wildkogel",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-483332838",
+  "url": "https://www.openstreetmap.org/node/483332838",
+  "titel": "OpenStreetMap – Geisl Hochalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-39312798",
+  "url": "https://www.openstreetmap.org/way/39312798",
+  "titel": "OpenStreetMap – Bergeralm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-39208860",
+  "url": "https://www.openstreetmap.org/way/39208860",
+  "titel": "OpenStreetMap – Wolkenstein",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
  }
 ]
