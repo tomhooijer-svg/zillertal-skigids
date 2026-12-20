@@ -1,1 +1,485 @@
-[]
+[
+ {
+  "id": "rijks-vakantie-2627",
+  "url": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2026-2027",
+  "titel": "Rijksoverheid – schoolvakanties 2026-2027",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "zt-superskipass",
+  "url": "https://www.zillertal.at/en/winter/holidays/zillertal-superskipass.html",
+  "titel": "Zillertal Tourismus – Zillertaler Superskipass",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "za-tarife",
+  "url": "https://www.zillertalarena.com/en/arena/winter/tarife.html",
+  "titel": "Zillertal Arena – skipasprijzen 2026/27",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "zt-skibus",
+  "url": "https://www.zillertal.at/en/information/holiday-info/mobile-in-the-zillertal/skibus-plans",
+  "titel": "Zillertal Tourismus – skibusplannen",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "boz-skibus",
+  "url": "https://www.best-of-zillertal.at/en/winter/ski-buses",
+  "titel": "TVB Fügen-Kaltenbach – skibussen",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "boz-skibus-l123",
+  "url": "https://www.best-of-zillertal.at/fileadmin/userdaten/Dokumente_PDF/Skibus_2025_26/Hochzillertal_Stumm_Ried_Kaltenbach.pdf",
+  "titel": "Skibus Hochzillertal Linie 1/2/3 (Stumm, Ried, Kaltenbach) – geldig 19.12.26–04.04.27",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "boz-skibus-l4",
+  "url": "https://www.best-of-zillertal.at/fileadmin/userdaten/Dokumente_PDF/Skibus_2025_26/Hochzillertal_Aschau.pdf",
+  "titel": "Skibus Aschau – Hochzillertal (Linie 4)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "boz-zvb-2027",
+  "url": "https://www.best-of-zillertal.at/fileadmin/userdaten/Dokumente_PDF/Skibus/Skibusse_24/ZVB_Fahrplan_2027_Aushang_A3_FIN_DR.pdf",
+  "titel": "Zillertalbahn – dienstregeling 2027",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "osm-kornerhof",
+  "url": "https://www.openstreetmap.org/way/158842674",
+  "titel": "OpenStreetMap – gebouw Kornerweg 1, Kaltenbach (Nominatim)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "tyrol-kornerhof",
+  "url": "https://tyrol.com/book-your-holiday/holiday-apartments/a-kornerhof-haas-christoph",
+  "titel": "Tirol Werbung – Kornerhof Haas Christoph",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "openskimap",
+  "url": "https://openskimap.org/",
+  "titel": "OpenSkiMap – pistes en liften (© OpenStreetMap-bijdragers, ODbL)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "hz-home",
+  "url": "https://www.hochzillertal.com/de/",
+  "titel": "Hochzillertal – officiële site",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-openingstijden",
+  "url": "https://www.hochzillertal.com/aktuelles/news/detail/oeffnungszeiten-winter-2026-2027",
+  "titel": "Hochzillertal – openingstijden winter 2026/2027",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-lifte-pisten",
+  "url": "https://www.hochzillertal.com/skiregion/lifte-und-pisten",
+  "titel": "Hochzillertal – liften en pistes",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-anreise",
+  "url": "https://www.hochzillertal.com/service/anreise",
+  "titel": "Hochzillertal – aanreis",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-kindergarten",
+  "url": "https://www.hochzillertal.com/skiregion/kindergarten",
+  "titel": "Hochzillertal – Zwergerl Club (gastenkinderopvang)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-pistenpanorama",
+  "url": "https://www.hochzillertal.com/skiregion/pistenpanorama",
+  "titel": "Hochzillertal – interactief pistepanorama",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-webcams",
+  "url": "https://www.hochzillertal.com/aktuelles/live-cams",
+  "titel": "Hochzillertal – webcams",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-kulinarik",
+  "url": "https://www.hochzillertal.com/kulinarik",
+  "titel": "Hochzillertal – kulinarik (huttenoverzicht)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-mountainview",
+  "url": "https://www.hochzillertal.com/kulinarik/mountain-view",
+  "titel": "Hochzillertal – Mountain View",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-albergo",
+  "url": "https://www.hochzillertal.com/kulinarik/albergo",
+  "titel": "Hochzillertal – Albergo",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-firnhuette",
+  "url": "https://www.hochzillertal.com/kulinarik/firnhuette",
+  "titel": "Hochzillertal – Firnhütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-kristallhuette",
+  "url": "https://www.hochzillertal.com/kulinarik/kristallhuette",
+  "titel": "Hochzillertal – Kristallhütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-wedelhuette",
+  "url": "https://www.hochzillertal.com/kulinarik/wedelhuette",
+  "titel": "Hochzillertal – Wedelhütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-kashuette",
+  "url": "https://www.hochzillertal.com/kulinarik/kashuette",
+  "titel": "Hochzillertal – Kashütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hz-marendalm",
+  "url": "https://www.hochzillertal.com/kulinarik/marendalm",
+  "titel": "Hochzillertal – Marendalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-skigebiet",
+  "url": "https://www.hochfuegenski.com/am-berg/das-skigebiet/",
+  "titel": "Hochfügen – het skigebied",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-live",
+  "url": "https://www.hochfuegenski.com/am-berg/live-aktuelles/geoeffnete-lifte-pisten/",
+  "titel": "Hochfügen – geopende liften en pistes, openingstijden",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-interaktiv",
+  "url": "https://www.hochfuegenski.com/am-berg/das-skigebiet/interaktiver-pistenplan/",
+  "titel": "Hochfügen – interactieve pistekaart",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-webcam",
+  "url": "https://www.hochfuegenski.com/am-berg/live-aktuelles/webcam/",
+  "titel": "Hochfügen – webcams",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-familie",
+  "url": "https://www.hochfuegenski.com/am-berg/das-skigebiet/familienurlaub/",
+  "titel": "Hochfügen – familievakantie",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-parken",
+  "url": "https://www.hochfuegenski.com/hinkommen/anreise/parken/",
+  "titel": "Hochfügen – parkeren",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-skibus",
+  "url": "https://www.hochfuegenski.com/hinkommen/anreise/ohne-auto-skibus-oeffis/",
+  "titel": "Hochfügen – zonder auto: skibus en OV",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-freeride",
+  "url": "https://www.hochfuegenski.com/am-berg/freeriden/",
+  "titel": "Hochfügen – freeriden",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-freeridepoint",
+  "url": "https://www.hochfuegenski.com/am-berg/freeriden/freeridepoint/",
+  "titel": "Hochfügen – FreeridePoint",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-kaltekuchl",
+  "url": "https://www.hochfuegenski.com/erleben/kalte-kuchl/",
+  "titel": "Hochfügen – nieuwe 10er-gondel Kalte Kuchl (2027/28)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-huetten",
+  "url": "https://www.hochfuegenski.com/einkehren/huetten/",
+  "titel": "Hochfügen – hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-8eralm",
+  "url": "https://www.hochfuegenski.com/einkehren/huetten/8er-alm/",
+  "titel": "Hochfügen – 8er-Alm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-holzalm",
+  "url": "https://www.hochfuegenski.com/einkehren/huetten/holzalm-hochfuegen/",
+  "titel": "Hochfügen – Holzalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-montanaalm",
+  "url": "https://www.hochfuegenski.com/einkehren/huetten/montana-alm/",
+  "titel": "Hochfügen – Montana Alm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-panorama",
+  "url": "https://www.hochfuegenski.com/einkehren/restaurants-cafes/panorama-restaurant/",
+  "titel": "Hochfügen – Panorama Restaurant",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-aarwirt",
+  "url": "https://www.hochfuegenski.com/einkehren/restaurants-cafes/aar-wirt-hochfuegen/",
+  "titel": "Hochfügen – AAR-Wirt",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "hf-8ertreff",
+  "url": "https://www.hochfuegenski.com/einkehren/restaurants-cafes/bistro-cafe-8er-treff/",
+  "titel": "Hochfügen – Bistro Café 8er-Treff",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sr-hzhf",
+  "url": "https://www.skiresort.com/en/ski-resort/kaltenbach-hochzillertal-hochfuegen-ski-optimal/",
+  "titel": "skiresort.info – Hochzillertal – Hochfügen (SKi-optimal)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-hzhf-pistes",
+  "url": "https://www.skiresort.com/en/ski-resort/kaltenbach-hochzillertal-hochfuegen-ski-optimal/test-result/slope-offering/",
+  "titel": "skiresort.info – Hochzillertal-Hochfügen: pisteaanbod en pistetips",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-hzhf-gastro",
+  "url": "https://www.skiresort.com/en/ski-resort/kaltenbach-hochzillertal-hochfuegen-ski-optimal/test-result/gastronomy/",
+  "titel": "skiresort.info – Hochzillertal-Hochfügen: hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "osrm-auto",
+  "url": "https://project-osrm.org/",
+  "titel": "Berekend met OSRM (OpenStreetMap-wegen, auto) – zonder verkeer, sneeuw of parkeerzoektijd",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "berekend"
+ },
+ {
+  "id": "osrm-lopen",
+  "url": "https://routing.openstreetmap.de/",
+  "titel": "Berekend met OSRM/FOSSGIS (OpenStreetMap-paden, lopen)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "berekend"
+ },
+ {
+  "id": "osm-node-6187838672",
+  "url": "https://www.openstreetmap.org/node/6187838672",
+  "titel": "OpenStreetMap – node 6187838672",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-331948842",
+  "url": "https://www.openstreetmap.org/node/331948842",
+  "titel": "OpenStreetMap – node 331948842",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-835065658",
+  "url": "https://www.openstreetmap.org/way/835065658",
+  "titel": "OpenStreetMap – way 835065658",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-613114549",
+  "url": "https://www.openstreetmap.org/node/613114549",
+  "titel": "OpenStreetMap – node 613114549",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-179763573",
+  "url": "https://www.openstreetmap.org/way/179763573",
+  "titel": "OpenStreetMap – way 179763573",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-331956561",
+  "url": "https://www.openstreetmap.org/node/331956561",
+  "titel": "OpenStreetMap – node 331956561",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-10659697296",
+  "url": "https://www.openstreetmap.org/node/10659697296",
+  "titel": "OpenStreetMap – node 10659697296",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-4785922803",
+  "url": "https://www.openstreetmap.org/node/4785922803",
+  "titel": "OpenStreetMap – node 4785922803",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-340723031",
+  "url": "https://www.openstreetmap.org/way/340723031",
+  "titel": "OpenStreetMap – way 340723031",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-6187854099",
+  "url": "https://www.openstreetmap.org/node/6187854099",
+  "titel": "OpenStreetMap – node 6187854099",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-298876694",
+  "url": "https://www.openstreetmap.org/node/298876694",
+  "titel": "OpenStreetMap – node 298876694",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-93477027",
+  "url": "https://www.openstreetmap.org/way/93477027",
+  "titel": "OpenStreetMap – way 93477027",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-8524017579",
+  "url": "https://www.openstreetmap.org/node/8524017579",
+  "titel": "OpenStreetMap – node 8524017579",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-6757893972",
+  "url": "https://www.openstreetmap.org/node/6757893972",
+  "titel": "OpenStreetMap – node 6757893972",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-416844562",
+  "url": "https://www.openstreetmap.org/way/416844562",
+  "titel": "OpenStreetMap – way 416844562",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-333787245",
+  "url": "https://www.openstreetmap.org/node/333787245",
+  "titel": "OpenStreetMap – node 333787245",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-86912996",
+  "url": "https://www.openstreetmap.org/way/86912996",
+  "titel": "OpenStreetMap – way 86912996",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-96562577",
+  "url": "https://www.openstreetmap.org/way/96562577",
+  "titel": "OpenStreetMap – way 96562577",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-97224255",
+  "url": "https://www.openstreetmap.org/way/97224255",
+  "titel": "OpenStreetMap – way 97224255",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-11190419273",
+  "url": "https://www.openstreetmap.org/node/11190419273",
+  "titel": "OpenStreetMap – node 11190419273",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-11190419275",
+  "url": "https://www.openstreetmap.org/node/11190419275",
+  "titel": "OpenStreetMap – node 11190419275",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ }
+]

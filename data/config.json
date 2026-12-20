@@ -1,0 +1,23 @@
+{
+  "reis": {
+    "label": "Voorjaarsvakantie 2027 (regio Noord)",
+    "van": "2027-02-20",
+    "tot": "2027-02-28",
+    "bronIds": ["rijks-vakantie-2627"]
+  },
+  "seizoen": {
+    "label": "Winter 2026/27 (Zillertaler Superskipass)",
+    "van": "2026-12-04",
+    "tot": "2027-04-11",
+    "bronIds": ["zt-superskipass", "za-tarife"]
+  },
+  "basis": {
+    "naam": "Kornerhof",
+    "adres": "Kornerweg 1, 6272 Kaltenbach",
+    "coord": [11.86587, 47.29609],
+    "skibushalte": "Halte \"Kornerhof\" van skibus Linie 3 (Kaltenbach) – 6 min naar Talstation Hochzillertal",
+    "bronIds": ["osm-kornerhof", "tyrol-kornerhof", "boz-skibus-l123"],
+    "zekerheid": "meerdere bronnen",
+    "opmerking": "Coördinaat volgens OpenStreetMap (gebouw 'Korner', Kornerweg 1, gehucht Wöscher) — klopt met de opgave in de bouwprompt (47.2961, 11.8659). De halte 'Kornerhof' staat in de officiële dienstregeling van Linie 3; de exacte plek van de halte is niet op de kaart geverifieerd."
+  }
+}

@@ -1,0 +1,19 @@
+[
+ {
+  "id": "hz-hf-spieljoch",
+  "naam": "Hochzillertal – Hochfügen – Spieljoch",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "website": "https://www.hochzillertal.com/de/",
+  "bronIds": [
+   "zt-superskipass",
+   "hz-home",
+   "zt-skibus",
+   "boz-skibus",
+   "boz-zvb-2027"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Een van de vier Superskipass-gebieden volgens zillertal.at. Spieljoch (Fügen) is niet per lift met Hochzillertal–Hochfügen verbonden."
+ }
+]

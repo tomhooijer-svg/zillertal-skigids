@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "check-data": "tsx scripts/check-data.ts"
+    "check-data": "tsx scripts/check-data.ts",
+    "fetch-openskimap": "tsx scripts/fetch-openskimap.ts"
   },
   "devDependencies": {
     "tsx": "^4.23.16",

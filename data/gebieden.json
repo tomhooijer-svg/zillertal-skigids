@@ -1,0 +1,228 @@
+[
+ {
+  "id": "hochzillertal-hochfuegen",
+  "naam": "Hochzillertal – Hochfügen",
+  "regioId": "hz-hf-spieljoch",
+  "kort": "Onze thuisberg. Eén verbonden skigebied (\"SKi-optimal\") met de dalstations in Kaltenbach en Hochfügen. Vanaf de Kornerhof ben je met skibus Linie 3 in 6 minuten bij de gondel.",
+  "hoogte": {
+   "min": {
+    "opgaven": [
+     {
+      "waarde": 550,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 600,
+      "bronId": "sr-hzhf"
+     }
+    ],
+    "opmerking": "550 m = dalstation Kaltenbach volgens Hochzillertal."
+   },
+   "max": {
+    "opgaven": [
+     {
+      "waarde": 2377,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 2378,
+      "bronId": "sr-hzhf"
+     },
+     {
+      "waarde": 2500,
+      "bronId": "hf-skigebiet"
+     }
+    ],
+    "opmerking": "Hochfügen noemt afgerond '1.500–2.500 m'; 2.377 m is het bergstation Wedelexpress."
+   }
+  },
+  "pisteKm": {
+   "totaal": {
+    "opgaven": [
+     {
+      "waarde": 90.7,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 94,
+      "bronId": "hf-skigebiet"
+     },
+     {
+      "waarde": 89.1,
+      "bronId": "sr-hzhf"
+     }
+    ],
+    "opmerking": "Geen van de officiële sites zegt expliciet of het getal Hochzillertal alleen of Hochzillertal + Hochfügen betreft; de livestatus van Hochfügen toont beide samen (94 km)."
+   },
+   "blauw": {
+    "opgaven": [
+     {
+      "waarde": 29.7,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 38.3,
+      "bronId": "sr-hzhf"
+     }
+    ]
+   },
+   "rood": {
+    "opgaven": [
+     {
+      "waarde": 41.3,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 37.7,
+      "bronId": "sr-hzhf"
+     }
+    ]
+   },
+   "zwart": {
+    "opgaven": [
+     {
+      "waarde": 14.6,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 13.1,
+      "bronId": "sr-hzhf"
+     }
+    ]
+   },
+   "skiroute": {
+    "opgaven": [
+     {
+      "waarde": 3.6,
+      "bronId": "hz-lifte-pisten"
+     },
+     {
+      "waarde": 4.5,
+      "bronId": "sr-hzhf"
+     }
+    ]
+   }
+  },
+  "liften": {
+   "opgaven": [
+    {
+     "waarde": 39,
+     "bronId": "hz-lifte-pisten"
+    },
+    {
+     "waarde": 37,
+     "bronId": "hf-skigebiet"
+    },
+    {
+     "waarde": 39,
+     "bronId": "sr-hzhf"
+    }
+   ]
+  },
+  "seizoen": {
+   "van": "2026-12-04",
+   "tot": "2027-04-11"
+  },
+  "openingstijden": "Hochzillertal (Kaltenbach): eerste bergrit 07:30, laatste dalrit 16:00; buiten 07:30–16:30 zijn de pistes dicht. Hochfügen: 8er Jet 08:15–16:00, Holzalm en Lamark 08:30–16:00, overige liften 09:00–16:00. Avondskiën in Hochfügen op de Lamark-liften 19:30–20:50.",
+  "instappunten": [
+   {
+    "id": "hz-kaltenbach",
+    "naam": "Talstation Hochzillertal (Kaltenbach)",
+    "plaats": "Kaltenbach",
+    "coord": [
+     11.8728,
+     47.28927
+    ],
+    "lift": "Gondels Hochzillertal I (via middenstation) en Hochzillertal III (direct naar het bergstation, 1.760 m)",
+    "parkeren": "Grote parkeergarage direct bij het dalstation, gratis.",
+    "skibushalte": "Talstation Hochzillertal Kaltenbach (eindpunt skibus Linie 1, 2, 3 en 4).",
+    "reistijdVanafKornerhof": {
+     "ov": {
+      "minuten": 6,
+      "toelichting": "Skibus Linie 3 vanaf halte 'Kornerhof': 08:00, 08:30, 09:05, 09:40, 10:15, 11:50. Terug vanaf het dalstation elk half uur van 14:00 tot 18:00.",
+      "bronId": "boz-skibus-l123"
+     },
+     "auto": {
+      "minuten": 3,
+      "toelichting": "1,1 km",
+      "bronId": "osrm-auto"
+     },
+     "lopen": {
+      "minuten": 15,
+      "toelichting": "ca. 1,1 km (berekend; met skischoenen langer)",
+      "bronId": "osrm-lopen"
+     }
+    },
+    "bronIds": [
+     "hz-anreise",
+     "hz-lifte-pisten",
+     "boz-skibus-l123",
+     "openskimap"
+    ],
+    "zekerheid": "officieel",
+    "opmerking": "Coördinaat = beginpunt van de gondel Hochzillertal I in OpenSkiMap."
+   },
+   {
+    "id": "hf-8erjet",
+    "naam": "Hochfügen – dalstation 8er Jet",
+    "plaats": "Hochfügen (ca. 1.500 m)",
+    "coord": [
+     11.77664,
+     47.26469
+    ],
+    "lift": "8er Jet (gondel); daarnaast de Zillertal Shuttle (8er-gondel) richting Hochzillertal",
+    "parkeren": "Parkeerplaats A in het dal: overdag gratis voor liftgebruikers (anderen € 7 per dag). Ook laadpalen bij parkeerplaats C.",
+    "skibushalte": "Eindhalte bij de hoofdkassa van Hochfügen (skibussen vanuit Fügen, Fügenberg, Uderns en Hart).",
+    "reistijdVanafKornerhof": {
+     "auto": {
+      "minuten": 21,
+      "toelichting": "19,5 km via Fügen en de bergweg naar Hochfügen; met sneeuw duidelijk langer",
+      "bronId": "osrm-auto"
+     }
+    },
+    "bronIds": [
+     "hf-live",
+     "hf-parken",
+     "hf-skibus",
+     "openskimap"
+    ],
+    "zekerheid": "officieel",
+    "opmerking": "Vanaf Kaltenbach is er geen directe skibus naar Hochfügen gevonden. Het makkelijkst ga je op ski's: met de Hochzillertal-gondel omhoog en via de Wedelexpress/Zillertal Shuttle naar Hochfügen."
+   }
+  ],
+  "verbindingen": "Hochzillertal en Hochfügen zijn op de berg met liften en pistes verbonden. De 8er-gondel 'Zillertal Shuttle' gaat vanuit Hochfügen naar boven, richting de Wedelexpress. Spieljoch (Fügen) is niet verbonden: daar ga je met de bus of auto heen.",
+  "dalafdaling": "Naar Kaltenbach: de Stephan Eberharter Goldpiste is besneeuwd en 's avonds verlicht. Naar Aschau: een besneeuwde skiroute (volgens skiresort.info 11 km en 1.760 hoogtemeters vanaf het Öfelerjoch); terug met skibus Linie 4 naar het dalstation in Kaltenbach.",
+  "interactieveKaart": "https://www.hochzillertal.com/skiregion/pistenpanorama",
+  "webcams": [
+   "https://www.hochzillertal.com/aktuelles/live-cams",
+   "https://www.hochfuegenski.com/am-berg/live-aktuelles/webcam/",
+   "https://hochfuegen.panomax.com/"
+  ],
+  "kinderen": "Zwergerl Club Hochzillertal: kinderopvang naast restaurant Mountain View bij het bergstation (1.760 m). Vanaf 12-12-2026 dagelijks 09:00–16:00; uiterlijk 2 dagen vooraf (vóór 16:00) aanmelden, tel. +43 5288 62262. Zieke kinderen worden niet opgevangen; de leeftijdsgrens staat niet op de site. In Hochfügen is er ook een Zwergerl Club (zo–vr 09:15–16:00, online te boeken) en zijn er oefenliftjes en loopbanden bij het dalstation.",
+  "snowpark": "Hochzillertal: 'Betterpark' (funpark met eigen lift, natuurlijke halfpipe) en een funslope bij de Hirschbichllift. Hochfügen: Juzi Line (kinderpark) en Funline.",
+  "bronIds": [
+   "hz-lifte-pisten",
+   "hz-openingstijden",
+   "hz-home",
+   "hz-kindergarten",
+   "hf-skigebiet",
+   "hf-live",
+   "hf-familie",
+   "sr-hzhf",
+   "sr-hzhf-pistes",
+   "hz-pistenpanorama",
+   "hz-webcams",
+   "hz-kulinarik",
+   "hf-interaktiv",
+   "hf-webcam",
+   "hf-kaltekuchl",
+   "hf-huetten"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "pisteKm": "meerdere bronnen",
+   "hoogte": "meerdere bronnen"
+  },
+  "opmerking": "Hochfügen bouwt voor winter 2027/28 de nieuwe 10er-gondel 'Kalte Kuchl'. Die vervangt de Pfaffenbühel-stoeltjeslift en sleeplift Pfaffenbühel II, die al zijn afgebroken. In de OpenSkiMap-data staat de oude 2er Pfaffenbühel mogelijk nog. Er is geen officiële pistekaart-PDF gevonden, alleen het interactieve panorama. Het seizoen van Hochzillertal loopt van 05-12-2026 t/m 11-04-2027, dat van Hochfügen van 04-12-2026 t/m 11-04-2027."
+ }
+]
