@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Zillertal Skigids – UI-preview</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#0b1320;--mut:#5b6675;--acc:#0a5bd6;--blauw:#1565e0;--rood:#d62828;--zwart:#111;--warn:#b45309;--line:#dfe4ea}
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,sans-serif;background:#cfd6de;color:var(--ink);padding:24px}
+h1{font-size:18px;margin:0 0 4px}.sub{color:#334;margin:0 0 20px;font-size:13px}
+.row{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.phone{width:375px;height:760px;background:var(--bg);border-radius:36px;border:10px solid #111;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.cap{font-size:12px;color:#223;margin:8px 0 0;width:375px}
+.top{padding:14px 16px 10px;background:var(--card);border-bottom:1px solid var(--line)}
+.top b{font-size:20px}.off{display:inline-block;margin-top:6px;font-size:12px;background:#fff4e5;color:var(--warn);border:1px solid #f5c98b;border-radius:99px;padding:2px 10px}
+.scroll{flex:1;overflow:auto;padding:12px}
+.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px;border:1px solid var(--line)}
+.card h3{margin:0 0 4px;font-size:17px}.mut{color:var(--mut);font-size:13px}
+.kpi{display:flex;gap:8px;margin:10px 0}.kpi div{flex:1;background:var(--bg);border-radius:10px;padding:8px;text-align:center;font-size:12px;color:var(--mut)}.kpi b{display:block;font-size:17px;color:var(--ink)}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:6px 0}.bar i{display:block}
+.trip{display:flex;gap:8px;font-size:14px;margin-top:8px}.trip span{background:#e8f0fe;color:#0b3d91;border-radius:8px;padding:6px 8px;font-weight:600}
+.tag{display:inline-block;font-size:11px;border-radius:6px;padding:1px 7px;margin-left:4px;vertical-align:2px;font-weight:600}
+.t-off{background:#e6f4ea;color:#1e6b34}.t-meer{background:#e8f0fe;color:#0b3d91}.t-een{background:#fff4e5;color:var(--warn)}.t-onz{background:#e5e7eb;color:#4b5563}
+.bron{font-size:12px;color:var(--acc);text-decoration:underline}
+.tabs{display:flex;border-top:1px solid var(--line);background:var(--card)}.tabs div{flex:1;text-align:center;padding:10px 0 14px;font-size:12px;color:var(--mut)}.tabs div.on{color:var(--acc);font-weight:700}.tabs i{display:block;font-style:normal;font-size:22px}
+.chips{display:flex;gap:8px;overflow:auto;padding-bottom:6px}.chip{white-space:nowrap;border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:9px 14px;font-size:14px;font-weight:600}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hut{display:flex;gap:12px;align-items:flex-start}.hut .h{font-weight:700;font-size:16px}.alt{margin-left:auto;font-size:13px;color:var(--mut);text-align:right}
+.ico{font-size:13px;color:var(--mut);margin-top:4px}
+.dark{--bg:#0d1117;--card:#161b22;--ink:#e6edf3;--mut:#9aa7b4;--line:#30363d;--acc:#58a6ff}
+.map{flex:1;position:relative;background:#e9eef2}.dark .map{background:#1b222b}
+.fab{position:absolute;right:14px;width:56px;height:56px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:22px;box-shadow:0 2px 8px #0004}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--card);border-radius:20px 20px 0 0;padding:12px 16px 16px;border-top:1px solid var(--line)}
+.grip{width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
+.btn{display:block;text-align:center;border-radius:12px;padding:12px;font-weight:700;margin-top:10px;background:var(--acc);color:#fff}
+.warn{background:#fff4e5;border:1px solid #f5c98b;color:#7a3a00;border-radius:12px;padding:10px;font-size:13px;margin-top:8px}
+</style></head><body>
+<h1>Zillertal Skigids: preview van de UI/UX (mock-up met echte thuisberg-data)</h1>
+<p class="sub">Drie schermen op 375 px. Grote knoppen (handschoenen), hoog contrast en onderin een tabbalk. Elk feit heeft een bronlink en een zekerheidslabel.</p>
+<div class="row">
+
+<!-- 1 GEBIEDEN -->
+<div><div class="phone">
+ <div class="top"><b>Gebieden</b><br><span class="off">● Offline · data van 20-12-2026</span></div>
+ <div class="scroll">
+  <div class="card">
+   <h3>Hochzillertal – Hochfügen <span class="tag t-off">officieel</span></h3>
+   <div class="mut">Thuisberg · 550–2.377 m · seizoen 04-12 t/m 11-04</div>
+   <div class="kpi"><div><b>90,7</b>km piste*</div><div><b>39</b>liften</div><div><b>16:00</b>laatste dalrit</div></div>
+   <div class="bar"><i style="width:33%;background:var(--blauw)"></i><i style="width:46%;background:var(--rood)"></i><i style="width:16%;background:var(--zwart)"></i><i style="width:5%;background:#f59e0b"></i></div>
+   <div class="mut">* bronnen noemen 89,1 / 90,7 / 94 km. Tik voor alle opgaven.</div>
+   <div class="trip"><span>🚌 6 min (Linie 3)</span><span>🚗 3 min</span><span>🚶 15 min</span></div>
+   <div style="margin-top:8px"><a class="bron">hochzillertal.com</a> · <a class="bron">skiresort.info</a> · <a class="bron">+7</a></div>
+  </div>
+  <div class="card">
+   <h3>Zillertal 3000 / Mayrhofen <span class="tag t-onz">onderzoek volgt</span></h3>
+   <div class="mut">Penken · Rastkogel · Eggalm · Hintertuxer Gletscher</div>
+  </div>
+  <div class="card"><h3>Zillertal Arena <span class="tag t-onz">onderzoek volgt</span></h3><div class="mut">Zell · Gerlos · Königsleiten · Hochkrimml</div></div>
+ </div>
+ <div class="tabs"><div class="on"><i>⛰️</i>Gebieden</div><div><i>🗺️</i>Kaart</div><div><i>〰️</i>Routes</div><div><i>🍲</i>Hutten</div><div><i>☰</i>Meer</div></div>
+</div><p class="cap">1 · Gebieden: kerncijfers, verdeling van de pistekleuren, reistijd vanaf de Kornerhof. Als bronnen elkaar tegenspreken, zie je alle opgaven.</p></div>
+
+<!-- 2 KAART (donker) -->
+<div class="dark"><div class="phone">
+ <div class="map">
+  <svg viewBox="0 0 375 560" width="375" height="560" style="position:absolute;inset:0">
+   <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M300 60 C270 120 250 170 210 230" stroke="var(--rood)"/>
+    <path d="M210 230 C180 260 150 300 120 330" stroke="var(--blauw)"/>
+    <path d="M230 240 C240 300 270 360 300 420" stroke="var(--zwart)" style="stroke:#e5e7eb"/>
+    <path d="M120 330 C90 360 70 390 50 450" stroke="var(--rood)"/>
+    <path d="M160 300 C200 320 230 330 260 360" stroke="var(--blauw)"/>
+    <path d="M300 420 C320 460 330 490 345 520" stroke="#f59e0b" stroke-dasharray="8 6"/>
+   </g>
+   <g stroke="#9aa7b4" stroke-width="2" stroke-dasharray="2 5"><path d="M310 70 L215 225"/><path d="M215 235 L130 320"/></g>
+   <g font-size="20"><text x="196" y="236">🍲</text><text x="110" y="336">🍲</text><text x="250" y="352">🍲</text></g>
+   <circle cx="318" cy="44" r="11" fill="#22c55e" stroke="#fff" stroke-width="3"/><text x="270" y="30" fill="#e6edf3" font-size="13" font-weight="700">Kornerhof</text>
+   <circle cx="200" cy="280" r="8" fill="#58a6ff" stroke="#fff" stroke-width="3"/><circle cx="200" cy="280" r="22" fill="#58a6ff33"/>
+  </svg>
+  <div class="fab" style="top:16px">📍</div><div class="fab" style="top:82px">🗂️</div>
+  <div style="position:absolute;left:10px;top:12px;font-size:12px;color:var(--mut)">Rood/blauw/zwart = piste · stippellijn = lift · oranje = skiroute</div>
+  <div style="position:absolute;left:10px;bottom:236px;font-size:10px;color:var(--mut)">© OpenStreetMap-bijdragers · OpenSkiMap</div>
+  <div class="sheet"><div class="grip"></div>
+   <b style="font-size:17px">Kristallhütte</b> <span class="tag t-off">officieel</span><br>
+   <span class="mut">2.147 m · bergstation 8er Kristall-Express · €€€ <span class="tag t-onz">onzeker</span></span>
+   <div class="warn">⚠ “Vernieuwd voor december 2026” staat niet op de officiële site.</div>
+   <a class="btn">Website en menukaart ↗</a>
+  </div>
+ </div>
+ <div class="tabs"><div><i>⛰️</i>Gebieden</div><div class="on"><i>🗺️</i>Kaart</div><div><i>〰️</i>Routes</div><div><i>🍲</i>Hutten</div><div><i>☰</i>Meer</div></div>
+</div><p class="cap">2 · Kaart (donkere modus). Tik op een hut voor het detailvel. 📍 = “Waar ben ik?” (GPS blijft op je telefoon). 🗂️ = officiële pistekaart en lagen. Werkt offline.</p></div>
+
+<!-- 3 HUTTEN -->
+<div><div class="phone">
+ <div class="top"><b>Hutten</b> <span class="mut">23 in Hochzillertal–Hochfügen</span></div>
+ <div class="scroll">
+  <div class="chips"><span class="chip on">Op de berg</span><span class="chip">Aan de piste in het dal</span><span class="chip">👶 Zonder ski's</span><span class="chip">€–€€</span></div>
+  <div class="card hut"><div><div class="h">8er-Alm <span class="tag t-off">officieel</span></div><div class="mut">Bergstation 8er Jet · zelfbediening + pizzeria</div><div class="ico">€€ · 🚡 met gondel · reserveren mogelijk</div></div><div class="alt">2.130 m<br>Hochfügen</div></div>
+  <div class="card hut"><div><div class="h">Mountain View <span class="tag t-off">officieel</span></div><div class="mut">Centraal station · kinderopvang ernaast</div><div class="ico">€€ · 🚡 met gondel · 👶</div></div><div class="alt">1.760 m<br>Hochzillertal</div></div>
+  <div class="card hut"><div><div class="h">Wedelhütte <span class="tag t-off">officieel</span></div><div class="mut">Gourmet, wijnkelder in de rots</div><div class="ico">€€€€ · reserveren aanbevolen</div></div><div class="alt">2.350 m</div></div>
+  <div class="card hut"><div><div class="h">Zillertaler Schi-Alm <span class="tag t-onz">onzeker</span></div><div class="mut">Alleen bekend uit OpenStreetMap</div></div><div class="alt">1.740 m</div></div>
+  <div class="card hut" style="opacity:.9"><div><div class="h">Postalm <span class="tag t-een">één bron</span></div><div class="mut">Aan de piste in het dal · eind van de Goldpiste</div><div class="ico">🚶 te voet vanuit Kaltenbach</div></div><div class="alt">Kaltenbach</div></div>
+ </div>
+ <div class="tabs"><div><i>⛰️</i>Gebieden</div><div><i>🗺️</i>Kaart</div><div><i>〰️</i>Routes</div><div class="on"><i>🍲</i>Hutten</div><div><i>☰</i>Meer</div></div>
+</div><p class="cap">3 · Hutten. Filterchips voor “op de berg” of “aan de piste in het dal”, “zonder ski's” (voor de oppas met de peuter) en prijs. De vier zekerheidslabels zijn altijd zichtbaar.</p></div>
+
+</div></body></html>

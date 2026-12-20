@@ -1,100 +1,873 @@
 [
-  {"id": "hz-dal-kaltenbach", "naam": "Dalafdaling Kaltenbach – Stephan Eberharter Goldpiste", "gebiedIds": ["hochzillertal-hochfuegen"],
-   "soort": "dalafdaling", "niveau": "rood", "start": "Centraal station / Neuhütten (ca. 1.700 m)", "eind": "Dalstation Hochzillertal, Kaltenbach (550 m)",
-   "stappen": [
-     {"soort": "piste", "naam": "Stephan Eberharter Goldpiste", "nummer": "1"},
-     {"soort": "bus", "naam": "Skibus Linie 3 naar halte Kornerhof (of 15 min lopen)", "opmerking": "Terug vanaf het dalstation elk half uur 14:00–18:00"}
+ {
+  "id": "hz-dal-kaltenbach",
+  "naam": "Dalafdaling Kaltenbach – Stephan Eberharter Goldpiste",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "dalafdaling",
+  "niveau": "rood",
+  "start": "Centraal station / Neuhütten (ca. 1.700 m)",
+  "eind": "Dalstation Hochzillertal, Kaltenbach (550 m)",
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Stephan Eberharter Goldpiste",
+    "nummer": "1"
+   },
+   {
+    "soort": "bus",
+    "naam": "Skibus Linie 3 naar halte Kornerhof (of 15 min lopen)",
+    "opmerking": "Terug vanaf het dalstation elk half uur 14:00–18:00"
+   }
+  ],
+  "besteTijd": "Aan het eind van de dag; besneeuwd en 's avonds verlicht.",
+  "laatsteTerug": "Laatste skibus Linie 3 vanaf het dalstation: 18:00. Daarna lopen (ca. 1,1 km).",
+  "tips": "De afdaling naar huis. Het onderste deel ligt laag (onder 1.100 m), dus in het voorjaar 's middags zachte sneeuw.",
+  "bronIds": [
+   "hz-lifte-pisten",
+   "boz-skibus-l123",
+   "openskimap"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Lengte en moeilijkheid staan niet op de officiële site. In OpenStreetMap is de piste deels als rood en deels als zwart gemarkeerd."
+ },
+ {
+  "id": "hz-skiroute-aschau",
+  "naam": "Skiroute Aschau (Talabfahrt Öfelerjoch – Aschau)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "dalafdaling",
+  "niveau": "skiroute",
+  "start": "Öfelerjoch",
+  "eind": "Ende Skiroute Aschau (bushalte)",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 11,
+     "bronId": "sr-hzhf-pistes"
+    }
+   ]
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 1760,
+     "bronId": "sr-hzhf-pistes"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "skiroute",
+    "naam": "Skiroute 17 – Talabfahrt Aschau",
+    "nummer": "17"
+   },
+   {
+    "soort": "bus",
+    "naam": "Skibus Linie 4: Ende Skiroute Aschau → Talstation Hochzillertal Kaltenbach",
+    "opmerking": "Elk kwartier, ca. 10–15 min"
+   },
+   {
+    "soort": "bus",
+    "naam": "Skibus Linie 3 → Kornerhof (of lopen)"
+   }
+  ],
+  "besteTijd": "Vroeg in de middag; de route ligt laag en wordt 's middags zwaar.",
+  "laatsteTerug": "Laatste bus Linie 4 vanaf Ende Skiroute Aschau: 18:15 (aankomst dalstation 18:30). Laatste Linie 3 naar de Kornerhof: 18:00. Neem uiterlijk de bus van 17:45 om die nog te halen, anders loop je vanaf het dalstation.",
+  "tips": "De langste en zwaarste afdaling van het gebied: een skiroute (niet geprepareerd zoals een piste) tot in het dal. Onderweg ligt de Abfahrtshütte.",
+  "bronIds": [
+   "sr-hzhf-pistes",
+   "hz-lifte-pisten",
+   "boz-skibus-l4",
+   "boz-skibus-l123"
+  ],
+  "zekerheid": "meerdere bronnen",
+  "opmerking": "Hochzillertal noemt de route 'Talabfahrt Skiroute Aschau – beschneit'. Lengte en hoogtemeters komen alleen van skiresort.info; in OpenSkiMap is het skiroute-deel 2,8 km (1.636 → 612 m). De busregeling 'Skiroute geöffnet' geldt naar verwachting van 26-12-2026 t/m 07-03-2027."
+ },
+ {
+  "id": "hz-tip-kroessbichl",
+  "naam": "Pistetip: Krössbichl (6)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "pistetip",
+  "niveau": "rood",
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Krössbichl",
+    "nummer": "6"
+   }
+  ],
+  "tips": "Door skiresort.info genoemd als pistetip in Hochzillertal.",
+  "bronIds": [
+   "sr-hzhf-pistes",
+   "openskimap"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Niveau volgens OpenStreetMap (intermediate). Daar is het hoofddeel ca. 1,2 km lang en loopt het van ca. 2.150 naar 1.790 m."
+ },
+ {
+  "id": "hz-tip-marchkopf",
+  "naam": "Pistetip: Marchkopf (13)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "pistetip",
+  "niveau": "gemengd",
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Marchkopf",
+    "nummer": "13"
+   }
+  ],
+  "tips": "Door skiresort.info genoemd als pistetip in Hochzillertal.",
+  "bronIds": [
+   "sr-hzhf-pistes"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Moeilijkheid niet bevestigd. Het nummer 13 komt in OpenStreetMap ook in Hochfügen voor, dus op de kaart is niet eenduidig te zien welke piste het is."
+ },
+ {
+  "id": "hz-tip-neuhuetten",
+  "naam": "Pistetip: Neuhütten (3)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "pistetip",
+  "niveau": "rood",
+  "stappen": [
+   {
+    "soort": "lift",
+    "naam": "6er Neuhüttenbahn"
+   },
+   {
+    "soort": "piste",
+    "naam": "6er Neuhütten",
+    "nummer": "3"
+   }
+  ],
+  "tips": "Door skiresort.info genoemd als pistetip. Je komt uit bij de Firnhütte en het begin van de dalafdaling.",
+  "bronIds": [
+   "sr-hzhf-pistes",
+   "openskimap"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Volgens OpenStreetMap ca. 2,2 km, van 2.167 naar 1.705 m (intermediate)."
+ },
+ {
+  "id": "hf-tip-obitraudi",
+  "naam": "Pistetip: Obitraudi (4, Hochfügen)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "pistetip",
+  "niveau": "zwart",
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Obitraudi",
+    "nummer": "4"
+   }
+  ],
+  "tips": "Door skiresort.info genoemd als pistetip in Hochfügen.",
+  "bronIds": [
+   "sr-hzhf-pistes",
+   "openskimap"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Volgens OpenStreetMap 'advanced', ca. 2,3 km, van 2.321 naar 1.639 m, en loopt door in de afdaling van de Zillertal Shuttle."
+ },
+ {
+  "id": "hf-tip-8erjet-dal",
+  "naam": "Pistetip: van de 8er Jet naar het dal (Hochfügen)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "pistetip",
+  "niveau": "gemengd",
+  "stappen": [
+   {
+    "soort": "lift",
+    "naam": "8er Jet"
+   },
+   {
+    "soort": "piste",
+    "naam": "Gilfert / Pfaffenbichl – 8er Jet Berg zu Tal"
+   }
+  ],
+  "tips": "skiresort.info noemt de afdaling van de Pfaffenbühel naar het dalstation van de 8er Jet als tip.",
+  "bronIds": [
+   "sr-hzhf-pistes",
+   "openskimap"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Let op: de Pfaffenbühel-liften zijn afgebroken voor de nieuwe Kalte Kuchl-gondel (2027/28). Hoe je deze winter boven op de Pfaffenbühel komt, is niet gecontroleerd."
+ },
+ {
+  "id": "hz-marthas-run",
+  "naam": "Marthas Run (huttentocht)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "tour",
+  "niveau": "gemengd",
+  "stappen": [
+   {
+    "soort": "lopen",
+    "naam": "Stop bij de Firnhütte"
+   },
+   {
+    "soort": "lopen",
+    "naam": "Stop bij de Wedelhütte"
+   },
+   {
+    "soort": "lopen",
+    "naam": "Stop bij de Kristallhütte"
+   },
+   {
+    "soort": "lopen",
+    "naam": "Stop bij de Abfahrtshütte"
+   }
+  ],
+  "tips": "Door skiresort.info voorgestelde route langs vier hutten. De precieze liften en pistes staan er niet bij.",
+  "bronIds": [
+   "sr-hzhf-pistes"
+  ],
+  "zekerheid": "één bron"
+ },
+ {
+  "id": "hz-kristall-circuit",
+  "naam": "Kristall Circuit (Kaltenbach – Hochfügen – Kaltenbach)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "tour",
+  "niveau": "gemengd",
+  "start": "Kaltenbach",
+  "eind": "Kaltenbach",
+  "stappen": [],
+  "tips": "Door skiresort.info voorgestelde rondtocht van Kaltenbach naar Hochfügen en terug. Zie de Kornerhof-route voor een concrete invulling.",
+  "bronIds": [
+   "sr-hzhf-pistes"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "De bron geeft geen lijst van liften en pistes."
+ },
+ {
+  "id": "kornerhof-hochfuegen",
+  "naam": "Kornerhof-route: rondje Hochfügen",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "kornerhof",
+  "niveau": "rood",
+  "start": "Kornerhof",
+  "eind": "Kornerhof",
+  "stappen": [
+   {
+    "soort": "bus",
+    "naam": "Skibus Linie 3, halte Kornerhof → Talstation Hochzillertal",
+    "opmerking": "bijv. 09:05 → 09:11"
+   },
+   {
+    "soort": "lift",
+    "naam": "Gondel Hochzillertal III naar het centrale station (1.760 m)"
+   },
+   {
+    "soort": "lift",
+    "naam": "Richting Wedelexpress (bergstation 2.377 m)",
+    "opmerking": "Precieze liftvolgorde ter plekke op de pistekaart checken"
+   },
+   {
+    "soort": "piste",
+    "naam": "Afdaling 'Zillertal Shuttle Berg zu Tal' naar Hochfügen",
+    "nummer": "1"
+   },
+   {
+    "soort": "lift",
+    "naam": "8er Jet naar de 8er-Alm (lunch)"
+   },
+   {
+    "soort": "piste",
+    "naam": "Terug naar het dal in Hochfügen"
+   },
+   {
+    "soort": "lift",
+    "naam": "Zillertal Shuttle (8er-gondel) terug richting Hochzillertal"
+   },
+   {
+    "soort": "piste",
+    "naam": "Via Neuhütten naar de Stephan Eberharter Goldpiste",
+    "nummer": "1"
+   },
+   {
+    "soort": "bus",
+    "naam": "Linie 3 vanaf het dalstation (elk half uur tot 18:00) of 15 min lopen"
+   }
+  ],
+  "besteTijd": "Vertrek uiterlijk 09:05. Begin aan de terugweg uit Hochfügen ruim vóór 15:00: de liften sluiten om 16:00.",
+  "laatsteTerug": "Uiterlijk 15:00 in de Zillertal Shuttle in Hochfügen; de laatste dalrit in Hochzillertal is om 16:00.",
+  "tips": "Eigen samenstelling: de hele dag op ski's van de voordeur naar Hochfügen en terug. Lunch in de verbouwde 8er-Alm.",
+  "bronIds": [
+   "boz-skibus-l123",
+   "hz-openingstijden",
+   "hf-live",
+   "hf-8eralm",
+   "openskimap"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "Eigen voorstel op basis van de officiële dienstregeling, openingstijden en de liften en pistes in OpenSkiMap. De liftvolgorde boven op de berg is niet met een officiële pistekaart gecontroleerd. De tijdsmarge van 15:00 is een eigen inschatting."
+ },
+ {
+  "id": "hf-freeride-info",
+  "naam": "Freeride in Hochfügen (alleen informatie)",
+  "gebiedIds": [
+   "hochzillertal-hochfuegen"
+  ],
+  "soort": "freeride-info",
+  "niveau": "skiroute",
+  "stappen": [],
+  "tips": "Hochfügen staat bekend om freeriden. Buiten de beveiligde pistes ga je op eigen risico: lees eerst het lawinebericht en de sneeuwsituatie, en ga met een gids als je het terrein niet kent. Het FreeridePoint in de 8er Shop bij het dalstation van de 8er Jet (open tijdens de lifturen) heeft het lawinebericht, het weer, verhuur van LVS/schep/sonde, de Freeride Map en geleide tochten. Er is ook een LVS-oefenveld. De app geeft bewust GEEN off-piste-lijnen.",
+  "bronIds": [
+   "hf-freeride",
+   "hf-freeridepoint"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "FreeridePoint: +43 5280 20777-21. Gratis 'Hochfügen Skifriends'-tochten op een aantal weekenden (data niet gecontroleerd)."
+ },
+ {
+  "id": "mh-harakiri",
+  "naam": "Harakiri (piste 34)",
+  "gebiedIds": [
+   "penken"
+  ],
+  "soort": "afdaling",
+  "niveau": "zwart",
+  "start": "Bergstation 6er Knorren",
+  "eind": "Dalstation 6er Knorren",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 2,
+     "bronId": "mh-harakiri"
+    },
+    {
+     "waarde": 1.2,
+     "bronId": "sr-mh-pistes"
+    }
    ],
-   "besteTijd": "Aan het eind van de dag; besneeuwd en 's avonds verlicht.",
-   "laatsteTerug": "Laatste skibus Linie 3 vanaf het dalstation: 18:00. Daarna lopen (ca. 1,1 km).",
-   "tips": "De afdaling naar huis. Het onderste deel ligt laag (onder 1.100 m), dus in het voorjaar 's middags zachte sneeuw.",
-   "bronIds": ["hz-lifte-pisten", "boz-skibus-l123", "openskimap"], "zekerheid": "officieel",
-   "opmerking": "Lengte en moeilijkheid staan niet op de officiële site. In OpenStreetMap is de piste deels als rood en deels als zwart gemarkeerd."},
-
-  {"id": "hz-skiroute-aschau", "naam": "Skiroute Aschau (Talabfahrt Öfelerjoch – Aschau)", "gebiedIds": ["hochzillertal-hochfuegen"],
-   "soort": "dalafdaling", "niveau": "skiroute", "start": "Öfelerjoch", "eind": "Ende Skiroute Aschau (bushalte)",
-   "lengteKm": {"opgaven": [{"waarde": 11, "bronId": "sr-hzhf-pistes"}]},
-   "hoogtemeters": {"opgaven": [{"waarde": 1760, "bronId": "sr-hzhf-pistes"}]},
-   "stappen": [
-     {"soort": "skiroute", "naam": "Skiroute 17 – Talabfahrt Aschau", "nummer": "17"},
-     {"soort": "bus", "naam": "Skibus Linie 4: Ende Skiroute Aschau → Talstation Hochzillertal Kaltenbach", "opmerking": "Elk kwartier, ca. 10–15 min"},
-     {"soort": "bus", "naam": "Skibus Linie 3 → Kornerhof (of lopen)"}
+   "opmerking": "Officieel: 2 km totaal, waarvan het steile stuk ca. 400 m. skiresort.info: 1,2 km."
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 376,
+     "bronId": "sr-mh-pistes"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "lift",
+    "naam": "6SB Knorren"
+   },
+   {
+    "soort": "piste",
+    "naam": "Harakiri",
+    "nummer": "34"
+   }
+  ],
+  "besteTijd": "'s Ochtends, als de piste net vers is geprepareerd. Kijk eerst of hij open is (bij controle was hij dicht).",
+  "tips": "De steilste geprepareerde piste van Oostenrijk, tot 78% helling. Sinds 2003/04. Alleen voor wie heel zeker skiet.",
+  "bronIds": [
+   "mh-harakiri",
+   "sr-mh-pistes",
+   "mh-pistenplan"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-fun-action",
+  "naam": "Fun + Action Runde",
+  "gebiedIds": [
+   "penken"
+  ],
+  "soort": "tour",
+  "niveau": "zwart",
+  "start": "Bergstation Penkenbahn",
+  "eind": "Bergstation Penkenbahn",
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Piste 25"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Penken Express"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 32/33"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Knorren"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 34 Harakiri (of variant)"
+   },
+   {
+    "soort": "lift",
+    "naam": "4SB Sun-Jet"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 14"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Schneekar"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 15 RennParadies"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Unterbergalm"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 11"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Gerent"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 10/16 SkiMovie/BlackAttack"
+   },
+   {
+    "soort": "lift",
+    "naam": "Möslbahn"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Gerent"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 12 Devil's Run"
+   },
+   {
+    "soort": "lift",
+    "naam": "4SB Lärchwald"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 26/27"
+   }
+  ],
+  "tips": "Officiële actieronde met de Harakiri, de racepiste met tijdmeting, de SkiMovie-piste 'Black Attack' en de Devil's Run.",
+  "laatsteTerug": "Eindig op tijd bij de Penkenbahn: laatste dalrit is om 17:00.",
+  "bronIds": [
+   "mh-runden",
+   "mh-preise"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Lengte en hoogtemeters worden niet opgegeven. De laatste-dalrit-tijd is afgeleid van de openingstijd van de Penkenbahn."
+ },
+ {
+  "id": "mh-xxl",
+  "naam": "XXL Runde (Penken – Rastkogel – Eggalm – Finkenberg)",
+  "gebiedIds": [
+   "penken"
+  ],
+  "soort": "tour",
+  "niveau": "rood",
+  "start": "Bergstation Horbergbahn",
+  "eind": "Bergstation Penkenbahn",
+  "stappen": [
+   {
+    "soort": "lift",
+    "naam": "6SB Schneekar"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 15"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Unterbergalm"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 10"
+   },
+   {
+    "soort": "lift",
+    "naam": "8SB Tappenalm"
+   },
+   {
+    "soort": "lift",
+    "naam": "4SB Sun-Jet"
+   },
+   {
+    "soort": "lift",
+    "naam": "150er Tux"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 60"
+   },
+   {
+    "soort": "lift",
+    "naam": "Lämmerbichl"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 64/75"
+   },
+   {
+    "soort": "lift",
+    "naam": "6er Eggalm Nord"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 77/78"
+   },
+   {
+    "soort": "lift",
+    "naam": "Rastkogelbahn"
+   },
+   {
+    "soort": "lift",
+    "naam": "8er Horbergjoch"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 67"
+   },
+   {
+    "soort": "lift",
+    "naam": "6er Wanglspitz"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 66"
+   },
+   {
+    "soort": "lift",
+    "naam": "4SB Nordhangbahn"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 48"
+   },
+   {
+    "soort": "lift",
+    "naam": "8er Finkenberg"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 55/66"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Knorren"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 32/33/34 Harakiri"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Knorren"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 26"
+   }
+  ],
+  "besteTijd": "Hele dag; vroeg beginnen.",
+  "laatsteTerug": "Zorg dat je vóór ca. 16:00 terug bent op de Penken: de 150er Tux en de liften aan de Rastkogel-kant sluiten om 16:00–16:30.",
+  "tips": "Officiële grote ronde, vooral over rode pistes, door alle deelgebieden van Mountopolis behalve Ahorn.",
+  "bronIds": [
+   "mh-runden",
+   "ht-anlagen"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "laatsteTerug": "onzeker"
+  },
+  "opmerking": "Lengte niet opgegeven. Het tijdadvies is een eigen afleiding uit de openingstijden."
+ },
+ {
+  "id": "mh-hoehenmeterfresser",
+  "naam": "HöhenmeterFresser Runde (Vertical Meter Challenge)",
+  "gebiedIds": [
+   "penken",
+   "ahorn"
+  ],
+  "soort": "tour",
+  "niveau": "zwart",
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 13000,
+     "bronId": "mh-runden"
+    }
    ],
-   "besteTijd": "Vroeg in de middag; de route ligt laag en wordt 's middags zwaar.",
-   "laatsteTerug": "Laatste bus Linie 4 vanaf Ende Skiroute Aschau: 18:15 (aankomst dalstation 18:30). Laatste Linie 3 naar de Kornerhof: 18:00. Neem uiterlijk de bus van 17:45 om die nog te halen, anders loop je vanaf het dalstation.",
-   "tips": "De langste en zwaarste afdaling van het gebied: een skiroute (niet geprepareerd zoals een piste) tot in het dal. Onderweg ligt de Abfahrtshütte.",
-   "bronIds": ["sr-hzhf-pistes", "hz-lifte-pisten", "boz-skibus-l4", "boz-skibus-l123"], "zekerheid": "meerdere bronnen",
-   "opmerking": "Hochzillertal noemt de route 'Talabfahrt Skiroute Aschau – beschneit'. Lengte en hoogtemeters komen alleen van skiresort.info; in OpenSkiMap is het skiroute-deel 2,8 km (1.636 → 612 m). De busregeling 'Skiroute geöffnet' geldt naar verwachting van 26-12-2026 t/m 07-03-2027."},
-
-  {"id": "hz-tip-kroessbichl", "naam": "Pistetip: Krössbichl (6)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "pistetip", "niveau": "rood",
-   "stappen": [{"soort": "piste", "naam": "Krössbichl", "nummer": "6"}],
-   "tips": "Door skiresort.info genoemd als pistetip in Hochzillertal.",
-   "bronIds": ["sr-hzhf-pistes", "openskimap"], "zekerheid": "één bron",
-   "opmerking": "Niveau volgens OpenStreetMap (intermediate). Daar is het hoofddeel ca. 1,2 km lang en loopt het van ca. 2.150 naar 1.790 m."},
-
-  {"id": "hz-tip-marchkopf", "naam": "Pistetip: Marchkopf (13)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "pistetip", "niveau": "gemengd",
-   "stappen": [{"soort": "piste", "naam": "Marchkopf", "nummer": "13"}],
-   "tips": "Door skiresort.info genoemd als pistetip in Hochzillertal.",
-   "bronIds": ["sr-hzhf-pistes"], "zekerheid": "één bron",
-   "opmerking": "Moeilijkheid niet bevestigd. Het nummer 13 komt in OpenStreetMap ook in Hochfügen voor, dus op de kaart is niet eenduidig te zien welke piste het is."},
-
-  {"id": "hz-tip-neuhuetten", "naam": "Pistetip: Neuhütten (3)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "pistetip", "niveau": "rood",
-   "stappen": [{"soort": "lift", "naam": "6er Neuhüttenbahn"}, {"soort": "piste", "naam": "6er Neuhütten", "nummer": "3"}],
-   "tips": "Door skiresort.info genoemd als pistetip. Je komt uit bij de Firnhütte en het begin van de dalafdaling.",
-   "bronIds": ["sr-hzhf-pistes", "openskimap"], "zekerheid": "één bron",
-   "opmerking": "Volgens OpenStreetMap ca. 2,2 km, van 2.167 naar 1.705 m (intermediate)."},
-
-  {"id": "hf-tip-obitraudi", "naam": "Pistetip: Obitraudi (4, Hochfügen)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "pistetip", "niveau": "zwart",
-   "stappen": [{"soort": "piste", "naam": "Obitraudi", "nummer": "4"}],
-   "tips": "Door skiresort.info genoemd als pistetip in Hochfügen.",
-   "bronIds": ["sr-hzhf-pistes", "openskimap"], "zekerheid": "één bron",
-   "opmerking": "Volgens OpenStreetMap 'advanced', ca. 2,3 km, van 2.321 naar 1.639 m, en loopt door in de afdaling van de Zillertal Shuttle."},
-
-  {"id": "hf-tip-8erjet-dal", "naam": "Pistetip: van de 8er Jet naar het dal (Hochfügen)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "pistetip", "niveau": "gemengd",
-   "stappen": [{"soort": "lift", "naam": "8er Jet"}, {"soort": "piste", "naam": "Gilfert / Pfaffenbichl – 8er Jet Berg zu Tal"}],
-   "tips": "skiresort.info noemt de afdaling van de Pfaffenbühel naar het dalstation van de 8er Jet als tip.",
-   "bronIds": ["sr-hzhf-pistes", "openskimap"], "zekerheid": "één bron",
-   "opmerking": "Let op: de Pfaffenbühel-liften zijn afgebroken voor de nieuwe Kalte Kuchl-gondel (2027/28). Hoe je deze winter boven op de Pfaffenbühel komt, is niet gecontroleerd."},
-
-  {"id": "hz-marthas-run", "naam": "Marthas Run (huttentocht)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "tour", "niveau": "gemengd",
-   "stappen": [
-     {"soort": "lopen", "naam": "Stop bij de Firnhütte"},
-     {"soort": "lopen", "naam": "Stop bij de Wedelhütte"},
-     {"soort": "lopen", "naam": "Stop bij de Kristallhütte"},
-     {"soort": "lopen", "naam": "Stop bij de Abfahrtshütte"}
+   "opmerking": "'Meer dan 13.000 hoogtemeters'"
+  },
+  "stappen": [],
+  "tips": "Officiële uitdaging over rode en zwarte pistes in een vaste volgorde, ook via Ahorn. Alleen als de dalafdaling Ahorn open is. Na afloop laat je je keycard uitlezen bij een kassa en krijg je een oorkonde.",
+  "bronIds": [
+   "mh-runden"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "De precieze volgorde staat op de officiële pagina; die is hier niet overgenomen."
+ },
+ {
+  "id": "ah-familienrunde",
+  "naam": "Familien Runde Ahorn",
+  "gebiedIds": [
+   "ahorn"
+  ],
+  "soort": "tour",
+  "niveau": "blauw",
+  "start": "Bergstation Ahornbahn",
+  "eind": "Bergstation Ahornbahn",
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Piste 2"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 4a AlbertAdler Tour"
+   },
+   {
+    "soort": "lift",
+    "naam": "6SB Ebenwald"
+   },
+   {
+    "soort": "lift",
+    "naam": "8SB Ahorn"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 1 FunRide"
+   },
+   {
+    "soort": "lift",
+    "naam": "Filzenalmlift"
+   },
+   {
+    "soort": "lift",
+    "naam": "Übungslift"
+   },
+   {
+    "soort": "piste",
+    "naam": "Piste 1a/1"
+   }
+  ],
+  "tips": "Rustige officiële familieronde op het zonnige Ahorn-plateau.",
+  "bronIds": [
+   "mh-runden"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ah-talabfahrt",
+  "naam": "Dalafdaling Ahorn",
+  "gebiedIds": [
+   "ahorn"
+  ],
+  "soort": "dalafdaling",
+  "niveau": "gemengd",
+  "eind": "Dalstation Ahornbahn, Mayrhofen",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 5.5,
+     "bronId": "mh-winter"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "TalAbfahrt Ahorn",
+    "nummer": "5"
+   }
+  ],
+  "laatsteTerug": "Laatste bergrit Ahornbahn 16:30.",
+  "tips": "De enige dalafdaling naar Mayrhofen.",
+  "bronIds": [
+   "mh-winter",
+   "mh-preise"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-skiroute-schwendau",
+  "naam": "Skiroute 30 naar Schwendau/Stockach",
+  "gebiedIds": [
+   "penken"
+  ],
+  "soort": "dalafdaling",
+  "niveau": "skiroute",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 10,
+     "bronId": "sr-mh-pistes"
+    }
+   ]
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 1448,
+     "bronId": "sr-mh-pistes"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "skiroute",
+    "naam": "Skiroute Talabfahrt Schwendau",
+    "nummer": "30"
+   }
+  ],
+  "tips": "Lange, niet geprepareerde skiroute naar het dal. Bij controle stond hij als gesloten.",
+  "bronIds": [
+   "sr-mh-pistes",
+   "mh-pistenplan"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "ht-schwarze-pfanne",
+  "naam": "Schwarze Pfanne (dalafdaling Hintertux)",
+  "gebiedIds": [
+   "hintertux"
+  ],
+  "soort": "dalafdaling",
+  "niveau": "rood",
+  "start": "Tuxer Joch",
+  "eind": "Hintertux, dorpskern",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 6,
+     "bronId": "tux-z3000"
+    },
+    {
+     "waarde": 7,
+     "bronId": "sr-ht-pistes"
+    }
    ],
-   "tips": "Door skiresort.info voorgestelde route langs vier hutten. De precieze liften en pistes staan er niet bij.",
-   "bronIds": ["sr-hzhf-pistes"], "zekerheid": "één bron"},
-
-  {"id": "hz-kristall-circuit", "naam": "Kristall Circuit (Kaltenbach – Hochfügen – Kaltenbach)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "tour", "niveau": "gemengd",
-   "start": "Kaltenbach", "eind": "Kaltenbach",
-   "stappen": [],
-   "tips": "Door skiresort.info voorgestelde rondtocht van Kaltenbach naar Hochfügen en terug. Zie de Kornerhof-route voor een concrete invulling.",
-   "bronIds": ["sr-hzhf-pistes"], "zekerheid": "één bron",
-   "opmerking": "De bron geeft geen lijst van liften en pistes."},
-
-  {"id": "kornerhof-hochfuegen", "naam": "Kornerhof-route: rondje Hochfügen", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "kornerhof", "niveau": "rood",
-   "start": "Kornerhof", "eind": "Kornerhof",
-   "stappen": [
-     {"soort": "bus", "naam": "Skibus Linie 3, halte Kornerhof → Talstation Hochzillertal", "opmerking": "bijv. 09:05 → 09:11"},
-     {"soort": "lift", "naam": "Gondel Hochzillertal III naar het centrale station (1.760 m)"},
-     {"soort": "lift", "naam": "Richting Wedelexpress (bergstation 2.377 m)", "opmerking": "Precieze liftvolgorde ter plekke op de pistekaart checken"},
-     {"soort": "piste", "naam": "Afdaling 'Zillertal Shuttle Berg zu Tal' naar Hochfügen", "nummer": "1"},
-     {"soort": "lift", "naam": "8er Jet naar de 8er-Alm (lunch)"},
-     {"soort": "piste", "naam": "Terug naar het dal in Hochfügen"},
-     {"soort": "lift", "naam": "Zillertal Shuttle (8er-gondel) terug richting Hochzillertal"},
-     {"soort": "piste", "naam": "Via Neuhütten naar de Stephan Eberharter Goldpiste", "nummer": "1"},
-     {"soort": "bus", "naam": "Linie 3 vanaf het dalstation (elk half uur tot 18:00) of 15 min lopen"}
+   "opmerking": "De bouwprompt noemt ook 12 km (vanaf de top van de gletsjer gerekend); daar is geen bron voor gevonden."
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 960,
+     "bronId": "sr-ht-pistes"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "piste",
+    "naam": "Talabfahrt Schwarze Pfanne",
+    "nummer": "1"
+   }
+  ],
+  "laatsteTerug": "Laatste afdaling Sommerberg 16:45. Daarna is het nog ver naar Kaltenbach.",
+  "tips": "De bekende lange afdaling van de gletsjer naar het dorp. Volgens skiresort.info de langste piste van het gebied, middelzwaar.",
+  "bronIds": [
+   "tux-z3000",
+   "sr-ht-pistes",
+   "ht-anlagen"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "z3000-gletscherrunde",
+  "naam": "Gletscherrunde (Zillertal 3000)",
+  "gebiedIds": [
+   "penken",
+   "hintertux"
+  ],
+  "soort": "tour",
+  "niveau": "rood",
+  "start": "Finkenberg of Hintertux",
+  "eind": "Hintertux of Finkenberg",
+  "lengteKm": {
+   "opgaven": [
+    {
+     "waarde": 60,
+     "bronId": "ht-gletscherrunde"
+    }
    ],
-   "besteTijd": "Vertrek uiterlijk 09:05. Begin aan de terugweg uit Hochfügen ruim vóór 15:00: de liften sluiten om 16:00.",
-   "laatsteTerug": "Uiterlijk 15:00 in de Zillertal Shuttle in Hochfügen; de laatste dalrit in Hochzillertal is om 16:00.",
-   "tips": "Eigen samenstelling: de hele dag op ski's van de voordeur naar Hochfügen en terug. Lunch in de verbouwde 8er-Alm.",
-   "bronIds": ["boz-skibus-l123", "hz-openingstijden", "hf-live", "hf-8eralm", "openskimap"], "zekerheid": "onzeker",
-   "opmerking": "Eigen voorstel op basis van de officiële dienstregeling, openingstijden en de liften en pistes in OpenSkiMap. De liftvolgorde boven op de berg is niet met een officiële pistekaart gecontroleerd. De tijdsmarge van 15:00 is een eigen inschatting."},
-
-  {"id": "hf-freeride-info", "naam": "Freeride in Hochfügen (alleen informatie)", "gebiedIds": ["hochzillertal-hochfuegen"], "soort": "freeride-info", "niveau": "skiroute",
-   "stappen": [],
-   "tips": "Hochfügen staat bekend om freeriden. Buiten de beveiligde pistes ga je op eigen risico: lees eerst het lawinebericht en de sneeuwsituatie, en ga met een gids als je het terrein niet kent. Het FreeridePoint in de 8er Shop bij het dalstation van de 8er Jet (open tijdens de lifturen) heeft het lawinebericht, het weer, verhuur van LVS/schep/sonde, de Freeride Map en geleide tochten. Er is ook een LVS-oefenveld. De app geeft bewust GEEN off-piste-lijnen.",
-   "bronIds": ["hf-freeride", "hf-freeridepoint"], "zekerheid": "officieel",
-   "opmerking": "FreeridePoint: +43 5280 20777-21. Gratis 'Hochfügen Skifriends'-tochten op een aantal weekenden (data niet gecontroleerd)."}
+   "opmerking": "Circa"
+  },
+  "hoogtemeters": {
+   "opgaven": [
+    {
+     "waarde": 15000,
+     "bronId": "ht-gletscherrunde"
+    }
+   ]
+  },
+  "stappen": [
+   {
+    "soort": "lift",
+    "naam": "Penkenjoch / Finkenberg"
+   },
+   {
+    "soort": "piste",
+    "naam": "Naar de Rastkogel"
+   },
+   {
+    "soort": "piste",
+    "naam": "Naar de Eggalm"
+   },
+   {
+    "soort": "bus",
+    "naam": "Skibus Eggalm (Lanersbach) → Hintertux"
+   },
+   {
+    "soort": "lift",
+    "naam": "Hintertuxer Gletscher (Gletscherbus)"
+   },
+   {
+    "soort": "piste",
+    "naam": "Schwarze Pfanne terug naar Hintertux",
+    "nummer": "1"
+   }
+  ],
+  "besteTijd": "Alleen bij goed weer en weinig wind op de gletsjer. Vroeg starten.",
+  "laatsteTerug": "Vanaf de Kornerhof is dit de verste dagtocht. Plan de terugweg uit Hintertux of Finkenberg ruim van tevoren.",
+  "tips": "Eén dag, ongeveer 60 km piste en 15.000 hoogtemeters. Geldig met de Superskipass. Het hoogtepunt is de Schwarze Pfanne.",
+  "bronIds": [
+   "ht-gletscherrunde",
+   "tux-z3000",
+   "ht-z3000"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "stappen": "onzeker"
+  },
+  "opmerking": "De precieze liftvolgorde staat niet als tekst op de officiële site (alleen als afbeelding). De stappen hier zijn de volgorde van de deelgebieden volgens tux.at."
+ }
 ]

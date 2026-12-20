@@ -481,5 +481,432 @@
   "titel": "OpenStreetMap – node 11190419275",
   "gecontroleerd_op": "2026-12-20",
   "soort": "kaartdata"
+ },
+ {
+  "id": "mh-winter",
+  "url": "https://www.mayrhofen.at/de/mountopolis/winter",
+  "titel": "Mayrhofen – Mountopolis winter",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-pistenplan",
+  "url": "https://www.mayrhofen.at/de/mountopolis/winter/pistenplan-geoeffnete-anlagen",
+  "titel": "Mayrhofen – pistekaart en geopende liften",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-preise",
+  "url": "https://www.mayrhofen.at/de/mountopolis/winter/skipass-preise-oeffnungszeiten",
+  "titel": "Mayrhofen – skipas, prijzen en openingstijden",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-parken",
+  "url": "https://www.mayrhofen.at/de/pages/anreise-parken-und-barrierefrei",
+  "titel": "Mayrhofen – aanreis en parkeren",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-runden",
+  "url": "https://www.mayrhofen.at/de/mountopolis/winter/rundenvorschlaege",
+  "titel": "Mayrhofen – rondevoorstellen (XXL, Fun + Action, HöhenmeterFresser)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-harakiri",
+  "url": "https://www.mayrhofen.at/de/mountopolis/winter/harakiri",
+  "titel": "Mayrhofen – Harakiri",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-kinder",
+  "url": "https://www.mayrhofen.at/de/mountopolis/winter/kinder-im-skigebiet",
+  "titel": "Mayrhofen – kinderen in het skigebied",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-huetten",
+  "url": "https://www.mayrhofen.at/de/pages/bergrestaurants-und-huetten",
+  "titel": "Mayrhofen – bergrestaurants en hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "mh-livecams",
+  "url": "https://www.mayrhofen.at/de/pages/livecams",
+  "titel": "Mayrhofen – livecams",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-home",
+  "url": "https://www.hintertuxergletscher.at/de/",
+  "titel": "Hintertuxer Gletscher – officiële site",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-anlagen",
+  "url": "https://www.hintertuxergletscher.at/de/informationen/aktuelles/geoeffnete-anlagen/",
+  "titel": "Hintertuxer Gletscher – geopende liften en openingstijden (incl. Eggalm, Rastkogel, Finkenberg)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-ski",
+  "url": "https://www.hintertuxergletscher.at/de/skifahren/hintertuxer-gletscher/ski-snowboard/",
+  "titel": "Hintertuxer Gletscher – skiën",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-gletscherrunde",
+  "url": "https://www.hintertuxergletscher.at/de/skifahren/hintertuxer-gletscher/gletscherrunde/",
+  "titel": "Hintertuxer Gletscher – Gletscherrunde",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-z3000",
+  "url": "https://www.hintertuxergletscher.at/de/skifahren/ski-und-gletscherwelt-zillertal-3000/",
+  "titel": "Ski- & Gletscherwelt Zillertal 3000",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-skibus",
+  "url": "https://www.hintertuxergletscher.at/de/informationen/besuch-planen/skibus-wanderbus/",
+  "titel": "Hintertux – skibus",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-huetten",
+  "url": "https://www.hintertuxergletscher.at/de/informationen/besuch-planen/huetten-restaurants/",
+  "titel": "Hintertux/Tux – hutten en restaurants",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "ht-webcams",
+  "url": "https://www.hintertuxergletscher.at/de/skifahren/skigebietsinfo/webcams/",
+  "titel": "Hintertuxer Gletscher – webcams",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "tux-z3000",
+  "url": "https://www.tux.at/gletscherwelt-zillertal-3000/",
+  "titel": "TVB Tux – Gletscherwelt Zillertal 3000",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "tux-ht",
+  "url": "https://www.tux.at/hintertuxer-gletscher/",
+  "titel": "TVB Tux – Hintertuxer Gletscher",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "eggalm",
+  "url": "https://www.eggalm.at/",
+  "titel": "Eggalm – officiële site",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "officieel"
+ },
+ {
+  "id": "sr-mh",
+  "url": "https://www.skiresort.com/en/ski-resort/mayrhofen-penken-ahorn-rastkogel-eggalm-mountopolis/",
+  "titel": "skiresort.info – Mayrhofen (Mountopolis)",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-mh-pistes",
+  "url": "https://www.skiresort.com/en/ski-resort/mayrhofen-penken-ahorn-rastkogel-eggalm-mountopolis/test-result/slope-offering/",
+  "titel": "skiresort.info – Mayrhofen: pisteaanbod en pistetips",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-mh-gastro",
+  "url": "https://www.skiresort.com/en/ski-resort/mayrhofen-penken-ahorn-rastkogel-eggalm-mountopolis/test-result/gastronomy/",
+  "titel": "skiresort.info – Mayrhofen: hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-ht",
+  "url": "https://www.skiresort.com/en/ski-resort/hintertux-glacier-hintertuxer-gletscher/",
+  "titel": "skiresort.info – Hintertuxer Gletscher",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-ht-pistes",
+  "url": "https://www.skiresort.com/en/ski-resort/hintertux-glacier-hintertuxer-gletscher/test-result/slope-offering/",
+  "titel": "skiresort.info – Hintertux: pisteaanbod",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "sr-ht-gastro",
+  "url": "https://www.skiresort.com/en/ski-resort/hintertux-glacier-hintertuxer-gletscher/test-result/gastronomy/",
+  "titel": "skiresort.info – Hintertux: hutten",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "portal"
+ },
+ {
+  "id": "osm-way-141195738",
+  "url": "https://www.openstreetmap.org/way/141195738",
+  "titel": "OpenStreetMap – Granatalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-139080669",
+  "url": "https://www.openstreetmap.org/way/139080669",
+  "titel": "OpenStreetMap – Schneekar-Hütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-1891130275",
+  "url": "https://www.openstreetmap.org/node/1891130275",
+  "titel": "OpenStreetMap – Gschößwandhaus",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-7733731408",
+  "url": "https://www.openstreetmap.org/node/7733731408",
+  "titel": "OpenStreetMap – Kasermandl am Penken",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-31838738",
+  "url": "https://www.openstreetmap.org/way/31838738",
+  "titel": "OpenStreetMap – Grillhofalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-141195792",
+  "url": "https://www.openstreetmap.org/way/141195792",
+  "titel": "OpenStreetMap – Penkenjochhaus",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-141195977",
+  "url": "https://www.openstreetmap.org/way/141195977",
+  "titel": "OpenStreetMap – Penkentenne",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-141123076",
+  "url": "https://www.openstreetmap.org/way/141123076",
+  "titel": "OpenStreetMap – Almstüberl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-141122856",
+  "url": "https://www.openstreetmap.org/way/141122856",
+  "titel": "OpenStreetMap – Penken Panorahma Restaurant",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-7315466585",
+  "url": "https://www.openstreetmap.org/node/7315466585",
+  "titel": "OpenStreetMap – Restaurant Pilzbar",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-8535885299",
+  "url": "https://www.openstreetmap.org/node/8535885299",
+  "titel": "OpenStreetMap – Gasthaus Lärchwaldhütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-7313174791",
+  "url": "https://www.openstreetmap.org/node/7313174791",
+  "titel": "OpenStreetMap – Bergrast",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-5248322122",
+  "url": "https://www.openstreetmap.org/node/5248322122",
+  "titel": "OpenStreetMap – Stieralm Penken",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-139080639",
+  "url": "https://www.openstreetmap.org/way/139080639",
+  "titel": "OpenStreetMap – Hildes Schitenne",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-139080734",
+  "url": "https://www.openstreetmap.org/way/139080734",
+  "titel": "OpenStreetMap – Jausenstation Tappenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-357331196",
+  "url": "https://www.openstreetmap.org/node/357331196",
+  "titel": "OpenStreetMap – Restaurant Horberg",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-96717060",
+  "url": "https://www.openstreetmap.org/way/96717060",
+  "titel": "OpenStreetMap – Kressbrunnalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-96717058",
+  "url": "https://www.openstreetmap.org/way/96717058",
+  "titel": "OpenStreetMap – Eisberghütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-139080668",
+  "url": "https://www.openstreetmap.org/way/139080668",
+  "titel": "OpenStreetMap – Schiestl's Sunnalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-371684540",
+  "url": "https://www.openstreetmap.org/way/371684540",
+  "titel": "OpenStreetMap – Unterbergalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-12444009101",
+  "url": "https://www.openstreetmap.org/node/12444009101",
+  "titel": "OpenStreetMap – Hiatamadl Apres Ski Stadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-27337843",
+  "url": "https://www.openstreetmap.org/node/27337843",
+  "titel": "OpenStreetMap – Lämmerbichl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-149009277",
+  "url": "https://www.openstreetmap.org/way/149009277",
+  "titel": "OpenStreetMap – Heidi´s Skistall",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-144009265",
+  "url": "https://www.openstreetmap.org/way/144009265",
+  "titel": "OpenStreetMap – Waldhaus",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-94165808",
+  "url": "https://www.openstreetmap.org/way/94165808",
+  "titel": "OpenStreetMap – Kasermandl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-208444873",
+  "url": "https://www.openstreetmap.org/way/208444873",
+  "titel": "OpenStreetMap – Berggasthaus Eggalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-208444877",
+  "url": "https://www.openstreetmap.org/way/208444877",
+  "titel": "OpenStreetMap – Egger Schialm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-1620496977",
+  "url": "https://www.openstreetmap.org/node/1620496977",
+  "titel": "OpenStreetMap – Lattenalm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-144009269",
+  "url": "https://www.openstreetmap.org/way/144009269",
+  "titel": "OpenStreetMap – Vogelnest",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-357164671",
+  "url": "https://www.openstreetmap.org/node/357164671",
+  "titel": "OpenStreetMap – Ahornhütte",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-141323612",
+  "url": "https://www.openstreetmap.org/way/141323612",
+  "titel": "OpenStreetMap – Filzenstadl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-way-141323613",
+  "url": "https://www.openstreetmap.org/way/141323613",
+  "titel": "OpenStreetMap – Bergrestaurant Panorama",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-8901802197",
+  "url": "https://www.openstreetmap.org/node/8901802197",
+  "titel": "OpenStreetMap – Stoaner's Bienenhäusl",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-3846260929",
+  "url": "https://www.openstreetmap.org/node/3846260929",
+  "titel": "OpenStreetMap – Restaurant Beim Hesser",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
+ },
+ {
+  "id": "osm-node-347759575",
+  "url": "https://www.openstreetmap.org/node/347759575",
+  "titel": "OpenStreetMap – 8er Alm",
+  "gecontroleerd_op": "2026-12-20",
+  "soort": "kaartdata"
  }
 ]

@@ -224,5 +224,403 @@
    "hoogte": "meerdere bronnen"
   },
   "opmerking": "Hochfügen bouwt voor winter 2027/28 de nieuwe 10er-gondel 'Kalte Kuchl'. Die vervangt de Pfaffenbühel-stoeltjeslift en sleeplift Pfaffenbühel II, die al zijn afgebroken. In de OpenSkiMap-data staat de oude 2er Pfaffenbühel mogelijk nog. Er is geen officiële pistekaart-PDF gevonden, alleen het interactieve panorama. Het seizoen van Hochzillertal loopt van 05-12-2026 t/m 11-04-2027, dat van Hochfügen van 04-12-2026 t/m 11-04-2027."
+ },
+ {
+  "id": "penken",
+  "naam": "Mayrhofen – Penken, Finkenberg, Rastkogel & Eggalm",
+  "regioId": "mayrhofen-z3000",
+  "kort": "Het grote verbonden gebied boven Mayrhofen, Finkenberg en Lanersbach. Hier liggen de Harakiri, het PenkenPark en de XXL-ronde naar Rastkogel en Eggalm. Vanaf de Penken is er geen dalafdaling naar Mayrhofen: je gaat met de gondel naar beneden.",
+  "hoogte": {
+   "min": {
+    "opgaven": [
+     {
+      "waarde": 630,
+      "bronId": "sr-mh"
+     }
+    ]
+   },
+   "max": {
+    "opgaven": [
+     {
+      "waarde": 2500,
+      "bronId": "sr-mh"
+     }
+    ]
+   }
+  },
+  "pisteKm": {
+   "totaal": {
+    "opgaven": [
+     {
+      "waarde": 142,
+      "bronId": "mh-winter"
+     },
+     {
+      "waarde": 142,
+      "bronId": "sr-mh"
+     }
+    ],
+    "opmerking": "Mountopolis-totaal, inclusief Ahorn."
+   },
+   "blauw": {
+    "opgaven": [
+     {
+      "waarde": 44,
+      "bronId": "sr-mh"
+     }
+    ]
+   },
+   "rood": {
+    "opgaven": [
+     {
+      "waarde": 66,
+      "bronId": "sr-mh"
+     }
+    ]
+   },
+   "zwart": {
+    "opgaven": [
+     {
+      "waarde": 32,
+      "bronId": "sr-mh"
+     }
+    ]
+   },
+   "skiroute": {
+    "opgaven": [
+     {
+      "waarde": 8.7,
+      "bronId": "sr-mh"
+     }
+    ]
+   }
+  },
+  "liften": {
+   "opgaven": [
+    {
+     "waarde": 61,
+     "bronId": "mh-winter"
+    },
+    {
+     "waarde": 61,
+     "bronId": "sr-mh"
+    }
+   ],
+   "opmerking": "Inclusief Ahorn."
+  },
+  "seizoen": {
+   "van": "2026-12-04",
+   "tot": "2027-04-11"
+  },
+  "openingstijden": "Penkenbahn en Horbergbahn vanaf 25-12 08:00–17:00 (laatste bergrit 16:30), daarvoor 08:30–17:00. Möslbahn 08:00–17:00 (laatste bergrit 16:00). Sleep- en stoeltjesliften Penken 08:00–16:00. Finkenberg 08:15–16:30, Rastkogel 08:30–16:30, Eggalm 08:30–16:30 (vanaf 25-12). Tijden kunnen per weersituatie verschuiven.",
+  "instappunten": [
+   {
+    "id": "penkenbahn",
+    "naam": "Penkenbahn (Mayrhofen centrum)",
+    "plaats": "Mayrhofen",
+    "coord": [
+     11.86064,
+     47.16342
+    ],
+    "lift": "Penkenbahn (gondel)",
+    "parkeren": "Geen parkeerplaats; voor de Penken wordt de Horbergbahn aangeraden.",
+    "skibushalte": "Skibussen in Mayrhofen; Zillertalbahn-station Mayrhofen op loopafstand (gratis met Superskipass).",
+    "bronIds": [
+     "mh-parken",
+     "zt-superskipass",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "horbergbahn",
+    "naam": "Horbergbahn (Schwendau)",
+    "plaats": "Schwendau",
+    "coord": [
+     11.85778,
+     47.19056
+    ],
+    "lift": "Horbergbahn (gondel)",
+    "parkeren": "Gratis parkeren; aanbevolen voor de Penken.",
+    "bronIds": [
+     "mh-parken",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "moeslbahn",
+    "naam": "Möslbahn (Hochschwendberg)",
+    "plaats": "Hippach/Schwendau",
+    "coord": [
+     11.8189,
+     47.20592
+    ],
+    "lift": "Möslbahn I + II (gondel)",
+    "parkeren": "Gratis voor gasten 07:00–18:00.",
+    "bronIds": [
+     "mh-parken",
+     "mh-preise",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "finkenberg",
+    "naam": "Finkenberger Almbahn",
+    "plaats": "Finkenberg",
+    "coord": [
+     11.82217,
+     47.1525
+    ],
+    "lift": "Finkenberger Almbahn I + II",
+    "parkeren": "Gratis parkeren.",
+    "skibushalte": "Red Line (Mayrhofen–Finkenberg–Rastkogel–Eggalm).",
+    "bronIds": [
+     "ht-gletscherrunde",
+     "ht-skibus",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "rastkogelbahn",
+    "naam": "Rastkogelbahn (Vorderlanersbach)",
+    "plaats": "Tux-Vorderlanersbach",
+    "coord": [
+     11.74311,
+     47.16367
+    ],
+    "lift": "Rastkogelbahn (gondel)",
+    "skibushalte": "Red Line en Tuxer Sportbus.",
+    "bronIds": [
+     "ht-anlagen",
+     "ht-skibus",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   },
+   {
+    "id": "eggalmbahn",
+    "naam": "Eggalmbahn (Lanersbach)",
+    "plaats": "Tux-Lanersbach",
+    "coord": [
+     11.72853,
+     47.1571
+    ],
+    "lift": "Eggalmbahn (4er-gondel, ca. 8 min)",
+    "skibushalte": "Tuxer Sportbus en Red Line; skibus naar Hintertux.",
+    "bronIds": [
+     "tux-z3000",
+     "ht-skibus",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   }
+  ],
+  "verbindingen": "Penken, Finkenberg, Rastkogel en Eggalm zijn op ski's verbonden. De 150er Tux verbindt de Penken met de Rastkogel-kant. Ahorn ligt apart, aan de andere kant van Mayrhofen. Van de Eggalm naar de Hintertuxer Gletscher ga je met de skibus.",
+  "dalafdaling": "Er is geen dalafdaling van de Penken naar Mayrhofen: met de Penkenbahn naar beneden. Skiroute 30 naar Schwendau (volgens skiresort.info 10 km en 1.448 hm) stond bij controle als gesloten. Van de Eggalm loopt een dalafdaling naar Lanersbach (77b) en van de Rastkogel naar Vorderlanersbach (77).",
+  "pistekaartPdf": "https://www.tux.at/fileadmin/user_upload/Dokumente/Pano_ZGB_2026-27_MitBergfahrt_SZ3000_compressed.pdf",
+  "interactieveKaart": "https://zillertal.intermaps.com/mayrhofen",
+  "webcams": [
+   "https://www.mayrhofen.at/de/pages/livecams",
+   "https://holfuy.com/de/weather/1473"
+  ],
+  "kinderen": "KinderLand Horberg bij het dalstation van de Horbergbahn: 09:00–16:00, wo/vr tot 19:00, vanaf 06-12-2026, dagkaart € 10 (kinderen € 5). Pepis Winter-Kinderland op de Penken, Kidsslope op de Rastkogel, gratis Kinderpark op de Eggalm. Kinderen tot 6 jaar gaan gratis in de lift met een begeleider. Kinderopvang in het skigebied: niet gevonden (alleen een externe kinderskischool).",
+  "snowpark": "PenkenPark (bij de 150er Tux en de Grillhofalm).",
+  "bronIds": [
+   "mh-winter",
+   "mh-pistenplan",
+   "mh-preise",
+   "mh-parken",
+   "mh-kinder",
+   "mh-livecams",
+   "ht-anlagen",
+   "ht-z3000",
+   "tux-z3000",
+   "eggalm",
+   "sr-mh",
+   "sr-mh-pistes"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "hoogte": "één bron",
+   "pisteKm": "meerdere bronnen"
+  },
+  "opmerking": "De kleurverdeling komt alleen van skiresort.info en geldt voor heel Mountopolis incl. Ahorn. De officiële Mountopolis-pistekaart is een JPG: https://images.contenthub.dev/390osprlshgj/7f0af684ee3810d89b24ccda517e7da0/2026-27_MBB_Pano_MBB_LEGENDE_DE_NEU_kleiner.jpg"
+ },
+ {
+  "id": "ahorn",
+  "naam": "Mayrhofen – Ahorn",
+  "regioId": "mayrhofen-z3000",
+  "kort": "Breed, zonnig plateau boven Mayrhofen met een familieronde en een dalafdaling van 5,5 km. Niet per piste verbonden met de Penken.",
+  "seizoen": {
+   "van": "2026-12-12",
+   "tot": "2027-04-04"
+  },
+  "openingstijden": "Ahornbahn 07:30–17:00 (laatste bergrit 16:30).",
+  "instappunten": [
+   {
+    "id": "ahornbahn",
+    "naam": "Ahornbahn (Mayrhofen)",
+    "plaats": "Mayrhofen",
+    "coord": [
+     11.85973,
+     47.16035
+    ],
+    "lift": "Ahornbahn (kabelbaan)",
+    "parkeren": "Betaald dagparkeren; skiërs voor Ahorn/Penken betalen een gereduceerd tarief van € 3 (valideren tot 17:00).",
+    "skibushalte": "Skibussen Mayrhofen.",
+    "bronIds": [
+     "mh-parken",
+     "openskimap"
+    ],
+    "zekerheid": "officieel"
+   }
+  ],
+  "verbindingen": "Alleen via het dal met de Penken verbonden (Ahornbahn ↔ Penkenbahn liggen in Mayrhofen dicht bij elkaar).",
+  "dalafdaling": "TalAbfahrt Ahorn: 5,5 km naar Mayrhofen.",
+  "interactieveKaart": "https://zillertal.intermaps.com/mayrhofen",
+  "webcams": [
+   "https://www.mayrhofen.at/de/pages/livecams"
+  ],
+  "kinderen": "Officiële 'Familien Runde Ahorn' met oefenlift.",
+  "bronIds": [
+   "mh-preise",
+   "mh-winter",
+   "mh-parken",
+   "mh-runden"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "verbindingen": "onzeker"
+  },
+  "opmerking": "Ahorn opent op 12-12; de Ahornbahn rijdt volgens de openingstijden tot 04-04-2027. Aparte pistekilometers voor Ahorn zijn niet gevonden: die zitten in het Mountopolis-totaal (142 km). Dat Ahorn alleen via het dal bereikbaar is, staat niet letterlijk op de officiële site."
+ },
+ {
+  "id": "hintertux",
+  "naam": "Hintertuxer Gletscher",
+  "regioId": "mayrhofen-z3000",
+  "kort": "Gletsjer tot 3.250 m en het hele jaar open. Sneeuwzeker, maar gevoelig voor wind en slecht zicht. Het verst weg vanaf de Kornerhof.",
+  "hoogte": {
+   "min": {
+    "opgaven": [
+     {
+      "waarde": 1500,
+      "bronId": "sr-ht"
+     }
+    ]
+   },
+   "max": {
+    "opgaven": [
+     {
+      "waarde": 3250,
+      "bronId": "ht-anlagen"
+     },
+     {
+      "waarde": 3250,
+      "bronId": "sr-ht"
+     }
+    ]
+   }
+  },
+  "pisteKm": {
+   "totaal": {
+    "opgaven": [
+     {
+      "waarde": 58,
+      "bronId": "ht-ski"
+     },
+     {
+      "waarde": 62,
+      "bronId": "tux-ht"
+     },
+     {
+      "waarde": 64,
+      "bronId": "sr-ht"
+     }
+    ],
+    "opmerking": "Ook op de officiële site staan 58 en 64 km op verschillende plekken."
+   },
+   "blauw": {
+    "opgaven": [
+     {
+      "waarde": 17.2,
+      "bronId": "sr-ht"
+     }
+    ]
+   },
+   "rood": {
+    "opgaven": [
+     {
+      "waarde": 35.1,
+      "bronId": "sr-ht"
+     }
+    ]
+   },
+   "zwart": {
+    "opgaven": [
+     {
+      "waarde": 11.7,
+      "bronId": "sr-ht"
+     }
+    ]
+   }
+  },
+  "liften": {
+   "opgaven": [
+    {
+     "waarde": 21,
+     "bronId": "sr-ht"
+    }
+   ]
+  },
+  "openingstijden": "Het hele jaar, dagelijks 08:15–16:30. Laatste afdaling: Gefrorene Wand 16:00, Tuxer Fernerhaus 16:30, Sommerberg 16:45.",
+  "instappunten": [
+   {
+    "id": "gletscherbus",
+    "naam": "Gletscherbus 1 (Hintertux)",
+    "plaats": "Hintertux 794, Tux",
+    "coord": [
+     11.67498,
+     47.10683
+    ],
+    "lift": "Gletscherbus 1",
+    "parkeren": "Gratis parkeren bij het dalstation.",
+    "skibushalte": "Tuxer Sportbus; Green Line vanuit Mayrhofen.",
+    "bronIds": [
+     "ht-anlagen",
+     "ht-gletscherrunde",
+     "ht-skibus",
+     "zt-superskipass"
+    ],
+    "zekerheid": "officieel",
+    "opmerking": "Coördinaat via OpenStreetMap/Nominatim ('Gletscherbus 1 Talstation')."
+   }
+  ],
+  "verbindingen": "Niet per lift met de Eggalm verbonden: daarvoor neem je de skibus.",
+  "dalafdaling": "Schwarze Pfanne (piste 1) naar Hintertux. De lengte verschilt per bron: zie de route.",
+  "pistekaartPdf": "https://www.tux.at/fileadmin/user_upload/Dokumente/Pano_Gletscher_2026-27_mitLegende_compressed.pdf",
+  "interactieveKaart": "https://zillertal.intermaps.com/hintertuxer_gletscher",
+  "webcams": [
+   "https://www.hintertuxergletscher.at/de/skifahren/skigebietsinfo/webcams/",
+   "https://hintertux.panomax.com/gefrorenewand"
+  ],
+  "kinderen": "Kidsslope, Funslope en de beginnerszone Flohpark.",
+  "snowpark": "Betterpark Hintertux.",
+  "bronIds": [
+   "ht-home",
+   "ht-anlagen",
+   "ht-ski",
+   "tux-ht",
+   "sr-ht",
+   "ht-webcams"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "pisteKm": "meerdere bronnen",
+   "liften": "één bron"
+  },
+  "opmerking": "Nieuw sinds oktober 2026: de 10er-gondel Tuxer Ferner vervangt de 4er van Sommerberg naar het Tuxer Fernerhaus. Officiële regels voor sluiting bij storm niet gevonden."
  }
 ]

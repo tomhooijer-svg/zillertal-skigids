@@ -1,174 +1,1330 @@
 [
-  {"id": "hz-mountain-view", "naam": "Bergrestaurant Mountain View", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg", "hoogte": 1760,
-   "coord": [11.8471, 47.26964], "bij": "Bergstation Hochzillertal II/III (centraal station)", "soort": "zelfbediening", "prijsniveau": 2,
-   "reserveren": "niet nodig", "zonderSki": "gondel", "kindvriendelijk": "Familierestaurant; de kinderopvang Zwergerl Club zit ernaast.",
-   "omschrijving": "Groot zelfbedieningsrestaurant op het knooppunt waar de gondels uit Kaltenbach aankomen. Praktisch voor een snelle stop of om af te spreken met wie met de gondel naar boven komt.",
-   "bronIds": ["hz-mountainview", "sr-hzhf-gastro", "osm-node-6187854099"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"prijsniveau": "onzeker", "zonderSki": "onzeker"},
-   "opmerking": "Prijsniveau is een indicatie op basis van 'zelfbediening'; het menu is niet gecontroleerd. Of je als voetganger een gondelkaartje kunt kopen is niet gecontroleerd."},
-
-  {"id": "hz-albergo", "naam": "Albergo", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 2400, "coord": [11.82667, 47.25811], "bij": "Bergstation Wimbachexpress", "soort": "bergrestaurant", "prijsniveau": 4,
-   "reserveren": "aanbevolen", "zonderSki": "gondel", "website": "https://www.albergo.at/",
-   "omschrijving": "Italiaans panoramarestaurant met huisgemaakte pasta en een martinibar, met suites en spa. Hoger segment.",
-   "bronIds": ["hz-albergo", "sr-hzhf-gastro", "osm-node-6187838672"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"hoogte": "meerdere bronnen", "prijsniveau": "onzeker", "reserveren": "onzeker", "zonderSki": "onzeker"},
-   "opmerking": "Hoogte: Hochzillertal noemt 2.400 m, skiresort.info 2.340 m en OpenStreetMap 2.147 m (dat lijkt een fout). Prijsniveau en reserveren zijn een inschatting op basis van het concept; niet gecontroleerd."},
-
-  {"id": "hz-wedelhuette", "naam": "Wedelhütte", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 2350, "coord": [11.81062, 47.25596], "bij": "Bij de Wedelexpress, op de verbinding Hochzillertal–Hochfügen", "soort": "hut", "prijsniveau": 4,
-   "reserveren": "aanbevolen", "zonderSki": "nee", "website": "https://www.wedelhuette.at/",
-   "omschrijving": "De bekendste hut van het gebied: gourmetlounge, zonneterrassen en een wijnkelder in de rots. Heeft ook suites. Hoog prijsniveau; meer een culinaire stop dan een snelle lunch.",
-   "bronIds": ["hz-wedelhuette", "sr-hzhf-gastro", "osm-node-613114549"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"prijsniveau": "onzeker", "reserveren": "onzeker", "zonderSki": "onzeker"},
-   "opmerking": "Hoogte 2.350 m (Hochzillertal) of 2.352 m (skiresort.info)."},
-
-  {"id": "hz-kristallhuette", "naam": "Kristallhütte", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 2147, "coord": [11.83857, 47.2502], "bij": "Bergstation 8er Kristall-Express", "soort": "hut", "prijsniveau": 3,
-   "reserveren": "aanbevolen", "zonderSki": "nee", "website": "https://www.kristallhuette.at/",
-   "omschrijving": "Populaire hotspot met een groot zonneterras, creatieve keuken en clubmuziek. Ook een designhotel.",
-   "bronIds": ["hz-kristallhuette", "sr-hzhf-gastro", "osm-node-331948842"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"prijsniveau": "onzeker", "reserveren": "onzeker"},
-   "opmerking": "De bouwprompt meldt dat de hut voor december 2026 vernieuwd is. Dat staat NIET op de officiële Hochzillertal-site en is dus onzeker. Hoogte 2.147 m (eigen pagina) of 2.148 m (overzicht)."},
-
-  {"id": "hz-kashuette", "naam": "Kashütte", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 2000, "coord": [11.83411, 47.25131], "bij": "Bij de Hirschbichllift (funslope)", "soort": "hut", "prijsniveau": 2,
-   "reserveren": "onbekend", "zonderSki": "nee", "website": "https://www.kashuette.com/",
-   "omschrijving": "Herbouwde hut met stevige, huiselijke Tiroler kost.",
-   "bronIds": ["hz-kashuette", "sr-hzhf-gastro", "osm-way-835065658"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"hoogte": "meerdere bronnen", "prijsniveau": "onzeker"},
-   "opmerking": "Hoogte 2.000 m (Hochzillertal) of 2.085 m (skiresort.info)."},
-
-  {"id": "hz-marendalm", "naam": "Marendalm", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "coord": [11.85263, 47.26455], "bij": "Dalstation Sonnenjet / Zirbenlift", "soort": "hut",
-   "reserveren": "onbekend", "zonderSki": "onbekend",
-   "omschrijving": "Rookvrije hut met een nieuwe zonnelounge met skybar en een kippengrill.",
-   "bronIds": ["hz-marendalm", "osm-node-331956561"], "zekerheid": "officieel",
-   "opmerking": "Hoogte niet vermeld. Webcam 'Marendalm' op de Hochzillertal-site."},
-
-  {"id": "hz-firnhuette", "naam": "Firnhütte", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 1700, "coord": [11.84485, 47.27381], "bij": "Dalstation Neuhüttenbahn, begin van de dalafdaling", "soort": "hut", "prijsniveau": 3,
-   "reserveren": "onbekend", "zonderSki": "onbekend", "website": "https://firnhuette.at/",
-   "omschrijving": "Wat chiquere hut met gerechten op de hete steen, aan het begin van de afdaling naar Kaltenbach.",
-   "bronIds": ["hz-firnhuette", "sr-hzhf-gastro", "osm-way-416844562"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"hoogte": "één bron", "prijsniveau": "onzeker"},
-   "opmerking": "Hoogte alleen volgens skiresort.info."},
-
-  {"id": "hz-platzlalm", "naam": "Berggasthof Platzlalm", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 1790, "coord": [11.84565, 47.26863], "bij": "Bij het centrale station (Mountain View)", "soort": "hut",
-   "reserveren": "onbekend", "zonderSki": "onbekend", "website": "https://www.platzlalm.at/",
-   "omschrijving": "Berggasthof met Tiroler specialiteiten en een zonneterras.",
-   "bronIds": ["sr-hzhf-gastro", "osm-node-4785922803"], "zekerheid": "meerdere bronnen",
-   "opmerking": "Staat niet in het huttenoverzicht van hochzillertal.com."},
-
-  {"id": "hz-kaltenbacher-skihuette", "naam": "Kaltenbacher Skihütte", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 1800, "coord": [11.83976, 47.27387], "bij": "Bij de 6er Neuhütten", "soort": "hut",
-   "reserveren": "onbekend", "zonderSki": "onbekend",
-   "omschrijving": "Rustieke hut met zonneterras.",
-   "bronIds": ["sr-hzhf-gastro", "osm-way-86912996"], "zekerheid": "meerdere bronnen",
-   "opmerking": "Hoogte 1.800 m (skiresort.info) of 1.765 m (OpenStreetMap). Ligt volgens OSM ca. 110 m van de dichtstbijzijnde piste."},
-
-  {"id": "hz-zirmstadl", "naam": "Zirmstadl", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 1800, "coord": [11.84442, 47.26986], "bij": "Bij het centrale station", "soort": "hut",
-   "zonderSki": "onbekend", "website": "https://www.zirmstadl.at/",
-   "omschrijving": "Hut bij het centrale station; verder weinig officiële informatie gevonden.",
-   "bronIds": ["osm-node-298876694", "sr-hzhf-gastro"], "zekerheid": "één bron",
-   "opmerking": "Alleen genoemd in een fotobijschrift op skiresort.info; locatie en hoogte volgens OpenStreetMap."},
-
-  {"id": "hz-schi-alm", "naam": "Zillertaler Schi-Alm", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 1740, "coord": [11.84613, 47.27001], "bij": "Bij het centrale station", "soort": "hut",
-   "zonderSki": "onbekend", "website": "http://www.zillertalerschialm.at/",
-   "omschrijving": "Hut bij het centrale station; niet in de officiële lijsten gevonden.",
-   "bronIds": ["osm-way-93477027"], "zekerheid": "onzeker",
-   "opmerking": "Alleen bekend uit OpenStreetMap. Of hij deze winter open is, is niet gecontroleerd."},
-
-  {"id": "hz-boxenstopp", "naam": "Boxenstopp", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "coord": [11.84492, 47.27384], "bij": "Dalstation Neuhüttenbahn (naast de Firnhütte)", "soort": "bar",
-   "zonderSki": "onbekend",
-   "omschrijving": "Bar bij de Neuhüttenbahn.",
-   "bronIds": ["osm-node-333787245"], "zekerheid": "onzeker",
-   "opmerking": "Alleen bekend uit OpenStreetMap."},
-
-  {"id": "hz-schistadl", "naam": "Schistadl", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "coord": [11.85924, 47.27932], "bij": "Aan de dalafdaling, bij de gondel Hochzillertal III", "soort": "hut",
-   "zonderSki": "onbekend",
-   "omschrijving": "Hut aan de dalafdaling naar Kaltenbach.",
-   "bronIds": ["osm-way-96562577"], "zekerheid": "onzeker",
-   "opmerking": "Alleen bekend uit OpenStreetMap."},
-
-  {"id": "hz-abfahrtshuette", "naam": "Abfahrtshütte (Abfahrtsalm)", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "coord": [11.86942, 47.26315], "bij": "Aan de skiroute naar Aschau", "soort": "hut",
-   "zonderSki": "onbekend",
-   "omschrijving": "Rustieke hut halverwege de lange afdaling naar Aschau. Let op de tijd: daarna moet je nog de skibus terug halen.",
-   "bronIds": ["sr-hzhf-gastro", "osm-way-179763573"], "zekerheid": "meerdere bronnen",
-   "opmerking": "skiresort.info noemt hem 'Abfahrtshütte', OpenStreetMap 'Abfahrtsalm'."},
-
-  {"id": "hz-postalm", "naam": "Postalm", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.8734, 47.28816], "bij": "Onderaan de Stephan Eberharter Goldpiste, bij het dalstation in Kaltenbach", "soort": "dalhut",
-   "zonderSki": "wandelpad",
-   "omschrijving": "Après-ski-hut aan het einde van de dalafdaling in Kaltenbach. Te voet bereikbaar vanuit het dorp.",
-   "bronIds": ["osm-way-97224255"], "zekerheid": "één bron",
-   "opmerking": "Alleen bekend uit OpenStreetMap (als 'pub'). Door Tom zelf genoemd als grensgeval dat nog meetelt."},
-
-  {"id": "hz-wedelstube", "naam": "Café Wedelstube", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.8729, 47.28896], "bij": "Dalstation Hochzillertal, Kaltenbach", "soort": "dalhut",
-   "zonderSki": "wandelpad",
-   "omschrijving": "Café bij het dalstation.",
-   "bronIds": ["osm-node-11190419273"], "zekerheid": "onzeker",
-   "opmerking": "Alleen bekend uit OpenStreetMap."},
-
-  {"id": "hz-schic", "naam": "sChic Lifestyle & Bar", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.87293, 47.28933], "bij": "Dalstation Hochzillertal, Kaltenbach", "soort": "bar",
-   "zonderSki": "wandelpad",
-   "omschrijving": "Bar bij het dalstation.",
-   "bronIds": ["osm-node-11190419275"], "zekerheid": "onzeker",
-   "opmerking": "Alleen bekend uit OpenStreetMap."},
-
-  {"id": "hf-8eralm", "naam": "8er-Alm", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 2130, "coord": [11.7585, 47.2494], "bij": "Bergstation 8er Jet (Hochfügen)", "soort": "bergrestaurant", "prijsniveau": 2,
-   "reserveren": "mogelijk", "zonderSki": "gondel",
-   "omschrijving": "Grondig verbouwd en nu het centrale restaurant van Hochfügen. Beneden zelfbediening met live-cooking, boven een pizzeria met bediening. Overdekt zonneterras met een glazen dak dat open kan, plus een kiosk. Dagelijks 09:00–15:30, keuken 10:00–15:00.",
-   "kindvriendelijk": "Zelfbediening en pizza: makkelijk met kinderen (eigen inschatting).",
-   "bronIds": ["hf-8eralm", "sr-hzhf-gastro"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"hoogte": "één bron", "prijsniveau": "onzeker", "coord": "onzeker", "kindvriendelijk": "onzeker"},
-   "opmerking": "Reserveren alleen in het bedieningsgedeelte (in vakanties om 11:30 of vanaf 13:30), tel. +43 5280 225. skiresort.info noemt de verbouwing '2025/26'. De coördinaat is het bergstation van de 8er Jet (OpenSkiMap), niet het gebouw zelf."},
-
-  {"id": "hf-holzalm", "naam": "Holzalm Hochfügen", "gebiedId": "hochzillertal-hochfuegen", "ligging": "berg",
-   "hoogte": 1935, "coord": [11.79324, 47.26908], "bij": "Bij de 6er Holzalm-stoeltjeslift", "soort": "hut", "prijsniveau": 3,
-   "reserveren": "onbekend", "zonderSki": "nee", "website": "http://www.holzalm.com/",
-   "omschrijving": "Hut uit 2013 met bediening op het terras en een wat verfijndere keuken. Dagelijks 08:00–17:00.",
-   "bronIds": ["hf-holzalm", "sr-hzhf-gastro", "osm-way-340723031"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"prijsniveau": "onzeker"}},
-
-  {"id": "hf-montana-alm", "naam": "Montana Alm", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.77811, 47.27062], "bij": "Direct aan de piste in Hochfügen-dorp", "soort": "dalhut",
-   "reserveren": "aanbevolen", "zonderSki": "wandelpad", "website": "https://www.montana.at/montana-alm/",
-   "omschrijving": "Hut aan de piste in Hochfügen. 's Middags een foodtruck met zelfbediening, 's avonds à la carte. Nieuw: een ijsbaan en een curlingbaan op het terras.",
-   "kindvriendelijk": "Ijsbaan op het terras (eigen inschatting: leuk voor wie niet skiet).",
-   "bronIds": ["hf-montanaalm", "osm-node-8524017579"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"kindvriendelijk": "onzeker"},
-   "opmerking": "Dinsdag gesloten; overige dagen 11:00–14:00 en 18:00–21:00. Voor 's avonds reserveren. De introtekst op dezelfde pagina noemt 11:00 tot ca. 24:00, dat spreekt de feitenlijst tegen."},
-
-  {"id": "hf-aarwirt", "naam": "AAR-Wirt", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.77901, 47.27127], "bij": "Zonkant van de piste in Hochfügen, te voet vanaf de parkeerplaats", "soort": "dalhut",
-   "reserveren": "mogelijk", "zonderSki": "wandelpad", "website": "http://www.aar-wirt.at",
-   "omschrijving": "Rustieke blokhut op de zonkant met een uitkijktoren. Ontbijt op reservering (08:00–11:00). Zo–di 09:00–17:00, wo–za 09:00–22:00.",
-   "kindvriendelijk": "Te voet bereikbaar vanaf de parkeerplaats: geschikt voor de oppas met de peuter.",
-   "bronIds": ["hf-aarwirt", "osm-node-6757893972"], "zekerheid": "officieel",
-   "opmerking": "Reserveren via WhatsApp/telefoon (+43 664 2554422)."},
-
-  {"id": "hf-panorama", "naam": "Panorama Restaurant (Panorama Lodge)", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.77722, 47.26517], "bij": "Tegenover het dalstation 8er Jet", "soort": "zelfbediening", "prijsniveau": 2,
-   "reserveren": "niet nodig", "zonderSki": "wandelpad",
-   "omschrijving": "Zelfbedieningsrestaurant bij de 8er Jet. In de winter dagelijks 09:00–16:00, met een wisselende rustdag.",
-   "bronIds": ["hf-panorama", "osm-node-10659697296"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"prijsniveau": "onzeker"}},
-
-  {"id": "hf-8ertreff", "naam": "Bistro Café 8er-Treff", "gebiedId": "hochzillertal-hochfuegen", "ligging": "dal-piste",
-   "coord": [11.77664, 47.26469], "bij": "Dalstation 8er Jet", "soort": "bar", "prijsniveau": 1,
-   "zonderSki": "wandelpad",
-   "omschrijving": "Bistro met snacks en gebak bij het dalstation. In de winter dagelijks open.",
-   "bronIds": ["hf-8ertreff"], "zekerheid": "officieel",
-   "zekerheidPerVeld": {"coord": "onzeker", "prijsniveau": "onzeker"},
-   "opmerking": "Coördinaat is het dalstation van de 8er Jet (benadering)."}
+ {
+  "id": "hz-mountain-view",
+  "naam": "Bergrestaurant Mountain View",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1760,
+  "coord": [
+   11.8471,
+   47.26964
+  ],
+  "bij": "Bergstation Hochzillertal II/III (centraal station)",
+  "soort": "zelfbediening",
+  "prijsniveau": 2,
+  "reserveren": "niet nodig",
+  "zonderSki": "gondel",
+  "kindvriendelijk": "Familierestaurant; de kinderopvang Zwergerl Club zit ernaast.",
+  "omschrijving": "Groot zelfbedieningsrestaurant op het knooppunt waar de gondels uit Kaltenbach aankomen. Praktisch voor een snelle stop of om af te spreken met wie met de gondel naar boven komt.",
+  "bronIds": [
+   "hz-mountainview",
+   "sr-hzhf-gastro",
+   "osm-node-6187854099"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "prijsniveau": "onzeker",
+   "zonderSki": "onzeker"
+  },
+  "opmerking": "Prijsniveau is een indicatie op basis van 'zelfbediening'; het menu is niet gecontroleerd. Of je als voetganger een gondelkaartje kunt kopen is niet gecontroleerd."
+ },
+ {
+  "id": "hz-albergo",
+  "naam": "Albergo",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 2400,
+  "coord": [
+   11.82667,
+   47.25811
+  ],
+  "bij": "Bergstation Wimbachexpress",
+  "soort": "bergrestaurant",
+  "prijsniveau": 4,
+  "reserveren": "aanbevolen",
+  "zonderSki": "gondel",
+  "website": "https://www.albergo.at/",
+  "omschrijving": "Italiaans panoramarestaurant met huisgemaakte pasta en een martinibar, met suites en spa. Hoger segment.",
+  "bronIds": [
+   "hz-albergo",
+   "sr-hzhf-gastro",
+   "osm-node-6187838672"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "hoogte": "meerdere bronnen",
+   "prijsniveau": "onzeker",
+   "reserveren": "onzeker",
+   "zonderSki": "onzeker"
+  },
+  "opmerking": "Hoogte: Hochzillertal noemt 2.400 m, skiresort.info 2.340 m en OpenStreetMap 2.147 m (dat lijkt een fout). Prijsniveau en reserveren zijn een inschatting op basis van het concept; niet gecontroleerd."
+ },
+ {
+  "id": "hz-wedelhuette",
+  "naam": "Wedelhütte",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 2350,
+  "coord": [
+   11.81062,
+   47.25596
+  ],
+  "bij": "Bij de Wedelexpress, op de verbinding Hochzillertal–Hochfügen",
+  "soort": "hut",
+  "prijsniveau": 4,
+  "reserveren": "aanbevolen",
+  "zonderSki": "nee",
+  "website": "https://www.wedelhuette.at/",
+  "omschrijving": "De bekendste hut van het gebied: gourmetlounge, zonneterrassen en een wijnkelder in de rots. Heeft ook suites. Hoog prijsniveau; meer een culinaire stop dan een snelle lunch.",
+  "bronIds": [
+   "hz-wedelhuette",
+   "sr-hzhf-gastro",
+   "osm-node-613114549"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "prijsniveau": "onzeker",
+   "reserveren": "onzeker",
+   "zonderSki": "onzeker"
+  },
+  "opmerking": "Hoogte 2.350 m (Hochzillertal) of 2.352 m (skiresort.info)."
+ },
+ {
+  "id": "hz-kristallhuette",
+  "naam": "Kristallhütte",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 2147,
+  "coord": [
+   11.83857,
+   47.2502
+  ],
+  "bij": "Bergstation 8er Kristall-Express",
+  "soort": "hut",
+  "prijsniveau": 3,
+  "reserveren": "aanbevolen",
+  "zonderSki": "nee",
+  "website": "https://www.kristallhuette.at/",
+  "omschrijving": "Populaire hotspot met een groot zonneterras, creatieve keuken en clubmuziek. Ook een designhotel.",
+  "bronIds": [
+   "hz-kristallhuette",
+   "sr-hzhf-gastro",
+   "osm-node-331948842"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "prijsniveau": "onzeker",
+   "reserveren": "onzeker"
+  },
+  "opmerking": "De bouwprompt meldt dat de hut voor december 2026 vernieuwd is. Dat staat NIET op de officiële Hochzillertal-site en is dus onzeker. Hoogte 2.147 m (eigen pagina) of 2.148 m (overzicht)."
+ },
+ {
+  "id": "hz-kashuette",
+  "naam": "Kashütte",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 2000,
+  "coord": [
+   11.83411,
+   47.25131
+  ],
+  "bij": "Bij de Hirschbichllift (funslope)",
+  "soort": "hut",
+  "prijsniveau": 2,
+  "reserveren": "onbekend",
+  "zonderSki": "nee",
+  "website": "https://www.kashuette.com/",
+  "omschrijving": "Herbouwde hut met stevige, huiselijke Tiroler kost.",
+  "bronIds": [
+   "hz-kashuette",
+   "sr-hzhf-gastro",
+   "osm-way-835065658"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "hoogte": "meerdere bronnen",
+   "prijsniveau": "onzeker"
+  },
+  "opmerking": "Hoogte 2.000 m (Hochzillertal) of 2.085 m (skiresort.info)."
+ },
+ {
+  "id": "hz-marendalm",
+  "naam": "Marendalm",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "coord": [
+   11.85263,
+   47.26455
+  ],
+  "bij": "Dalstation Sonnenjet / Zirbenlift",
+  "soort": "hut",
+  "reserveren": "onbekend",
+  "zonderSki": "onbekend",
+  "omschrijving": "Rookvrije hut met een nieuwe zonnelounge met skybar en een kippengrill.",
+  "bronIds": [
+   "hz-marendalm",
+   "osm-node-331956561"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Hoogte niet vermeld. Webcam 'Marendalm' op de Hochzillertal-site."
+ },
+ {
+  "id": "hz-firnhuette",
+  "naam": "Firnhütte",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1700,
+  "coord": [
+   11.84485,
+   47.27381
+  ],
+  "bij": "Dalstation Neuhüttenbahn, begin van de dalafdaling",
+  "soort": "hut",
+  "prijsniveau": 3,
+  "reserveren": "onbekend",
+  "zonderSki": "onbekend",
+  "website": "https://firnhuette.at/",
+  "omschrijving": "Wat chiquere hut met gerechten op de hete steen, aan het begin van de afdaling naar Kaltenbach.",
+  "bronIds": [
+   "hz-firnhuette",
+   "sr-hzhf-gastro",
+   "osm-way-416844562"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "hoogte": "één bron",
+   "prijsniveau": "onzeker"
+  },
+  "opmerking": "Hoogte alleen volgens skiresort.info."
+ },
+ {
+  "id": "hz-platzlalm",
+  "naam": "Berggasthof Platzlalm",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1790,
+  "coord": [
+   11.84565,
+   47.26863
+  ],
+  "bij": "Bij het centrale station (Mountain View)",
+  "soort": "hut",
+  "reserveren": "onbekend",
+  "zonderSki": "onbekend",
+  "website": "https://www.platzlalm.at/",
+  "omschrijving": "Berggasthof met Tiroler specialiteiten en een zonneterras.",
+  "bronIds": [
+   "sr-hzhf-gastro",
+   "osm-node-4785922803"
+  ],
+  "zekerheid": "meerdere bronnen",
+  "opmerking": "Staat niet in het huttenoverzicht van hochzillertal.com."
+ },
+ {
+  "id": "hz-kaltenbacher-skihuette",
+  "naam": "Kaltenbacher Skihütte",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1800,
+  "coord": [
+   11.83976,
+   47.27387
+  ],
+  "bij": "Bij de 6er Neuhütten",
+  "soort": "hut",
+  "reserveren": "onbekend",
+  "zonderSki": "onbekend",
+  "omschrijving": "Rustieke hut met zonneterras.",
+  "bronIds": [
+   "sr-hzhf-gastro",
+   "osm-way-86912996"
+  ],
+  "zekerheid": "meerdere bronnen",
+  "opmerking": "Hoogte 1.800 m (skiresort.info) of 1.765 m (OpenStreetMap). Ligt volgens OSM ca. 110 m van de dichtstbijzijnde piste."
+ },
+ {
+  "id": "hz-zirmstadl",
+  "naam": "Zirmstadl",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1800,
+  "coord": [
+   11.84442,
+   47.26986
+  ],
+  "bij": "Bij het centrale station",
+  "soort": "hut",
+  "zonderSki": "onbekend",
+  "website": "https://www.zirmstadl.at/",
+  "omschrijving": "Hut bij het centrale station; verder weinig officiële informatie gevonden.",
+  "bronIds": [
+   "osm-node-298876694",
+   "sr-hzhf-gastro"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Alleen genoemd in een fotobijschrift op skiresort.info; locatie en hoogte volgens OpenStreetMap."
+ },
+ {
+  "id": "hz-schi-alm",
+  "naam": "Zillertaler Schi-Alm",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1740,
+  "coord": [
+   11.84613,
+   47.27001
+  ],
+  "bij": "Bij het centrale station",
+  "soort": "hut",
+  "zonderSki": "onbekend",
+  "website": "http://www.zillertalerschialm.at/",
+  "omschrijving": "Hut bij het centrale station; niet in de officiële lijsten gevonden.",
+  "bronIds": [
+   "osm-way-93477027"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "Alleen bekend uit OpenStreetMap. Of hij deze winter open is, is niet gecontroleerd."
+ },
+ {
+  "id": "hz-boxenstopp",
+  "naam": "Boxenstopp",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "coord": [
+   11.84492,
+   47.27384
+  ],
+  "bij": "Dalstation Neuhüttenbahn (naast de Firnhütte)",
+  "soort": "bar",
+  "zonderSki": "onbekend",
+  "omschrijving": "Bar bij de Neuhüttenbahn.",
+  "bronIds": [
+   "osm-node-333787245"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "Alleen bekend uit OpenStreetMap."
+ },
+ {
+  "id": "hz-schistadl",
+  "naam": "Schistadl",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "coord": [
+   11.85924,
+   47.27932
+  ],
+  "bij": "Aan de dalafdaling, bij de gondel Hochzillertal III",
+  "soort": "hut",
+  "zonderSki": "onbekend",
+  "omschrijving": "Hut aan de dalafdaling naar Kaltenbach.",
+  "bronIds": [
+   "osm-way-96562577"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "Alleen bekend uit OpenStreetMap."
+ },
+ {
+  "id": "hz-abfahrtshuette",
+  "naam": "Abfahrtshütte (Abfahrtsalm)",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "coord": [
+   11.86942,
+   47.26315
+  ],
+  "bij": "Aan de skiroute naar Aschau",
+  "soort": "hut",
+  "zonderSki": "onbekend",
+  "omschrijving": "Rustieke hut halverwege de lange afdaling naar Aschau. Let op de tijd: daarna moet je nog de skibus terug halen.",
+  "bronIds": [
+   "sr-hzhf-gastro",
+   "osm-way-179763573"
+  ],
+  "zekerheid": "meerdere bronnen",
+  "opmerking": "skiresort.info noemt hem 'Abfahrtshütte', OpenStreetMap 'Abfahrtsalm'."
+ },
+ {
+  "id": "hz-postalm",
+  "naam": "Postalm",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.8734,
+   47.28816
+  ],
+  "bij": "Onderaan de Stephan Eberharter Goldpiste, bij het dalstation in Kaltenbach",
+  "soort": "dalhut",
+  "zonderSki": "wandelpad",
+  "omschrijving": "Après-ski-hut aan het einde van de dalafdaling in Kaltenbach. Te voet bereikbaar vanuit het dorp.",
+  "bronIds": [
+   "osm-way-97224255"
+  ],
+  "zekerheid": "één bron",
+  "opmerking": "Alleen bekend uit OpenStreetMap (als 'pub'). Door Tom zelf genoemd als grensgeval dat nog meetelt."
+ },
+ {
+  "id": "hz-wedelstube",
+  "naam": "Café Wedelstube",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.8729,
+   47.28896
+  ],
+  "bij": "Dalstation Hochzillertal, Kaltenbach",
+  "soort": "dalhut",
+  "zonderSki": "wandelpad",
+  "omschrijving": "Café bij het dalstation.",
+  "bronIds": [
+   "osm-node-11190419273"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "Alleen bekend uit OpenStreetMap."
+ },
+ {
+  "id": "hz-schic",
+  "naam": "sChic Lifestyle & Bar",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.87293,
+   47.28933
+  ],
+  "bij": "Dalstation Hochzillertal, Kaltenbach",
+  "soort": "bar",
+  "zonderSki": "wandelpad",
+  "omschrijving": "Bar bij het dalstation.",
+  "bronIds": [
+   "osm-node-11190419275"
+  ],
+  "zekerheid": "onzeker",
+  "opmerking": "Alleen bekend uit OpenStreetMap."
+ },
+ {
+  "id": "hf-8eralm",
+  "naam": "8er-Alm",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 2130,
+  "coord": [
+   11.75793,
+   47.24935
+  ],
+  "bij": "Bergstation 8er Jet (Hochfügen)",
+  "soort": "bergrestaurant",
+  "prijsniveau": 2,
+  "reserveren": "mogelijk",
+  "zonderSki": "gondel",
+  "omschrijving": "Grondig verbouwd en nu het centrale restaurant van Hochfügen. Beneden zelfbediening met live-cooking, boven een pizzeria met bediening. Overdekt zonneterras met een glazen dak dat open kan, plus een kiosk. Dagelijks 09:00–15:30, keuken 10:00–15:00.",
+  "kindvriendelijk": "Zelfbediening en pizza: makkelijk met kinderen (eigen inschatting).",
+  "bronIds": [
+   "hf-8eralm",
+   "sr-hzhf-gastro",
+   "osm-node-347759575"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "hoogte": "één bron",
+   "prijsniveau": "onzeker",
+   "kindvriendelijk": "onzeker"
+  },
+  "opmerking": "Reserveren alleen in het bedieningsgedeelte (in vakanties om 11:30 of vanaf 13:30), tel. +43 5280 225. skiresort.info noemt de verbouwing '2025/26'."
+ },
+ {
+  "id": "hf-holzalm",
+  "naam": "Holzalm Hochfügen",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "berg",
+  "hoogte": 1935,
+  "coord": [
+   11.79324,
+   47.26908
+  ],
+  "bij": "Bij de 6er Holzalm-stoeltjeslift",
+  "soort": "hut",
+  "prijsniveau": 3,
+  "reserveren": "onbekend",
+  "zonderSki": "nee",
+  "website": "http://www.holzalm.com/",
+  "omschrijving": "Hut uit 2013 met bediening op het terras en een wat verfijndere keuken. Dagelijks 08:00–17:00.",
+  "bronIds": [
+   "hf-holzalm",
+   "sr-hzhf-gastro",
+   "osm-way-340723031"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "prijsniveau": "onzeker"
+  }
+ },
+ {
+  "id": "hf-montana-alm",
+  "naam": "Montana Alm",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.77811,
+   47.27062
+  ],
+  "bij": "Direct aan de piste in Hochfügen-dorp",
+  "soort": "dalhut",
+  "reserveren": "aanbevolen",
+  "zonderSki": "wandelpad",
+  "website": "https://www.montana.at/montana-alm/",
+  "omschrijving": "Hut aan de piste in Hochfügen. 's Middags een foodtruck met zelfbediening, 's avonds à la carte. Nieuw: een ijsbaan en een curlingbaan op het terras.",
+  "kindvriendelijk": "Ijsbaan op het terras (eigen inschatting: leuk voor wie niet skiet).",
+  "bronIds": [
+   "hf-montanaalm",
+   "osm-node-8524017579"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "kindvriendelijk": "onzeker"
+  },
+  "opmerking": "Dinsdag gesloten; overige dagen 11:00–14:00 en 18:00–21:00. Voor 's avonds reserveren. De introtekst op dezelfde pagina noemt 11:00 tot ca. 24:00, dat spreekt de feitenlijst tegen."
+ },
+ {
+  "id": "hf-aarwirt",
+  "naam": "AAR-Wirt",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.77901,
+   47.27127
+  ],
+  "bij": "Zonkant van de piste in Hochfügen, te voet vanaf de parkeerplaats",
+  "soort": "dalhut",
+  "reserveren": "mogelijk",
+  "zonderSki": "wandelpad",
+  "website": "http://www.aar-wirt.at",
+  "omschrijving": "Rustieke blokhut op de zonkant met een uitkijktoren. Ontbijt op reservering (08:00–11:00). Zo–di 09:00–17:00, wo–za 09:00–22:00.",
+  "kindvriendelijk": "Te voet bereikbaar vanaf de parkeerplaats: geschikt voor de oppas met de peuter.",
+  "bronIds": [
+   "hf-aarwirt",
+   "osm-node-6757893972"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "Reserveren via WhatsApp/telefoon (+43 664 2554422)."
+ },
+ {
+  "id": "hf-panorama",
+  "naam": "Panorama Restaurant (Panorama Lodge)",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.77722,
+   47.26517
+  ],
+  "bij": "Tegenover het dalstation 8er Jet",
+  "soort": "zelfbediening",
+  "prijsniveau": 2,
+  "reserveren": "niet nodig",
+  "zonderSki": "wandelpad",
+  "omschrijving": "Zelfbedieningsrestaurant bij de 8er Jet. In de winter dagelijks 09:00–16:00, met een wisselende rustdag.",
+  "bronIds": [
+   "hf-panorama",
+   "osm-node-10659697296"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "prijsniveau": "onzeker"
+  }
+ },
+ {
+  "id": "hf-8ertreff",
+  "naam": "Bistro Café 8er-Treff",
+  "gebiedId": "hochzillertal-hochfuegen",
+  "ligging": "dal-piste",
+  "coord": [
+   11.77664,
+   47.26469
+  ],
+  "bij": "Dalstation 8er Jet",
+  "soort": "bar",
+  "prijsniveau": 1,
+  "zonderSki": "wandelpad",
+  "omschrijving": "Bistro met snacks en gebak bij het dalstation. In de winter dagelijks open.",
+  "bronIds": [
+   "hf-8ertreff"
+  ],
+  "zekerheid": "officieel",
+  "zekerheidPerVeld": {
+   "coord": "onzeker",
+   "prijsniveau": "onzeker"
+  },
+  "opmerking": "Coördinaat is het dalstation van de 8er Jet (benadering)."
+ },
+ {
+  "id": "mh-granatalm",
+  "naam": "Granatalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80024,
+   47.16959
+  ],
+  "hoogte": 2095,
+  "bij": "Penkenjoch (Finkenberg-kant)",
+  "zonderSki": "onbekend",
+  "website": "https://granatalm.at/",
+  "omschrijving": "Hut op het Penkenjoch met bediening en zelfbediening; regionale specialiteiten.",
+  "bronIds": [
+   "mh-huetten",
+   "sr-mh-gastro",
+   "osm-way-141195738"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-schneekarhuette",
+  "naam": "Schneekarhütte",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.79249,
+   47.18997
+  ],
+  "bij": "Bergstation 6er Schneekar (Horberg)",
+  "zonderSki": "nee",
+  "omschrijving": "Hut bij het bergstation van de Schneekar-stoeltjeslift (Horberg). Regionale en biologische producten, goede wijnkaart.",
+  "bronIds": [
+   "mh-huetten",
+   "sr-mh-gastro",
+   "osm-way-139080669"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-gschoesswandhaus",
+  "naam": "Gschößwandhaus",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.83401,
+   47.17462
+  ],
+  "bij": "Bergstation Penkenbahn",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "hoogte": 1783,
+  "omschrijving": "Rustieke keuken met uitzicht over het Zillertal, vlak bij het bergstation van de Penkenbahn.",
+  "bronIds": [
+   "mh-huetten",
+   "sr-mh-gastro",
+   "osm-node-1891130275"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-kasermandl-penken",
+  "naam": "Kasermandl am Penken",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.81491,
+   47.17497
+  ],
+  "bij": "Bergstation Kombibahn Penken",
+  "omschrijving": "Rustieke hut en populaire après-skiplek naast het bergstation van de Kombibahn Penken.",
+  "bronIds": [
+   "mh-huetten",
+   "sr-mh-gastro",
+   "osm-node-7733731408"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-grillhofalm",
+  "naam": "Grillhofalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.79849,
+   47.17923
+  ],
+  "bij": "PenkenPark / 150er Tux",
+  "omschrijving": "Hut bij het PenkenPark en de 150er Tux, met uitzicht op het park.",
+  "bronIds": [
+   "mh-huetten",
+   "sr-mh-gastro",
+   "osm-way-31838738"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-penkenjochhaus",
+  "naam": "Penkenjochhaus",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.8,
+   47.16854
+  ],
+  "bij": "Bergstation Finkenberger Almbahn II",
+  "omschrijving": "Hut op het Penkenjoch.",
+  "bronIds": [
+   "mh-huetten",
+   "ht-huetten",
+   "osm-way-141195792"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-penkentenne",
+  "naam": "Penkentenne",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80096,
+   47.16867
+  ],
+  "bij": "Bergstation Finkenberger Almbahn II",
+  "website": "https://www.penkentenne.com/",
+  "hoogte": 2095,
+  "omschrijving": "Hut op het Penkenjoch.",
+  "bronIds": [
+   "mh-huetten",
+   "ht-huetten",
+   "osm-way-141195977"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-almstueberl",
+  "naam": "Almstüberl",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80812,
+   47.16247
+  ],
+  "bij": "Bij de Finkenberger Almbahn I (middenstation)",
+  "omschrijving": "Hut aan de Finkenberg-kant.",
+  "bronIds": [
+   "mh-huetten",
+   "ht-huetten",
+   "osm-way-141123076"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "mh-panorahma",
+  "naam": "Penken Panorahma",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80854,
+   47.17103
+  ],
+  "bij": "Piste 53, bij de 6er Knorren",
+  "website": "http://www.penken-panorahmarestaurant.at",
+  "omschrijving": "Panoramarestaurant op de Penken.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-141122856"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-pilzbar",
+  "naam": "Pilzbar",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.82736,
+   47.17483
+  ],
+  "bij": "Piste 28 (familieafdaling), Penkenkuli",
+  "website": "https://www.pilzbar.at/",
+  "omschrijving": "Hut aan de familieafdaling op de Penken.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-7315466585"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-laerchwaldhuette",
+  "naam": "Lärchwaldhütte",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.81571,
+   47.17524
+  ],
+  "hoogte": 1999,
+  "bij": "4er Lärchwald-Express",
+  "omschrijving": "Gasthaus bij de 4er Lärchwald-Express.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-8535885299"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-bergrast",
+  "naam": "Bergrast",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.82836,
+   47.17543
+  ],
+  "bij": "Übungsland Penken",
+  "website": "https://bergrast.at/",
+  "omschrijving": "Hut bij het oefenterrein op de Penken.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-7313174791"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-stieralm",
+  "naam": "Stieralm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.82823,
+   47.176
+  ],
+  "bij": "Übungsland Penken",
+  "omschrijving": "Hut bij het oefenterrein op de Penken.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-5248322122"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-skitenne",
+  "naam": "Hilde's Skitenne",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80143,
+   47.18146
+  ],
+  "hoogte": 1725,
+  "bij": "8er Tappenalmbahn",
+  "omschrijving": "Hut bij de 8er Tappenalmbahn.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-139080639"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-tappenalm",
+  "naam": "Jausenstation Tappenalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.8025,
+   47.18185
+  ],
+  "bij": "8er Tappenalmbahn",
+  "hoogte": 1715,
+  "omschrijving": "Eenvoudige jausenstation bij de Tappenalmbahn.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-139080734"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-horberg",
+  "naam": "Bergrestaurant Horberg",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.81015,
+   47.1827
+  ],
+  "bij": "Bergstation Horbergbahn",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "omschrijving": "Bergrestaurant bij het bergstation van de Horbergbahn.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-357331196"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-kressbrunnalm",
+  "naam": "Kressbrunnalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80879,
+   47.18379
+  ],
+  "bij": "Horberg, piste 20",
+  "omschrijving": "Hut op de Horberg bij de Lärchwald-Express.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-96717060"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-eisberghuette",
+  "naam": "Eisberghütte",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.80969,
+   47.18417
+  ],
+  "hoogte": 1620,
+  "bij": "6er Schneekar / piste 10",
+  "zekerheidPerVeld": {
+   "hoogte": "onzeker"
+  },
+  "opmerking": "De hoogte 1.620 m komt uit de link op de officiële huttenlijst en lijkt laag voor deze plek.",
+  "omschrijving": "Hut bij de 6er Schneekar.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-96717058"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-sunnalm",
+  "naam": "Schiestl's Sunnalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.81023,
+   47.18851
+  ],
+  "bij": "Piste 11 (Gerent)",
+  "omschrijving": "Hut aan de Gerent-piste.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-139080668"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-unterbergalm",
+  "naam": "Unterbergalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.79683,
+   47.19628
+  ],
+  "bij": "Piste 15 / 6er Unterbergalm",
+  "omschrijving": "Hut bij de race- en meetpistes van de Unterberg.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-371684540"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "mh-wiespointalm",
+  "naam": "Wiespointalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "opmerking": "Geen coördinaat gevonden.",
+  "omschrijving": "Staat in de officiële huttenlijst van Penken/Horberg; locatie niet gecontroleerd.",
+  "bronIds": [
+   "mh-huetten"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "mh-donfritz",
+  "naam": "Don Fritz",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "opmerking": "Geen coördinaat gevonden.",
+  "omschrijving": "Staat in de officiële huttenlijst van Penken/Horberg; locatie niet gecontroleerd.",
+  "bronIds": [
+   "mh-huetten"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "mh-hiatamadl",
+  "naam": "Hiatamadl Après-Ski-Stadl",
+  "gebiedId": "penken",
+  "ligging": "dal-piste",
+  "coord": [
+   11.8583,
+   47.19046
+  ],
+  "zonderSki": "wandelpad",
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Après-skibar bij het dalstation van de Horbergbahn.",
+  "bronIds": [
+   "osm-node-12444009101"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "rk-laemmerbichl",
+  "naam": "Lämmerbichl",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.74771,
+   47.18137
+  ],
+  "bij": "Rastkogel, piste 62",
+  "omschrijving": "Hut op de Rastkogel.",
+  "bronIds": [
+   "ht-huetten",
+   "osm-node-27337843"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "rk-heidi",
+  "naam": "Heidi's Skistall",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.73577,
+   47.17961
+  ],
+  "bij": "6er Lämmerbichl",
+  "omschrijving": "Hut op de Rastkogel (op de officiële lijst 'Heidi's Hütte').",
+  "bronIds": [
+   "ht-huetten",
+   "osm-way-149009277"
+  ],
+  "zekerheid": "meerdere bronnen"
+ },
+ {
+  "id": "rk-waldhaus",
+  "naam": "Waldhaus / Waldhütte",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.7263,
+   47.17468
+  ],
+  "bij": "Piste 75 (verbinding Eggalm)",
+  "opmerking": "De officiële lijst noemt 'Waldhütte' (Rastkogel), OpenStreetMap 'Waldhaus'. Niet zeker dat het om dezelfde hut gaat.",
+  "omschrijving": "Hut aan de verbinding naar de Eggalm.",
+  "bronIds": [
+   "ht-huetten",
+   "osm-way-144009265"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "rk-kasermandl-dal",
+  "naam": "Kasermandl (Vorderlanersbach)",
+  "gebiedId": "penken",
+  "ligging": "dal-piste",
+  "coord": [
+   11.74342,
+   47.16324
+  ],
+  "zonderSki": "wandelpad",
+  "opmerking": "Alleen bekend uit OpenStreetMap. Niet verwarren met Kasermandl am Penken.",
+  "website": "https://www.kasermandl.com",
+  "omschrijving": "Restaurant bij het dalstation van de Rastkogelbahn, aan de dalafdaling 77.",
+  "bronIds": [
+   "osm-way-94165808"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "eg-berggasthaus",
+  "naam": "Berggasthaus Eggalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.71211,
+   47.16251
+  ],
+  "hoogte": 1950,
+  "bij": "Bergstation Eggalmbahn",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "opmerking": "Hoogte ca. 1.950 m (eggalm.at) of 1.940 m (OpenStreetMap).",
+  "website": "https://www.eggalm.at/",
+  "omschrijving": "Berggasthaus bij het bergstation van de Eggalmbahn.",
+  "bronIds": [
+   "eggalm",
+   "osm-way-208444873"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "eg-eggerschialm",
+  "naam": "Egger Skialm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.71076,
+   47.16198
+  ],
+  "hoogte": 1940,
+  "omschrijving": "Hut bij het bergstation van de Eggalm.",
+  "bronIds": [
+   "ht-huetten",
+   "osm-way-208444877"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "eg-lattenalm",
+  "naam": "Lattenalm",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.72418,
+   47.16447
+  ],
+  "bij": "Dalstation 6er Lattenalm (Eggalm)",
+  "website": "https://m.christler-tux.at/de/lattenalm/",
+  "hoogte": 1680,
+  "omschrijving": "Eenvoudige snackstop bij het dalstation van de 6er Lattenalm.",
+  "bronIds": [
+   "sr-mh-gastro",
+   "osm-node-1620496977"
+  ],
+  "zekerheid": "één bron"
+ },
+ {
+  "id": "eg-vogelnest",
+  "naam": "Vogelnest",
+  "gebiedId": "penken",
+  "ligging": "berg",
+  "coord": [
+   11.72361,
+   47.17304
+  ],
+  "bij": "Piste 77 (Eggalm Waldabfahrt)",
+  "omschrijving": "Hut aan de Eggalm-bosafdaling.",
+  "bronIds": [
+   "ht-huetten",
+   "osm-way-144009269"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ah-ahornhuette",
+  "naam": "Ahornhütte",
+  "gebiedId": "ahorn",
+  "ligging": "berg",
+  "coord": [
+   11.86963,
+   47.13615
+  ],
+  "bij": "Ahorn, piste 2",
+  "website": "https://www.ahornhuette-mayrhofen.at/",
+  "hoogte": 1965,
+  "omschrijving": "Hut op het Ahorn-plateau.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-357164671"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ah-filzenstadl",
+  "naam": "Filzenstadl",
+  "gebiedId": "ahorn",
+  "ligging": "berg",
+  "coord": [
+   11.87228,
+   47.13532
+  ],
+  "bij": "8er Ahorn",
+  "hoogte": 1975,
+  "omschrijving": "Hut bij de 8er Ahorn.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-141323612"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ah-panorama",
+  "naam": "Restaurant Panorama (Ahorn)",
+  "gebiedId": "ahorn",
+  "ligging": "berg",
+  "coord": [
+   11.86921,
+   47.13701
+  ],
+  "hoogte": 1952,
+  "bij": "Bergstation Ahornbahn",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "zonderSki": "onzeker"
+  },
+  "omschrijving": "Bergrestaurant bij het bergstation van de Ahornbahn.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-way-141323613"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ah-bienenhaeusl",
+  "naam": "Stoaner's Bienenhäusl",
+  "gebiedId": "ahorn",
+  "ligging": "dal-piste",
+  "coord": [
+   11.8603,
+   47.15987
+  ],
+  "bij": "Einde dalafdaling Ahorn (5)",
+  "zonderSki": "wandelpad",
+  "omschrijving": "Hut onderaan de dalafdaling Ahorn, bij het dalstation.",
+  "bronIds": [
+   "mh-huetten",
+   "osm-node-8901802197"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ah-edelhuette",
+  "naam": "Edelhütte",
+  "gebiedId": "ahorn",
+  "ligging": "berg",
+  "opmerking": "Geen coördinaat gevonden; mogelijk een berghut buiten de pistes.",
+  "omschrijving": "Staat in de officiële Ahorn-lijst. Of je er op ski's komt, is niet gecontroleerd.",
+  "bronIds": [
+   "mh-huetten"
+  ],
+  "zekerheid": "onzeker"
+ },
+ {
+  "id": "ht-fernerhaus",
+  "naam": "Tuxer Fernerhaus (zelfbediening)",
+  "gebiedId": "hintertux",
+  "ligging": "berg",
+  "coord": [
+   11.67253,
+   47.07718
+  ],
+  "hoogte": 2660,
+  "bij": "Tussen Gletscherbus 2 en 3",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "coord": "onzeker"
+  },
+  "opmerking": "Coördinaat = dalstation Gletscherbus 3 (benadering).",
+  "omschrijving": "Centraal zelfbedieningsrestaurant op de gletsjer met saladebar, het hele jaar open (09:00–16:00).",
+  "bronIds": [
+   "ht-huetten",
+   "ht-anlagen",
+   "sr-ht-gastro"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ht-wirtshaus",
+  "naam": "Wirtshaus am Tuxer Ferner",
+  "gebiedId": "hintertux",
+  "ligging": "berg",
+  "coord": [
+   11.67253,
+   47.07718
+  ],
+  "hoogte": 2660,
+  "bij": "Tuxer Fernerhaus",
+  "reserveren": "mogelijk",
+  "zonderSki": "gondel",
+  "zekerheidPerVeld": {
+   "coord": "onzeker"
+  },
+  "omschrijving": "Restaurant met bediening en Zillertaler keuken in het Tuxer Fernerhaus. Reserveren mogelijk.",
+  "bronIds": [
+   "ht-huetten",
+   "sr-ht-gastro"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ht-sommerbergalm",
+  "naam": "Sommerbergalm",
+  "gebiedId": "hintertux",
+  "ligging": "berg",
+  "bij": "Sommerberg (Gletscherbus 1)",
+  "soort": "zelfbediening",
+  "zonderSki": "gondel",
+  "opmerking": "Hoogte en coördinaat niet gevonden.",
+  "omschrijving": "Zelfbediening, het hele jaar open (08:30–16:30).",
+  "bronIds": [
+   "ht-huetten"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ht-spannagelhaus",
+  "naam": "Spannagelhaus",
+  "gebiedId": "hintertux",
+  "ligging": "berg",
+  "hoogte": 2530,
+  "bij": "Piste 2 (Spannagel)",
+  "omschrijving": "Hut aan de Spannagel-piste (2), gemoderniseerd in 2013. Regionale gerechten. December–april, maandag gesloten.",
+  "bronIds": [
+   "ht-huetten",
+   "sr-ht-gastro"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ht-gletscherhuette",
+  "naam": "Gletscherhütte",
+  "gebiedId": "hintertux",
+  "ligging": "berg",
+  "hoogte": 3075,
+  "bij": "Bergstation Schlegeis",
+  "omschrijving": "Volgens skiresort.info de hoogst gelegen particuliere hut van Oostenrijk, met lounge en zonneterras. Open van oktober tot mei.",
+  "bronIds": [
+   "ht-huetten",
+   "sr-ht-gastro"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ht-hochleger",
+  "naam": "Restaurant Hochleger",
+  "gebiedId": "hintertux",
+  "ligging": "berg",
+  "hoogte": 2100,
+  "bij": "Sommerbergalm",
+  "opmerking": "De officiële lijst meldde bij controle 'aktuell geschlossen'.",
+  "omschrijving": "Zelfbediening met wisselende dagschotels.",
+  "bronIds": [
+   "ht-huetten",
+   "sr-ht-gastro"
+  ],
+  "zekerheid": "officieel"
+ },
+ {
+  "id": "ht-hesser",
+  "naam": "Restaurant Beim Hesser",
+  "gebiedId": "hintertux",
+  "ligging": "dal-piste",
+  "coord": [
+   11.68179,
+   47.11477
+  ],
+  "zonderSki": "wandelpad",
+  "opmerking": "Alleen bekend uit OpenStreetMap.",
+  "omschrijving": "Restaurant bij het einde van de Schwarze Pfanne in Hintertux.",
+  "bronIds": [
+   "osm-node-3846260929"
+  ],
+  "zekerheid": "onzeker"
+ }
 ]

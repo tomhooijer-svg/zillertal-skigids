@@ -15,5 +15,44 @@
   ],
   "zekerheid": "officieel",
   "opmerking": "Een van de vier Superskipass-gebieden volgens zillertal.at. Spieljoch (Fügen) is niet per lift met Hochzillertal–Hochfügen verbonden."
+ },
+ {
+  "id": "mayrhofen-z3000",
+  "naam": "Mayrhofen (Mountopolis) & Ski- en Gletscherwelt Zillertal 3000",
+  "gebiedIds": [
+   "penken",
+   "ahorn",
+   "hintertux"
+  ],
+  "pisteKm": {
+   "opgaven": [
+    {
+     "waarde": 206,
+     "bronId": "tux-z3000"
+    },
+    {
+     "waarde": 151,
+     "bronId": "ht-z3000"
+    }
+   ],
+   "opmerking": "tux.at: 'tot 206 km' voor het hele gebied incl. Hintertux; de 151 km in de zijbalk van hintertuxergletscher.at heeft geen afbakening."
+  },
+  "liften": {
+   "opgaven": [
+    {
+     "waarde": 65,
+     "bronId": "tux-z3000"
+    }
+   ]
+  },
+  "website": "https://www.tux.at/gletscherwelt-zillertal-3000/",
+  "bronIds": [
+   "zt-superskipass",
+   "tux-z3000",
+   "ht-z3000",
+   "mh-winter"
+  ],
+  "zekerheid": "officieel",
+  "opmerking": "zillertal.at noemt 'Mountopolis' (Penken en Ahorn, Mayrhofen) en 'Zillertal 3000 incl. Hintertux' als aparte Superskipass-gebieden, maar ze overlappen: Penken, Finkenberg, Rastkogel en Eggalm horen bij allebei. In deze app is het één regio."
  }
 ]
