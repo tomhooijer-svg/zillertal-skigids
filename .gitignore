@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+# officiële PDF's nooit in de repo (alleen browsercache)
+*.pdf
+# grote gegenereerde bestanden
+data/geo/raw/
+public/*.pmtiles
