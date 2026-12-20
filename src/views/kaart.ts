@@ -19,6 +19,20 @@ const NIVEAU: Record<string, string> = { novice: "Blauw (beginners)", easy: "Bla
 const LIFT: Record<string, string> = { gondola: "Gondel", cable_car: "Kabelbaan", chair_lift: "Stoeltjeslift", "t-bar": "Sleeplift (T-beugel)", "j-bar": "Sleeplift", platter: "Sleeplift (schotel)", drag_lift: "Sleeplift", rope_tow: "Touwlift", magic_carpet: "Lopende band", mixed_lift: "Combi (gondel + stoel)" };
 
 let map: maplibregl.Map | undefined;
+
+// Offline basiskaart: alle tegels zitten in één bestand (tiles/tegels.bin) met een index.
+// Het protocol "zt://z/x/y" knipt de juiste tegel eruit; het bestand komt uit de service-worker-cache.
+let pakket: Promise<{ bin: ArrayBuffer; index: Record<string, [number, number]> }> | undefined;
+const laadPakket = () =>
+  (pakket ??= Promise.all([
+    fetch(`${BASIS}tiles/tegels.bin`).then((r) => r.arrayBuffer()),
+    fetch(`${BASIS}tiles/index.json`).then((r) => r.json()),
+  ]).then(([bin, meta]) => ({ bin, index: meta.tegels })).catch((e) => { pakket = undefined; throw e; }));
+maplibregl.addProtocol("zt", async (params) => {
+  const { bin, index } = await laadPakket();
+  const e = index[params.url.slice("zt://".length)];
+  return { data: e ? bin.slice(e[0], e[0] + e[1]) : new ArrayBuffer(0) };
+});
 /** alle [lon, lat]-punten uit een LineString/MultiLineString/Polygon-geometrie */
 const punten = (c: any): [number, number][] => (typeof c[0] === "number" ? [c] : c.flatMap(punten));
 let root: HTMLElement;
@@ -35,7 +49,7 @@ function stijl(): maplibregl.StyleSpecification {
     glyphs: `${BASIS}fonts/{fontstack}/{range}.pbf`,
     sprite: `${BASIS}sprites/${thema}`,
     sources: {
-      protomaps: { type: "vector", tiles: [`${BASIS}tiles/{z}/{x}/{y}.pbf`], minzoom: 8, maxzoom: 14, bounds: [11.68, 47.03, 12.36, 47.37],
+      protomaps: { type: "vector", tiles: ["zt://{z}/{x}/{y}"], minzoom: 8, maxzoom: 14, bounds: [11.68, 47.03, 12.36, 47.37],
         attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> · <a href="https://protomaps.com" target="_blank">Protomaps</a>' },
     },
     layers: layers("protomaps", namedFlavor(thema), { lang: "de" }),

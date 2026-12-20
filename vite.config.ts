@@ -27,8 +27,8 @@ export default defineConfig({
       },
       workbox: {
         // alles (app, data, kaarttegels, lettertypes) vooraf in de cache: werkt offline na één keer openen
-        globPatterns: ["**/*.{js,css,html,json,geojson,pbf,png,svg,webmanifest}"],
-        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        globPatterns: ["**/*.{js,css,html,json,geojson,pbf,bin,png,svg,webmanifest}"],
+        maximumFileSizeToCacheInBytes: 20 * 1024 * 1024, // tegels.bin is ca. 15 MB
         navigateFallback: "index.html",
         runtimeCaching: [
           { urlPattern: ({ url }) => url.origin !== self.location.origin, handler: "NetworkFirst",

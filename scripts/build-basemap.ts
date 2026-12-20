@@ -2,9 +2,11 @@
 // uit de dagelijkse Protomaps-build (OpenStreetMap, ODbL), plus lettertypes en sprites voor de stijl.
 // Er worden alleen de tegels binnen de bounding box opgehaald via HTTP range requests
 // (hetzelfde als `pmtiles extract`), dus geen bulk-download van een tegelserver.
+// De tegels worden gebundeld in één bestand (public/tiles/tegels.bin + index.json): dat laadt en cachet
+// veel sneller dan ruim duizend losse bestanden. De app leest het via een eigen MapLibre-protocol.
 // Gebruik: npm run build-basemap [-- JJJJMMDD]
 import { PMTiles } from "pmtiles";
-import { mkdirSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
 
 const BBOX = [11.68, 47.03, 12.36, 47.37]; // west, zuid, oost, noord (gelijk aan fetch-openskimap)
 const MINZOOM = 8;
@@ -30,27 +32,29 @@ for (let z = MINZOOM; z <= MAXZOOM; z++)
     for (let y = lat2y(BBOX[3], z); y <= lat2y(BBOX[1], z); y++) taken.push([z, x, y]);
 
 let bytes = 0, klaar = 0;
-const lijst: string[] = [];
+const tegels = new Map<string, Uint8Array>();
 async function werker() {
   while (taken.length) {
     const [z, x, y] = taken.shift()!;
     const res = await archief.getZxy(z, x, y);
     klaar++;
     if (!res?.data) continue;
-    mkdirSync(new URL(`${z}/${x}/`, UIT), { recursive: true });
-    writeFileSync(new URL(`${z}/${x}/${y}.pbf`, UIT), new Uint8Array(res.data));
+    tegels.set(`${z}/${x}/${y}`, new Uint8Array(res.data));
     bytes += res.data.byteLength;
-    lijst.push(`tiles/${z}/${x}/${y}.pbf`);
     if (klaar % 200 === 0) console.log(`  ${klaar} tegels, ${(bytes / 1e6).toFixed(1)} MB`);
   }
 }
 await Promise.all(Array.from({ length: 8 }, werker));
-writeFileSync(
-  new URL("meta.json", UIT),
-  JSON.stringify({ build: BUILD, bbox: BBOX, minzoom: MINZOOM, maxzoom: MAXZOOM, tegels: lijst.length, bytes,
-    attributie: "© OpenStreetMap-bijdragers (ODbL) · Protomaps" }, null, 1),
-);
-console.log(`Tegels: ${lijst.length}, ${(bytes / 1e6).toFixed(1)} MB`);
+rmSync(UIT, { recursive: true, force: true });
+mkdirSync(UIT, { recursive: true });
+const index: Record<string, [number, number]> = {};
+const pakket = new Uint8Array(bytes);
+let pos = 0;
+for (const [k, d] of [...tegels].sort()) { index[k] = [pos, d.byteLength]; pakket.set(d, pos); pos += d.byteLength; }
+writeFileSync(new URL("tegels.bin", UIT), pakket);
+writeFileSync(new URL("index.json", UIT), JSON.stringify({ build: BUILD, bbox: BBOX, minzoom: MINZOOM, maxzoom: MAXZOOM, bytes,
+  attributie: "© OpenStreetMap-bijdragers (ODbL) · Protomaps", tegels: index }));
+console.log(`Tegels: ${tegels.size}, ${(bytes / 1e6).toFixed(1)} MB`);
 
 // Lettertypes (alleen Latijnse bereiken) en sprites voor de Protomaps-stijl
 const fonts = ["Noto Sans Regular", "Noto Sans Medium", "Noto Sans Italic"];

@@ -36,7 +36,7 @@ Alle inhoud staat als JSON in `data/` en wordt gevalideerd met de Zod-schema's i
 | `data/hutten.json` | hutten en horeca langs de piste |
 | `data/routes.json` | routes en tips |
 | `data/geo/*.geojson` | pistes, liften en skigebieden (OpenSkiMap) |
-| `public/tiles/` | offline basiskaart (Protomaps) |
+| `public/tiles/` | offline basiskaart (Protomaps), gebundeld in `tegels.bin` + `index.json` |
 
 1. Pas de getallen aan en zet `gecontroleerd_op` van de bron op de datum van controle. Zet een tegenstrijdigheid als `{ "opgaven": [...], "opmerking": "..." }`.
 2. `npm run fetch-openskimap`: haalt de nieuwste pistes en liften op (OpenSkiMap-export, gefilterd op het Zillertal).
