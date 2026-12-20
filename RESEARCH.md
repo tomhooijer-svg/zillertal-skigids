@@ -79,7 +79,7 @@ Alle feiten staan in `/data` en hebben een bron (`data/bronnen.json`). `npm run 
   - Volgens de Zillertal Arena geldt de pas daar vanaf 2 dagen.
   - Wildkogel verkoopt zelf een combinatiepas.
   - zillertal.at noemt Wildkogel niet.
-  - Daarom heeft het het label `onzeker`. Vraag het aan de kassa.
+  - Door Tom bevestigd: de Superskipass geldt (vanaf 2 dagen).
 
 ## Niet gevonden
 
@@ -88,7 +88,6 @@ Alle feiten staan in `/data` en hebben een bron (`data/bronnen.json`). `npm run 
 - **Kinderopvang:** de leeftijdsgrens van het Zwergerl Club Hochzillertal staat niet op de site. In Mayrhofen is geen kinderopvang in het skigebied gevonden.
 - **Hintertux:** regels voor sluiting bij storm, en de hoogtes en coördinaten van de meeste hutten (ze staan niet in OSM).
 - **Reistijd per Zillertalbahn** naar Mayrhofen en Zell: de dienstregeling-PDF is gelinkt maar niet uitgelezen. Dat volgt in fase 3 (functie 13).
-- **Kristallhütte "vernieuwd voor dec. 2026":** niet bevestigd door de officiële site.
 - **Tuxerjochhaus:** alleen van juni tot september open, dus niet opgenomen als winterhut.
 
 ### Hutten met label `onzeker`

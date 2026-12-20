@@ -1,104 +1,211 @@
 <!DOCTYPE html>
-<html lang="nl"><head><meta charset="utf-8"><title>Zillertal Skigids – UI-preview</title>
+<html lang="nl"><head><meta charset="utf-8"><title>Zillertal Skigids – UI-preview v2</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{--bg:#f4f6f8;--card:#fff;--ink:#0b1320;--mut:#5b6675;--acc:#0a5bd6;--blauw:#1565e0;--rood:#d62828;--zwart:#111;--warn:#b45309;--line:#dfe4ea}
-*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,sans-serif;background:#cfd6de;color:var(--ink);padding:24px}
-h1{font-size:18px;margin:0 0 4px}.sub{color:#334;margin:0 0 20px;font-size:13px}
-.row{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-start}
-.phone{width:375px;height:760px;background:var(--bg);border-radius:36px;border:10px solid #111;overflow:hidden;display:flex;flex-direction:column;position:relative}
-.cap{font-size:12px;color:#223;margin:8px 0 0;width:375px}
-.top{padding:14px 16px 10px;background:var(--card);border-bottom:1px solid var(--line)}
-.top b{font-size:20px}.off{display:inline-block;margin-top:6px;font-size:12px;background:#fff4e5;color:var(--warn);border:1px solid #f5c98b;border-radius:99px;padding:2px 10px}
-.scroll{flex:1;overflow:auto;padding:12px}
-.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px;border:1px solid var(--line)}
-.card h3{margin:0 0 4px;font-size:17px}.mut{color:var(--mut);font-size:13px}
-.kpi{display:flex;gap:8px;margin:10px 0}.kpi div{flex:1;background:var(--bg);border-radius:10px;padding:8px;text-align:center;font-size:12px;color:var(--mut)}.kpi b{display:block;font-size:17px;color:var(--ink)}
-.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin:6px 0}.bar i{display:block}
-.trip{display:flex;gap:8px;font-size:14px;margin-top:8px}.trip span{background:#e8f0fe;color:#0b3d91;border-radius:8px;padding:6px 8px;font-weight:600}
-.tag{display:inline-block;font-size:11px;border-radius:6px;padding:1px 7px;margin-left:4px;vertical-align:2px;font-weight:600}
-.t-off{background:#e6f4ea;color:#1e6b34}.t-meer{background:#e8f0fe;color:#0b3d91}.t-een{background:#fff4e5;color:var(--warn)}.t-onz{background:#e5e7eb;color:#4b5563}
-.bron{font-size:12px;color:var(--acc);text-decoration:underline}
-.tabs{display:flex;border-top:1px solid var(--line);background:var(--card)}.tabs div{flex:1;text-align:center;padding:10px 0 14px;font-size:12px;color:var(--mut)}.tabs div.on{color:var(--acc);font-weight:700}.tabs i{display:block;font-style:normal;font-size:22px}
-.chips{display:flex;gap:8px;overflow:auto;padding-bottom:6px}.chip{white-space:nowrap;border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:9px 14px;font-size:14px;font-weight:600}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.hut{display:flex;gap:12px;align-items:flex-start}.hut .h{font-weight:700;font-size:16px}.alt{margin-left:auto;font-size:13px;color:var(--mut);text-align:right}
-.ico{font-size:13px;color:var(--mut);margin-top:4px}
-.dark{--bg:#0d1117;--card:#161b22;--ink:#e6edf3;--mut:#9aa7b4;--line:#30363d;--acc:#58a6ff}
-.map{flex:1;position:relative;background:#e9eef2}.dark .map{background:#1b222b}
-.fab{position:absolute;right:14px;width:56px;height:56px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:22px;box-shadow:0 2px 8px #0004}
-.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--card);border-radius:20px 20px 0 0;padding:12px 16px 16px;border-top:1px solid var(--line)}
-.grip{width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
-.btn{display:block;text-align:center;border-radius:12px;padding:12px;font-weight:700;margin-top:10px;background:var(--acc);color:#fff}
-.warn{background:#fff4e5;border:1px solid #f5c98b;color:#7a3a00;border-radius:12px;padding:10px;font-size:13px;margin-top:8px}
+:root{--bg:#F2F2F7;--card:#FFFFFF;--label:#000;--l2:rgba(60,60,67,.6);--l3:rgba(60,60,67,.3);--sep:rgba(60,60,67,.18);--fill:rgba(118,118,128,.12);
+--blue:#007AFF;--green:#34C759;--red:#FF3B30;--orange:#FF9500;--indigo:#5856D6;--teal:#30B0C7;--bar:rgba(249,249,249,.82)}
+.dark{--bg:#000;--card:#1C1C1E;--label:#fff;--l2:rgba(235,235,245,.6);--l3:rgba(235,235,245,.3);--sep:rgba(84,84,88,.6);--fill:rgba(118,118,128,.24);--blue:#0A84FF;--green:#30D158;--red:#FF453A;--orange:#FF9F0A;--bar:rgba(22,22,24,.82)}
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.29 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:linear-gradient(160deg,#dfe6ee,#c9d3df);color:#1d1d1f;padding:32px}
+header{max-width:1700px;margin:0 auto 28px}header h1{font:600 28px/1.1 -apple-system,system-ui;letter-spacing:-.5px}header p{color:#6e6e73;margin-top:6px;font-size:15px}
+.row{display:flex;gap:36px;flex-wrap:wrap;justify-content:center}
+.dev{width:375px}.cap{font-size:13px;color:#515154;margin-top:14px;line-height:1.4;padding:0 6px}
+.phone{width:375px;height:812px;border-radius:52px;background:var(--bg);color:var(--label);overflow:hidden;position:relative;box-shadow:0 0 0 11px #1d1d1f,0 0 0 12.5px #3a3a3c,0 30px 60px -10px rgba(0,0,0,.35);display:flex;flex-direction:column}
+.sb{height:50px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 30px 6px 34px;font:600 16px/1 -apple-system,system-ui;flex:none;position:relative;z-index:5}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:122px;height:35px;background:#000;border-radius:20px}
+.sb i{display:flex;gap:6px;align-items:center}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.content{flex:1;overflow:hidden;padding:0 16px}
+.lt{font:700 34px/1.12 -apple-system,"SF Pro Display",system-ui;letter-spacing:.37px;margin:6px 4px 2px}
+.sub{color:var(--l2);font-size:15px;margin:0 4px 14px;display:flex;align-items:center;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;border-radius:99px;padding:3px 9px;background:var(--fill);color:var(--l2)}
+.pill .d{width:7px;height:7px;border-radius:50%}
+.z-off .d{background:var(--green)}.z-meer .d{background:var(--blue)}.z-een .d{background:var(--orange)}.z-onz .d{background:#8E8E93}
+.search{display:flex;align-items:center;gap:6px;background:var(--fill);border-radius:10px;height:36px;padding:0 8px;color:var(--l2);font-size:17px;margin:0 0 12px}
+.search svg{width:17px;height:17px}
+/* hero */
+.hero{border-radius:22px;padding:18px;color:#fff;background:radial-gradient(120% 90% at 100% 0%,#4F8DF7 0%,#2457C5 45%,#14306F 100%);position:relative;overflow:hidden;box-shadow:0 10px 24px -12px rgba(20,48,111,.6)}
+.hero:after{content:"";position:absolute;inset:auto -20px -32px -20px;height:110px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 110'%3E%3Cpath d='M0 110 L70 40 L110 70 L170 10 L230 65 L270 35 L330 80 L400 30 L400 110Z' fill='white' fill-opacity='.12'/%3E%3Cpath d='M0 110 L60 70 L120 95 L190 50 L260 90 L320 60 L400 85 L400 110Z' fill='white' fill-opacity='.14'/%3E%3C/svg%3E") bottom/cover no-repeat}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;opacity:.8}
+.hero h2{font:700 24px/1.15 -apple-system,system-ui;margin:4px 0 2px;letter-spacing:.2px}.hero .meta{font-size:14px;opacity:.85}
+.stats{display:flex;gap:8px;margin:14px 0 12px;position:relative;z-index:1}
+.stats div{flex:1;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);border-radius:14px;padding:9px 10px}
+.stats b{display:block;font:600 22px/1.1 -apple-system,"SF Pro Rounded",system-ui}.stats span{font-size:12px;opacity:.85}
+.trip{display:flex;gap:14px;font-size:14px;font-weight:500;position:relative;z-index:1}.trip span{display:flex;align-items:center;gap:5px}.trip svg{width:17px;height:17px}
+.slopes{display:flex;height:6px;border-radius:3px;overflow:hidden;gap:2px;position:relative;z-index:1;margin-top:12px}.slopes i{display:block;border-radius:3px}
+/* grouped list */
+.sh{font-size:13px;color:var(--l2);text-transform:uppercase;letter-spacing:.2px;margin:22px 16px 7px}
+.group{background:var(--card);border-radius:12px;overflow:hidden}
+.cell{display:flex;align-items:center;gap:12px;padding:10px 14px 10px 14px;min-height:56px;position:relative}
+.cell+.cell:before{content:"";position:absolute;top:0;left:58px;right:0;height:.5px;background:var(--sep)}
+.tile{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:#fff;flex:none}.tile svg{width:19px;height:19px}
+.ct{flex:1;min-width:0}.ct b{font-weight:400;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ct span{font-size:13px;color:var(--l2)}
+.tr{color:var(--l2);font-size:15px;display:flex;align-items:center;gap:4px;white-space:nowrap}.tr svg{width:14px;height:14px;color:var(--l3);stroke-width:2.6}
+/* tab bar */
+.tabs{flex:none;height:83px;background:var(--bar);backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--sep);display:flex;padding-top:7px;position:relative;z-index:6}
+.tabs div{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:500;color:#999}.tabs div.on{color:var(--blue)}.tabs svg{width:25px;height:25px}
+.home{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:var(--label);z-index:7}
+/* segmented */
+.seg{display:flex;background:var(--fill);border-radius:9px;padding:2px;margin-bottom:10px}.seg div{flex:1;text-align:center;font-size:13px;font-weight:500;padding:6px 0;border-radius:7px}.seg .on{background:var(--card);box-shadow:0 3px 8px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04);font-weight:600}
+.chips{display:flex;gap:8px;margin-bottom:4px}.chip{font-size:15px;padding:7px 13px;border-radius:99px;background:var(--card);display:flex;gap:5px;align-items:center;box-shadow:0 0 0 .5px var(--sep)}.chip.on{background:var(--blue);color:#fff;box-shadow:none}.chip svg{width:16px;height:16px}
+/* map */
+.map{position:absolute;inset:0;background:#15191e}
+.float{position:absolute;background:var(--bar);backdrop-filter:blur(20px);border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:4}
+.ctl{right:14px;top:110px;width:46px;display:flex;flex-direction:column}.ctl div{height:46px;display:grid;place-items:center;color:var(--blue)}.ctl div+div{border-top:.5px solid var(--sep)}
+.msearch{left:14px;right:72px;top:58px;height:44px;display:flex;align-items:center;gap:8px;padding:0 12px;color:var(--l2);font-size:16px}.msearch svg{width:18px;height:18px}
+.sheet{position:absolute;left:0;right:0;bottom:83px;background:var(--card);border-radius:14px 14px 0 0;padding:6px 18px 16px;z-index:5;box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--l3);margin:0 auto 12px}
+.sheet h3{font:700 22px/1.2 -apple-system,system-ui}.facts{display:flex;margin:12px 0 14px;background:var(--fill);border-radius:12px}.facts div{flex:1;padding:9px 10px;font-size:12px;color:var(--l2)}.facts div+div{border-left:.5px solid var(--sep)}.facts b{display:block;color:var(--label);font-size:15px;font-weight:600;margin-top:1px}
+.btns{display:flex;gap:10px}.btn{flex:1;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:600;font-size:16px}.btn.p{background:var(--blue);color:#fff}.btn.s{background:var(--fill);color:var(--blue)}.btn svg{width:18px;height:18px}
+.tabs.over{position:absolute;bottom:0;left:0;right:0}
+/* route */
+.nav{display:flex;align-items:center;justify-content:space-between;color:var(--blue);margin:4px 0 6px;font-size:17px}.nav span{display:flex;align-items:center;gap:2px}
+.alert{display:flex;gap:10px;align-items:flex-start;background:rgba(255,149,0,.12);border-radius:12px;padding:11px 12px;font-size:14px;margin:12px 0 4px}.alert svg{color:var(--orange);width:20px;height:20px;margin-top:1px}
+.tl{position:relative}.st{display:flex;gap:12px;padding:9px 14px;position:relative;align-items:center}
+.st .dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none;z-index:1}.st .dot svg{width:15px;height:15px;stroke-width:2.2}
+.st:not(:last-child):after{content:"";position:absolute;left:27.5px;top:37px;bottom:-9px;width:3px;background:var(--fill);border-radius:2px}
+.st b{font-weight:500;font-size:15px;display:block}.st span{font-size:13px;color:var(--l2)}
+.num{font:600 11px/1 -apple-system,system-ui;padding:3px 6px;border-radius:5px;color:#fff;margin-left:4px;vertical-align:1px}
 </style></head><body>
-<h1>Zillertal Skigids: preview van de UI/UX (mock-up met echte thuisberg-data)</h1>
-<p class="sub">Drie schermen op 375 px. Grote knoppen (handschoenen), hoog contrast en onderin een tabbalk. Elk feit heeft een bronlink en een zekerheidslabel.</p>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="mtn" viewBox="0 0 24 24"><path d="M3 19 L9.5 8 L13 13.5 L15.5 10 L21 19 Z"/><path d="M8 10.5 L9.5 8 L11 10.5"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4Z"/><path d="M9 4v14M15 6v14"/></symbol>
+<symbol id="route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 18h6.5a3.5 3.5 0 0 0 0-7h-5a3.5 3.5 0 0 1 0-7H16"/></symbol>
+<symbol id="fork" viewBox="0 0 24 24"><path d="M7 3v7a2 2 0 0 0 4 0V3M9 10v11M17 21V3c-2 1.5-3 4-3 7v3h3"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="16" cy="12" r=".6" fill="currentColor"/></symbol>
+<symbol id="bus" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="15" rx="3"/><path d="M5 11h14M8 18.5V21M16 18.5V21"/><circle cx="8.5" cy="15" r=".7" fill="currentColor"/><circle cx="15.5" cy="15" r=".7" fill="currentColor"/></symbol>
+<symbol id="car" viewBox="0 0 24 24"><path d="M5 16V11.5L7 6.5h10l2 5V16M4 16h16v2.5H4z"/><path d="M5 11.5h14"/></symbol>
+<symbol id="walk" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="1.8"/><path d="m9 21 2.5-6.5L14 17v4M8 11l3-3.5 3.5 1 1.5 3.5 2.5 1M11.5 7.5l-1 7"/></symbol>
+<symbol id="loc" viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.5l7 2.8 2.8 7z"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12.5 9 5 9-5"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="mag" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="lift" viewBox="0 0 24 24"><path d="M3 5l18-2M12 4v5"/><rect x="7" y="9" width="10" height="9" rx="2"/><path d="M7 13h10"/></symbol>
+<symbol id="ski" viewBox="0 0 24 24"><path d="M4 20 20 6M8 21 21 10"/></symbol>
+<symbol id="house" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-5h4v5"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24"><path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.2" r=".5" fill="currentColor"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+<symbol id="baby" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M6 21c0-4 2.5-7 6-7s6 3 6 7"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M5 18v-3M9.5 18v-6M14 18V9M18.5 18V6" stroke-width="2.6"/></symbol>
+</defs></svg>
+
+<header><h1>Zillertal Skigids: ontwerp v2</h1><p>In de stijl van iOS: grote titels, gegroepeerde lijsten, een tabbalk en zwevende kaartknoppen met wazige achtergrond, en een sheet met greep. Systeemfont en -kleuren, licht en donker. De mock-ups zijn gevuld met echte data van de thuisberg.</p></header>
 <div class="row">
 
 <!-- 1 GEBIEDEN -->
-<div><div class="phone">
- <div class="top"><b>Gebieden</b><br><span class="off">● Offline · data van 20-12-2026</span></div>
- <div class="scroll">
-  <div class="card">
-   <h3>Hochzillertal – Hochfügen <span class="tag t-off">officieel</span></h3>
-   <div class="mut">Thuisberg · 550–2.377 m · seizoen 04-12 t/m 11-04</div>
-   <div class="kpi"><div><b>90,7</b>km piste*</div><div><b>39</b>liften</div><div><b>16:00</b>laatste dalrit</div></div>
-   <div class="bar"><i style="width:33%;background:var(--blauw)"></i><i style="width:46%;background:var(--rood)"></i><i style="width:16%;background:var(--zwart)"></i><i style="width:5%;background:#f59e0b"></i></div>
-   <div class="mut">* bronnen noemen 89,1 / 90,7 / 94 km. Tik voor alle opgaven.</div>
-   <div class="trip"><span>🚌 6 min (Linie 3)</span><span>🚗 3 min</span><span>🚶 15 min</span></div>
-   <div style="margin-top:8px"><a class="bron">hochzillertal.com</a> · <a class="bron">skiresort.info</a> · <a class="bron">+7</a></div>
+<div class="dev"><div class="phone">
+ <div class="sb"><span>9:41</span><div class="island"></div><i><svg class="i" style="width:18px"><use href="#bars"/></svg>100%</i></div>
+ <div class="content">
+  <div class="lt">Gebieden</div>
+  <div class="sub">Za 20 feb · Kornerhof <span class="pill z-off"><span class="d"></span>Offline · 20 dec</span></div>
+  <div class="hero">
+   <div class="eyebrow">Thuisberg</div>
+   <h2>Hochzillertal – Hochfügen</h2>
+   <div class="meta">550 – 2.377 m · liften tot 16:00</div>
+   <div class="stats"><div><b>90,7</b><span>km piste</span></div><div><b>39</b><span>liften</span></div><div><b>6 min</b><span>naar de gondel</span></div></div>
+   <div class="trip"><span><svg class="i"><use href="#bus"/></svg>Linie 3 · 09:05</span><span><svg class="i"><use href="#car"/></svg>3 min</span><span><svg class="i"><use href="#walk"/></svg>15 min</span></div>
+   <div class="slopes"><i style="flex:29.7;background:#64A8FF"></i><i style="flex:41.3;background:#FF6B6B"></i><i style="flex:14.6;background:#1d1d1f"></i><i style="flex:3.6;background:#FFB340"></i></div>
   </div>
-  <div class="card">
-   <h3>Zillertal 3000 / Mayrhofen <span class="tag t-onz">onderzoek volgt</span></h3>
-   <div class="mut">Penken · Rastkogel · Eggalm · Hintertuxer Gletscher</div>
+  <div class="sh">Alle gebieden</div>
+  <div class="group">
+   <div class="cell"><div class="tile" style="background:var(--indigo)"><svg class="i"><use href="#mtn"/></svg></div><div class="ct"><b>Zillertal Arena</b><span>150 km · Zell · Gerlos · Königsleiten</span></div><div class="tr">11 min<svg class="i"><use href="#chev"/></svg></div></div>
+   <div class="cell"><div class="tile" style="background:var(--orange)"><svg class="i"><use href="#mtn"/></svg></div><div class="ct"><b>Penken · Rastkogel · Eggalm</b><span>142 km · Harakiri · XXL-ronde</span></div><div class="tr">18 min<svg class="i"><use href="#chev"/></svg></div></div>
+   <div class="cell"><div class="tile" style="background:var(--teal)"><svg class="i"><use href="#mtn"/></svg></div><div class="ct"><b>Hintertuxer Gletscher</b><span>tot 3.250 m · hele jaar open</span></div><div class="tr">41 min<svg class="i"><use href="#chev"/></svg></div></div>
+   <div class="cell"><div class="tile" style="background:var(--green)"><svg class="i"><use href="#mtn"/></svg></div><div class="ct"><b>Spieljoch</b><span>21 km · rodelbaan 5,5 km</span></div><div class="tr">10 min<svg class="i"><use href="#chev"/></svg></div></div>
   </div>
-  <div class="card"><h3>Zillertal Arena <span class="tag t-onz">onderzoek volgt</span></h3><div class="mut">Zell · Gerlos · Königsleiten · Hochkrimml</div></div>
  </div>
- <div class="tabs"><div class="on"><i>⛰️</i>Gebieden</div><div><i>🗺️</i>Kaart</div><div><i>〰️</i>Routes</div><div><i>🍲</i>Hutten</div><div><i>☰</i>Meer</div></div>
-</div><p class="cap">1 · Gebieden: kerncijfers, verdeling van de pistekleuren, reistijd vanaf de Kornerhof. Als bronnen elkaar tegenspreken, zie je alle opgaven.</p></div>
+ <div class="tabs"><div class="on"><svg class="i"><use href="#mtn"/></svg>Gebieden</div><div><svg class="i"><use href="#map"/></svg>Kaart</div><div><svg class="i"><use href="#route"/></svg>Routes</div><div><svg class="i"><use href="#fork"/></svg>Hutten</div><div><svg class="i"><use href="#more"/></svg>Meer</div></div>
+ <div class="home"></div>
+</div><p class="cap"><b>Gebieden.</b> Een widget-achtige kaart voor de thuisberg met de eerstvolgende bus. Daaronder een gegroepeerde lijst gesorteerd op reistijd. Het offline-label staat altijd bovenaan.</p></div>
 
 <!-- 2 KAART (donker) -->
-<div class="dark"><div class="phone">
+<div class="dev dark"><div class="phone">
  <div class="map">
-  <svg viewBox="0 0 375 560" width="375" height="560" style="position:absolute;inset:0">
-   <g fill="none" stroke-width="4" stroke-linecap="round">
-    <path d="M300 60 C270 120 250 170 210 230" stroke="var(--rood)"/>
-    <path d="M210 230 C180 260 150 300 120 330" stroke="var(--blauw)"/>
-    <path d="M230 240 C240 300 270 360 300 420" stroke="var(--zwart)" style="stroke:#e5e7eb"/>
-    <path d="M120 330 C90 360 70 390 50 450" stroke="var(--rood)"/>
-    <path d="M160 300 C200 320 230 330 260 360" stroke="var(--blauw)"/>
-    <path d="M300 420 C320 460 330 490 345 520" stroke="#f59e0b" stroke-dasharray="8 6"/>
+  <svg viewBox="0 0 375 812" width="375" height="812">
+   <defs><radialGradient id="hill" cx="45%" cy="38%" r="70%"><stop offset="0" stop-color="#2b3440"/><stop offset="1" stop-color="#14181d"/></radialGradient></defs>
+   <rect width="375" height="812" fill="url(#hill)"/>
+   <g fill="none" stroke="#fff" stroke-opacity=".05" stroke-width="1">
+    <path d="M-20 200 C80 150 200 260 400 180"/><path d="M-20 260 C90 210 210 320 400 240"/><path d="M-20 320 C100 270 220 380 400 300"/><path d="M-20 380 C110 330 230 440 400 360"/><path d="M-20 440 C120 390 240 500 400 420"/><path d="M-20 500 C130 450 250 560 400 480"/>
    </g>
-   <g stroke="#9aa7b4" stroke-width="2" stroke-dasharray="2 5"><path d="M310 70 L215 225"/><path d="M215 235 L130 320"/></g>
-   <g font-size="20"><text x="196" y="236">🍲</text><text x="110" y="336">🍲</text><text x="250" y="352">🍲</text></g>
-   <circle cx="318" cy="44" r="11" fill="#22c55e" stroke="#fff" stroke-width="3"/><text x="270" y="30" fill="#e6edf3" font-size="13" font-weight="700">Kornerhof</text>
-   <circle cx="200" cy="280" r="8" fill="#58a6ff" stroke="#fff" stroke-width="3"/><circle cx="200" cy="280" r="22" fill="#58a6ff33"/>
+   <g fill="none" stroke-linecap="round" stroke-width="4.5">
+    <path d="M320 130 C290 190 262 240 225 300" stroke="#FF453A"/>
+    <path d="M225 300 C195 335 160 370 128 405" stroke="#0A84FF"/>
+    <path d="M240 312 C252 372 280 430 305 490" stroke="#E5E5EA"/>
+    <path d="M128 405 C100 440 82 475 62 535" stroke="#FF453A"/>
+    <path d="M170 360 C210 380 240 395 268 425" stroke="#0A84FF"/>
+    <path d="M305 490 C322 535 334 565 348 610" stroke="#FF9F0A" stroke-dasharray="7 7"/>
+   </g>
+   <g stroke="#fff" stroke-opacity=".55" stroke-width="1.5" fill="none"><path d="M330 140 L230 295"/><path d="M230 305 L135 400"/></g>
+   <g fill="#fff"><circle cx="330" cy="140" r="3"/><circle cx="230" cy="300" r="3"/><circle cx="135" cy="402" r="3"/></g>
+   <g><circle cx="212" cy="292" r="14" fill="#FF9F0A" stroke="#000" stroke-opacity=".3"/><path d="M208 285v7a2 2 0 0 0 4 0v-7M210 292v7M217 299v-14c-1.5 1-2 3-2 5v2.5h2" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+   <g><circle cx="120" cy="420" r="11" fill="#FF9F0A" opacity=".85"/><circle cx="258" cy="440" r="11" fill="#FF9F0A" opacity=".85"/></g>
+   <g transform="translate(292 178)"><circle r="16" fill="#30D158" stroke="#fff" stroke-width="3"/><path d="M-6 1 0-5 6 1v6h-12z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></g>
+   <text x="262" y="212" fill="#fff" font-size="12" font-weight="600" font-family="-apple-system,system-ui">Kornerhof</text>
+   <circle cx="176" cy="352" r="26" fill="#0A84FF" opacity=".18"/><circle cx="176" cy="352" r="8" fill="#0A84FF" stroke="#fff" stroke-width="3"/>
+   <text x="12" y="694" fill="#fff" fill-opacity=".45" font-size="10" font-family="-apple-system,system-ui">© OpenStreetMap · OpenSkiMap</text>
   </svg>
-  <div class="fab" style="top:16px">📍</div><div class="fab" style="top:82px">🗂️</div>
-  <div style="position:absolute;left:10px;top:12px;font-size:12px;color:var(--mut)">Rood/blauw/zwart = piste · stippellijn = lift · oranje = skiroute</div>
-  <div style="position:absolute;left:10px;bottom:236px;font-size:10px;color:var(--mut)">© OpenStreetMap-bijdragers · OpenSkiMap</div>
-  <div class="sheet"><div class="grip"></div>
-   <b style="font-size:17px">Kristallhütte</b> <span class="tag t-off">officieel</span><br>
-   <span class="mut">2.147 m · bergstation 8er Kristall-Express · €€€ <span class="tag t-onz">onzeker</span></span>
-   <div class="warn">⚠ “Vernieuwd voor december 2026” staat niet op de officiële site.</div>
-   <a class="btn">Website en menukaart ↗</a>
-  </div>
  </div>
- <div class="tabs"><div><i>⛰️</i>Gebieden</div><div class="on"><i>🗺️</i>Kaart</div><div><i>〰️</i>Routes</div><div><i>🍲</i>Hutten</div><div><i>☰</i>Meer</div></div>
-</div><p class="cap">2 · Kaart (donkere modus). Tik op een hut voor het detailvel. 📍 = “Waar ben ik?” (GPS blijft op je telefoon). 🗂️ = officiële pistekaart en lagen. Werkt offline.</p></div>
+ <div class="sb" style="color:#fff"><span>9:41</span><div class="island"></div><i><svg class="i" style="width:18px"><use href="#bars"/></svg>100%</i></div>
+ <div class="float msearch"><svg class="i"><use href="#mag"/></svg>Hut, piste of lift</div>
+ <div class="float ctl"><div><svg class="i" style="fill:var(--blue);stroke:none"><use href="#loc"/></svg></div><div><svg class="i"><use href="#layers"/></svg></div></div>
+ <div class="sheet">
+  <div class="grab"></div>
+  <div style="display:flex;justify-content:space-between;align-items:center"><h3>8er-Alm</h3><span class="pill z-off"><span class="d"></span>Officieel</span></div>
+  <div style="color:var(--l2);font-size:15px;margin-top:2px">Bergstation 8er Jet · Hochfügen</div>
+  <div class="facts"><div>Hoogte<b>2.130 m</b></div><div>Prijs<b>€€</b></div><div>Open<b>9–15:30</b></div><div>Te voet<b>Gondel</b></div></div>
+  <div class="btns"><div class="btn p"><svg class="i"><use href="#route"/></svg>Route</div><div class="btn s"><svg class="i"><use href="#globe"/></svg>Website</div></div>
+ </div>
+ <div class="tabs over"><div><svg class="i"><use href="#mtn"/></svg>Gebieden</div><div class="on"><svg class="i"><use href="#map"/></svg>Kaart</div><div><svg class="i"><use href="#route"/></svg>Routes</div><div><svg class="i"><use href="#fork"/></svg>Hutten</div><div><svg class="i"><use href="#more"/></svg>Meer</div></div>
+ <div class="home" style="background:#fff"></div>
+</div><p class="cap"><b>Kaart (donkere modus).</b> De kaart vult het hele scherm. Zoekveld en knoppen zweven met een wazige achtergrond: je locatie (alleen lokaal) en de lagen, met de officiële pistekaart. Tik op een hut en er schuift een sheet omhoog met de kerncijfers.</p></div>
 
 <!-- 3 HUTTEN -->
-<div><div class="phone">
- <div class="top"><b>Hutten</b> <span class="mut">23 in Hochzillertal–Hochfügen</span></div>
- <div class="scroll">
-  <div class="chips"><span class="chip on">Op de berg</span><span class="chip">Aan de piste in het dal</span><span class="chip">👶 Zonder ski's</span><span class="chip">€–€€</span></div>
-  <div class="card hut"><div><div class="h">8er-Alm <span class="tag t-off">officieel</span></div><div class="mut">Bergstation 8er Jet · zelfbediening + pizzeria</div><div class="ico">€€ · 🚡 met gondel · reserveren mogelijk</div></div><div class="alt">2.130 m<br>Hochfügen</div></div>
-  <div class="card hut"><div><div class="h">Mountain View <span class="tag t-off">officieel</span></div><div class="mut">Centraal station · kinderopvang ernaast</div><div class="ico">€€ · 🚡 met gondel · 👶</div></div><div class="alt">1.760 m<br>Hochzillertal</div></div>
-  <div class="card hut"><div><div class="h">Wedelhütte <span class="tag t-off">officieel</span></div><div class="mut">Gourmet, wijnkelder in de rots</div><div class="ico">€€€€ · reserveren aanbevolen</div></div><div class="alt">2.350 m</div></div>
-  <div class="card hut"><div><div class="h">Zillertaler Schi-Alm <span class="tag t-onz">onzeker</span></div><div class="mut">Alleen bekend uit OpenStreetMap</div></div><div class="alt">1.740 m</div></div>
-  <div class="card hut" style="opacity:.9"><div><div class="h">Postalm <span class="tag t-een">één bron</span></div><div class="mut">Aan de piste in het dal · eind van de Goldpiste</div><div class="ico">🚶 te voet vanuit Kaltenbach</div></div><div class="alt">Kaltenbach</div></div>
+<div class="dev"><div class="phone">
+ <div class="sb"><span>9:41</span><div class="island"></div><i><svg class="i" style="width:18px"><use href="#bars"/></svg>100%</i></div>
+ <div class="content">
+  <div class="lt">Hutten</div>
+  <div class="search" style="margin-top:8px"><svg class="i"><use href="#mag"/></svg>Zoeken</div>
+  <div class="seg"><div class="on">Op de berg</div><div>Aan de piste in het dal</div></div>
+  <div class="chips"><span class="chip on"><svg class="i"><use href="#baby"/></svg>Zonder ski's</span><span class="chip">€–€€</span><span class="chip"><svg class="i"><use href="#sun"/></svg>Zonnig</span></div>
+  <div class="sh">Hochzillertal – Hochfügen</div>
+  <div class="group">
+   <div class="cell"><div class="tile" style="background:var(--orange)"><svg class="i"><use href="#fork"/></svg></div><div class="ct"><b>8er-Alm</b><span>8er Jet · zelfbediening + pizzeria · €€</span></div><div class="tr">2.130 m</div></div>
+   <div class="cell"><div class="tile" style="background:var(--orange)"><svg class="i"><use href="#fork"/></svg></div><div class="ct"><b>Mountain View</b><span>Kinderopvang ernaast · €€</span></div><div class="tr">1.760 m</div></div>
+   <div class="cell"><div class="tile" style="background:var(--orange)"><svg class="i"><use href="#fork"/></svg></div><div class="ct"><b>Albergo</b><span>Italiaans · martinibar · €€€€</span></div><div class="tr">2.400 m</div></div>
+   <div class="cell"><div class="tile" style="background:#8E8E93"><svg class="i"><use href="#fork"/></svg></div><div class="ct"><b>Zillertaler Schi-Alm</b><span><span class="pill z-onz" style="padding:1px 7px;font-size:11px"><span class="d"></span>Onzeker</span> alleen bekend uit OSM</span></div><div class="tr">1.740 m</div></div>
+  </div>
+  <div class="sh">Penken · Mayrhofen</div>
+  <div class="group">
+   <div class="cell"><div class="tile" style="background:var(--orange)"><svg class="i"><use href="#fork"/></svg></div><div class="ct"><b>Gschößwandhaus</b><span>Bergstation Penkenbahn · uitzicht</span></div><div class="tr">1.783 m</div></div>
+  </div>
  </div>
- <div class="tabs"><div><i>⛰️</i>Gebieden</div><div><i>🗺️</i>Kaart</div><div><i>〰️</i>Routes</div><div class="on"><i>🍲</i>Hutten</div><div><i>☰</i>Meer</div></div>
-</div><p class="cap">3 · Hutten. Filterchips voor “op de berg” of “aan de piste in het dal”, “zonder ski's” (voor de oppas met de peuter) en prijs. De vier zekerheidslabels zijn altijd zichtbaar.</p></div>
+ <div class="tabs"><div><svg class="i"><use href="#mtn"/></svg>Gebieden</div><div><svg class="i"><use href="#map"/></svg>Kaart</div><div><svg class="i"><use href="#route"/></svg>Routes</div><div class="on"><svg class="i"><use href="#fork"/></svg>Hutten</div><div><svg class="i"><use href="#more"/></svg>Meer</div></div>
+ <div class="home"></div>
+</div><p class="cap"><b>Hutten.</b> Een gesegmenteerde knop kiest tussen berg en dal-piste. Met filterchips toon je bijvoorbeeld alleen hutten die de oppas met de peuter zonder ski's bereikt. Een grijze tegel met het label "Onzeker" betekent dat het gegeven niet geverifieerd is.</p></div>
+
+<!-- 4 ROUTE -->
+<div class="dev"><div class="phone">
+ <div class="sb"><span>9:41</span><div class="island"></div><i><svg class="i" style="width:18px"><use href="#bars"/></svg>100%</i></div>
+ <div class="content">
+  <div class="nav"><span><svg class="i"><use href="#back"/></svg>Routes</span><span style="font-weight:600">☆</span></div>
+  <div class="lt" style="font-size:28px">Skiroute Aschau</div>
+  <div class="sub">11 km · 1.760 hm · skiroute <span class="pill z-meer"><span class="d"></span>Meerdere bronnen</span></div>
+  <div class="alert"><svg class="i"><use href="#clock"/></svg><div><b>Laatste bus terug: 18:15</b><br>Neem uiterlijk de bus van 17:45 om Linie 3 naar de Kornerhof (18:00) te halen.</div></div>
+  <div class="sh">Onderweg</div>
+  <div class="group tl">
+   <div class="st"><div class="dot" style="background:var(--blue)"><svg class="i"><use href="#lift"/></svg></div><div><b>Öfelerjoch</b><span>Start van de skiroute</span></div></div>
+   <div class="st"><div class="dot" style="background:var(--orange)"><svg class="i"><use href="#ski"/></svg></div><div><b>Skiroute 17 <span class="num" style="background:var(--orange)">17</span></b><span>Talabfahrt Aschau, besneeuwd</span></div></div>
+   <div class="st"><div class="dot" style="background:var(--orange)"><svg class="i"><use href="#fork"/></svg></div><div><b>Abfahrtshütte</b><span>Pauze halverwege</span></div></div>
+   <div class="st"><div class="dot" style="background:var(--green)"><svg class="i"><use href="#bus"/></svg></div><div><b>Linie 4 → dalstation</b><span>Elk kwartier, 10–15 min</span></div></div>
+   <div class="st"><div class="dot" style="background:var(--green)"><svg class="i"><use href="#house"/></svg></div><div><b>Linie 3 → Kornerhof</b><span>6 min · of 15 min lopen</span></div></div>
+  </div>
+  <div style="font-size:13px;color:var(--blue);margin:12px 4px">Bronnen: skiresort.info · hochzillertal.com · skibus Linie 3/4</div>
+ </div>
+ <div class="tabs"><div><svg class="i"><use href="#mtn"/></svg>Gebieden</div><div><svg class="i"><use href="#map"/></svg>Kaart</div><div class="on"><svg class="i"><use href="#route"/></svg>Routes</div><div><svg class="i"><use href="#fork"/></svg>Hutten</div><div><svg class="i"><use href="#more"/></svg>Meer</div></div>
+ <div class="home"></div>
+</div><p class="cap"><b>Routedetail.</b> Een tijdlijn met liften, pistes en bussen. De waarschuwing over de laatste bus naar huis staat bovenaan. Onderaan de bronlinks. Met de ster bewaar je de route in "Mijn dag".</p></div>
 
 </div></body></html>
